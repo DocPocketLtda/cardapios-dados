@@ -22,6 +22,7 @@ key,original_url,replacement,method,reason,found_at
 "Bob's|Avenida dos Bandeirantes, 3245, São Paulo - SP, 04071-010",https://www.bobs.com.br/,https://bobs.com.br/cardapio/,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
 "Bolo da Madre|Av. Rebouças, 3970, São Paulo - SP, 05402-600",https://bolodamadre.com.br/,https://bolodamadre.com.br/menu,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
 "Boteco São Bento|Rua Mourato Coelho 1060 Vila Madalena, São Paulo, Estado de São Paulo 05417-001 Brasil",https://www.dguests.com.br/cardapio/saobentovilamadalena,https://www.dguests.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-10-19T03:32:50Z
+"Bruttus Burger|Av. Prestes Maia, 746, Osasco - SP, 06040-004",http://www.bruttusburger.net/,https://app.cardapioweb.com/bruttus_burger,plataforma-no-site,melhorar,2026-11-30T19:55:25Z
 "Buffet Planeta Kids|Avenida Engenheiro Caetano Álvares, 4070, São Paulo - SP, 02413-000",http://www.planetakids.com.br/unidades/unidade.php?UC=3,https://planetakids.com.br/cardapio-buffet-infantil/,pagina-cardapio,quebrado,2026-10-19T03:32:50Z
 "Bullguer|Avenida Engenheiro Luiz Carlos Berrini 1021 Cidade Monções, São Paulo, Estado de São Paulo 04571-010 Brasil",http://bullguer.com/berrini/,https://bullguer.com/cardapio,pagina-cardapio,quebrado,2026-10-19T01:23:15Z
 "Burger Lab Experience Itaim|Rua General Mena Barreto, 808, São Paulo, Estado de São Paulo 01433-010 Brasil",http://burgerlab.com.br/experience,http://burgerlab.com.br/,site,quebrado,2026-11-16T16:31:13Z

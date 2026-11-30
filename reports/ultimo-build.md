@@ -1,16 +1,16 @@
-# Relatório do build (23/11/2026 18:53 UTC)
+# Relatório do build (30/11/2026 19:55 UTC)
 
 ## ⚠️ Publicação recusada (trava de regressão)
 
-- `sp/capital`: 6775 → 2396 linhas (-65%)
-- `sp/metropolitana`: 2637 → 315 linhas (-88%)
-- `sp/campinas`: 1480 → 81 linhas (-95%)
+- `sp/capital`: 6775 → 2399 linhas (-65%)
+- `sp/metropolitana`: 2637 → 317 linhas (-88%)
+- `sp/campinas`: 1480 → 82 linhas (-94%)
 - `sp/litoral`: 875 → 36 linhas (-96%)
-- `sp/jundiai`: 685 → 40 linhas (-94%)
+- `sp/jundiai`: 685 → 39 linhas (-94%)
 - `sp/sorocaba`: 676 → 38 linhas (-94%)
 - `sp/vale-do-paraiba`: 856 → 51 linhas (-94%)
-- `sp/piracicaba`: 725 → 42 linhas (-94%)
-- `sp/ribeirao-preto`: 745 → 41 linhas (-94%)
+- `sp/piracicaba`: 725 → 41 linhas (-94%)
+- `sp/ribeirao-preto`: 745 → 42 linhas (-94%)
 - `sp/araraquara`: 418 → 24 linhas (-94%)
 - `sp/bauru`: 417 → 20 linhas (-95%)
 - `sp/marilia`: 294 → 11 linhas (-96%)
@@ -24,15 +24,15 @@
 | Região | Linhas antes | Linhas agora | Restaurantes | Entraram | Saíram | Tamanho |
 |---|---:|---:|---:|---:|---:|---:|
 | `sp/grande-sp` | 2460 | 2434 | 2430 | 5 | 31 | 719 KB |
-| `sp/capital` | 6775 | 2396 | 2392 | 10 | 4379 | 708 KB |
-| `sp/metropolitana` | 2637 | 315 | 315 | 2 | 2318 | 94 KB |
-| `sp/campinas` | 1480 | 81 | 81 | 2 | 1398 | 24 KB |
+| `sp/capital` | 6775 | 2399 | 2395 | 10 | 4376 | 709 KB |
+| `sp/metropolitana` | 2637 | 317 | 317 | 4 | 2318 | 94 KB |
+| `sp/campinas` | 1480 | 82 | 82 | 2 | 1397 | 24 KB |
 | `sp/litoral` | 875 | 36 | 36 | 0 | 837 | 11 KB |
-| `sp/jundiai` | 685 | 40 | 40 | 0 | 644 | 12 KB |
+| `sp/jundiai` | 685 | 39 | 39 | 0 | 645 | 11 KB |
 | `sp/sorocaba` | 676 | 38 | 38 | 0 | 630 | 11 KB |
 | `sp/vale-do-paraiba` | 856 | 51 | 51 | 1 | 801 | 16 KB |
-| `sp/piracicaba` | 725 | 42 | 42 | 1 | 680 | 13 KB |
-| `sp/ribeirao-preto` | 745 | 41 | 41 | 1 | 699 | 12 KB |
+| `sp/piracicaba` | 725 | 41 | 41 | 1 | 681 | 12 KB |
+| `sp/ribeirao-preto` | 745 | 42 | 42 | 2 | 699 | 12 KB |
 | `sp/araraquara` | 418 | 24 | 24 | 0 | 391 | 8 KB |
 | `sp/bauru` | 417 | 20 | 20 | 0 | 394 | 6 KB |
 | `sp/marilia` | 294 | 11 | 11 | 0 | 280 | 3 KB |
@@ -45,14 +45,14 @@
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:incerto | 216 |
-| overture:ok | 658 |
-| overture:omitidas | 2540 |
+| overture:incerto | 212 |
+| overture:ok | 663 |
+| overture:omitidas | 2535 |
 | overture:pendente | 1841 |
-| overture:quebrado | 532 |
-| overture:reparadas | 171 |
-| planilha:incerto | 137 |
-| planilha:ok | 2273 |
+| overture:quebrado | 531 |
+| overture:reparadas | 172 |
+| planilha:incerto | 133 |
+| planilha:ok | 2277 |
 | planilha:omitidas | 44 |
 | planilha:pendente | 24 |
 | planilha:quebrado | 44 |
@@ -119,7 +119,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | 5782 | Cervejaria Rivas Brewing Co | https://rivasbrewing.com.br/ |
 | 6830 | Yug Sushi | https://eatyug.com.br/wp-content/uploads/2026/06/yug-menu-online.pdf |
 
-## Links trocados automaticamente (246)
+## Links trocados automaticamente (247)
 
 | Nome | Antes | Depois | Como |
 |---|---|---|---|
@@ -286,7 +286,6 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | B de Bocaina Restaurante | http://caminhosdacorte.com.br/cidades/bananal/b-de-bocaina-restaurante/ | http://caminhosdacorte.com.br/cardapio.pdf | pagina-cardapio |
 | Bob's Shakes | https://www.bobs.com.br/ | https://bobs.com.br/cardapio/ | pagina-cardapio |
 | Restaurante Toulouse | http://www.hotelcazuza.com.br/restaurante.php | http://www.hotelcazuza.com.br/ | site |
-| Japoneis Restaurante | https://japoneisrestaurante.bsfood.com.br/me | https://japoneisrestaurante.bsfood.com.br/cardapio.pdf | pagina-cardapio |
 | Cantina da Nena | http://www.cantinadanena.com.br/ | https://www.cantinadanena.com.br/wp-content/uploads/2026/07/cardapio-valesul.pdf | pagina-cardapio |
 | Vista Café Ibirapuera | http://vistacafe.vistasaopaulo.com.br/ | https://vistacafe.vistasaopaulo.com.br/menu/gastronomia/ | pagina-cardapio |
 | McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
@@ -320,6 +319,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Croasonho | http://www.croasonho.com.br | https://croasonho.com.br/cardapio | pagina-cardapio |
 | Empório Verace Jundiaí | https://veracejundiai.com.br/emporio | https://veracejundiai.com.br/wp-content/uploads/2026/06/MenuDellaCasa_A3_VeraceEmporio_compressed.pdf | pagina-cardapio |
 | Cachaçaria Santo Mé | http://www.cachacariasantome.com.br/ | https://cachacariasantome.com.br/cardapio-virtual-2/ | pagina-cardapio |
+| Bruttus Burger | http://www.bruttusburger.net/ | https://app.cardapioweb.com/bruttus_burger | plataforma-no-site |
 | Pastelaria Jj | https://pastelariapapajapa.mandarpedido.com/facebook | https://pastelariapapajapa.mandarpedido.com/ | site |
 | Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
 | Faveral Temakeria Fonte Araraquara | https://cardapio.datacaixa.com.br/faveralfonte | https://cardapio.datacaixa.com.br/cardapio.pdf | pagina-cardapio |
@@ -341,6 +341,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Café Donuts | http://www.cafedofeirante.com.br | https://cafedofeirante.com.br/cardapio/ | pagina-cardapio |
 | rickscongelados | http://www.rickscongelados.com.br/ | https://ricksfoodservices.com/cardapio/ | pagina-cardapio |
 | Restaurante Casarao | http://restaurante-canaa.webnode.com/ | https://restaurante-canaa.webnode.page/cardapio/ | pagina-cardapio |
+| Matambre Grill e Cozinha | http://matambregrill.blogspot.com | http://matambregrill.blogspot.com/p/nosso-cardapio.html | pagina-cardapio |
 | Fran's Café | http://www.franscafe.com.br | https://www.franscafe.com.br/cardapio | pagina-cardapio |
 | Cheirin Bão | http://www.cheirinbao.com.br/ | https://cheirinbao.com.br/cardapio/ | pagina-cardapio |
 | É de casa restaurante | https://instabio.cc/Edecasacampinas | https://instabio.cc/cardapio | pagina-cardapio |
