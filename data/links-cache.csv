@@ -820,13 +820,13 @@ http://boquinhadojacare.com.br/,site,,2,quebrado,conn,,http://boquinhadojacare.c
 http://boraborarestaurantegourmet.com.br/,site,,1,quebrado,conn,,http://boraborarestaurantegourmet.com.br/,3,2026-11-19,2026-10-19T01:21:23Z,2026-11-19T18:42:32Z,,,,,,conn:gaierror
 http://boraborarestaurantegourmet.com.br/links,site,,2,quebrado,conn,,http://boraborarestaurantegourmet.com.br/links,3,2026-11-18,2026-10-18T14:49:01Z,2026-11-18T18:28:55Z,,,,,,conn:gaierror
 http://borotosrestaurantes1.placeweb.site,site,,2,quebrado,conn,,http://borotosrestaurantes1.placeweb.site,4,2026-12-03,2026-10-26T14:08:30Z,2026-12-03T12:16:43Z,,,,,,conn:gaierror
-http://borotosrestaurantes1.placeweb.site/,site,,1,quebrado,server,,http://borotosrestaurantes1.placeweb.site/,3,2026-11-05,2026-11-02T16:51:23Z,2026-11-05T17:41:45Z,,,,,,timeout
+http://borotosrestaurantes1.placeweb.site/,site,,1,quebrado,conn,,http://borotosrestaurantes1.placeweb.site/,4,2026-12-05,2026-11-02T16:51:23Z,2026-12-05T18:27:44Z,,,,,,conn:gaierror
 http://borssatoitapetiningachurrascariaelanchoneteltda1.placeweb.site,site,,2,quebrado,parked,200,http://borssatoitapetiningachurrascariaelanchoneteltda1.placeweb.site,4,2026-11-24,2026-10-23T14:34:02Z,2026-11-24T20:21:32Z,,,placeweb.site,,,
 http://borssatoitapetiningachurrascariaelanchoneteltda1.placeweb.site/,site,,1,quebrado,conn,,http://borssatoitapetiningachurrascariaelanchoneteltda1.placeweb.site/,4,2026-11-28,2026-10-26T16:30:16Z,2026-11-28T18:09:35Z,,,,,,conn:gaierror
 http://botecoboulevard.com.br/,site,,2,quebrado,conn,,http://botecoboulevard.com.br/,3,2026-11-18,2026-10-18T14:45:07Z,2026-11-18T18:27:26Z,,,,,,conn:gaierror
 http://botecobrazukis2.zerofila.com.br/,site,,2,ok,ok,200,https://botecobrazukis2.zerofila.com.br/,0,,2026-10-18T14:59:29Z,2026-11-17T18:58:18Z,2026-11-17T18:58:18Z,0,,,,
 http://botecodoarlindo2.placeweb.site,site,,2,quebrado,conn,,http://botecodoarlindo2.placeweb.site,4,2026-12-02,2026-10-26T13:50:52Z,2026-12-02T07:39:15Z,,,,,,conn:gaierror
-http://botecodoarlindo2.placeweb.site/,site,,1,quebrado,server,,http://botecodoarlindo2.placeweb.site/,3,2026-11-05,2026-11-02T16:55:25Z,2026-11-05T17:42:59Z,,,,,,timeout
+http://botecodoarlindo2.placeweb.site/,site,,1,quebrado,conn,,http://botecodoarlindo2.placeweb.site/,4,2026-12-05,2026-11-02T16:55:25Z,2026-12-05T18:28:58Z,,,,,,conn:gaierror
 http://botecodobob.com.br,site,,2,quebrado,conn,,http://botecodobob.com.br,3,2026-11-18,2026-10-18T14:43:34Z,2026-11-18T18:26:52Z,,,,,,conn:gaierror
 http://botecodobob.com.br/,site,,1,quebrado,conn,,http://botecodobob.com.br/,3,2026-11-19,2026-10-19T01:21:28Z,2026-11-19T18:43:03Z,,,,,,conn:gaierror
 http://botecodohamburguer11.vtto.com.br/,site,,1,quebrado,conn,,http://botecodohamburguer11.vtto.com.br/,3,2026-11-26,2026-10-26T14:10:56Z,2026-11-26T19:18:55Z,,,,,,conn:gaierror
@@ -1050,7 +1050,7 @@ http://caipiraburguer.com.br/,site,,2,quebrado,conn,,http://caipiraburguer.com.b
 http://caipiraobeer.com.br/,site,,2,quebrado,conn,,http://caipiraobeer.com.br/,3,2026-11-18,2026-10-18T14:54:49Z,2026-11-18T18:31:08Z,,,,,,conn:gaierror
 http://caipirapetiscaria1.placeweb.site/,site,,2,quebrado,server,,http://caipirapetiscaria1.placeweb.site/,3,2026-11-20,2026-10-18T22:12:24Z,2026-11-20T18:20:10Z,,,,,,timeout
 http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site,site,,2,quebrado,conn,,http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site,4,2026-12-02,2026-10-26T13:34:52Z,2026-12-02T07:23:19Z,,,,,,conn:gaierror
-http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site/,site,,1,quebrado,server,,http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site/,3,2026-11-05,2026-11-02T16:50:59Z,2026-11-05T17:42:53Z,,,,,,timeout
+http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site/,site,,1,quebrado,conn,,http://cairesbreadbakeryrestaurantandsnackbar1.placeweb.site/,4,2026-12-05,2026-11-02T16:50:59Z,2026-12-05T18:28:52Z,,,,,,conn:gaierror
 http://caiubier.com.br/,site,,0,ok,ok,200,http://caiubier.com.br/,0,,2026-10-18T13:46:31Z,2026-11-17T18:48:07Z,2026-11-17T18:48:07Z,1,Home - Caiubier - Bar Boêmio!,,http://caiubier.com.br/carta-de-cerveja/,
 http://calcadaopastel.wix.com/,site,,1,quebrado,dead,404,https://calcadaopastel.wix.com/,3,2026-11-26,2026-10-26T14:15:03Z,2026-11-26T19:19:51Z,,,ConnectYourDomain Error | Wix.com,,,
 http://calcadaopastel.wix.com/calcadao-do-pastel,site,,2,quebrado,dead,404,https://calcadaopastel.wix.com/calcadao-do-pastel,3,2026-11-18,2026-10-18T15:07:52Z,2026-11-18T18:37:28Z,,,ConnectYourDomain Error | Wix.com,,,
@@ -1333,7 +1333,7 @@ http://chama.bobs.com.br/,site,,2,quebrado,conn,,http://chama.bobs.com.br/,2,202
 http://champignonpizzas.placeweb.site/,site,,2,quebrado,parked,200,http://champignonpizzas.placeweb.site/,4,2026-11-24,2026-10-23T14:46:46Z,2026-11-24T20:33:31Z,,,placeweb.site,,,
 http://changosrestaurante.wixsite.com/changosrestaurante,site,,2,ok,ok,200,https://changosrestaurante.wixsite.com/changosrestaurante,0,,2026-10-18T15:08:14Z,2026-11-17T19:08:01Z,2026-11-17T19:08:01Z,1,Home | changosrestaurante,,https://changosrestaurante.wixsite.com/changosrestaurante/menu,
 http://chapadafastfood.placeweb.site,site,,2,quebrado,conn,,http://chapadafastfood.placeweb.site,4,2026-12-03,2026-10-26T14:01:36Z,2026-12-03T12:10:11Z,,,,,,conn:gaierror
-http://chapadafastfood.placeweb.site/,site,,1,quebrado,server,,http://chapadafastfood.placeweb.site/,3,2026-11-05,2026-11-02T17:08:43Z,2026-11-05T17:41:31Z,,,,,,timeout
+http://chapadafastfood.placeweb.site/,site,,1,quebrado,conn,,http://chapadafastfood.placeweb.site/,4,2026-12-05,2026-11-02T17:08:43Z,2026-12-05T18:27:30Z,,,,,,conn:gaierror
 http://chapadapaulistarestaurante1.placeweb.site/,site,,2,quebrado,server,,http://chapadapaulistarestaurante1.placeweb.site/,4,2026-11-21,2026-10-18T15:36:31Z,2026-11-21T17:10:06Z,,,,,,timeout
 http://chapaquente.eucurto.net/,site,,2,quebrado,conn,,http://chapaquente.eucurto.net/,3,2026-11-18,2026-10-18T14:55:08Z,2026-11-18T18:31:18Z,,,,,,conn:gaierror
 http://chaparralcardapio.menudino.com/,plataforma,menudino,2,incerto,blocked,403,http://chaparralcardapio.menudino.com/,,,2026-10-18T15:34:00Z,2026-11-29T18:42:03Z,,,Attention Required! | Cloudflare,,,
@@ -1622,7 +1622,7 @@ http://cumas.placeweb.site/,site,,1,quebrado,conn,,http://cumas.placeweb.site/,4
 http://cuordicrema.com/,site,,0,quebrado,conn,,http://cuordicrema.com/,2,2026-11-18,2026-10-18T13:46:35Z,2026-11-18T18:24:26Z,2026-10-18T13:46:35Z,0,,,,conn:gaierror
 http://curingarestaurante.com.br/,site,,2,ok,ok,200,https://curingarestaurante.com.br/,0,,2026-10-18T15:02:57Z,2026-11-17T18:59:34Z,2026-11-17T18:59:34Z,1,Restaurante Curinga - Comida por quilo em São Carlos | Curinga Restaurante,https://www.ifood.com.br/delivery/sao-carlos-sp/curinga-restaurante--choperia-jardim-lutfalla/c7fb5648-d16c-44c7-b7bb-863cf9324d21,,
 http://curvadacostela.placeweb.site,site,,2,quebrado,conn,,http://curvadacostela.placeweb.site,4,2026-12-03,2026-10-26T13:59:10Z,2026-12-03T12:08:49Z,,,,,,conn:gaierror
-http://curvadacostela.placeweb.site/,site,,1,quebrado,server,,http://curvadacostela.placeweb.site/,3,2026-11-05,2026-11-02T16:57:11Z,2026-11-05T17:43:13Z,,,,,,timeout
+http://curvadacostela.placeweb.site/,site,,1,quebrado,conn,,http://curvadacostela.placeweb.site/,4,2026-12-05,2026-11-02T16:57:11Z,2026-12-05T18:29:12Z,,,,,,conn:gaierror
 http://curvadopeixe.com.br,site,,2,quebrado,conn,,http://curvadopeixe.com.br,3,2026-11-18,2026-10-18T14:48:17Z,2026-11-18T18:28:39Z,,,,,,conn:gaierror
 http://curvadopeixe.com.br/,site,,1,quebrado,conn,,http://curvadopeixe.com.br/,3,2026-11-19,2026-10-19T01:21:46Z,2026-11-19T18:44:03Z,,,,,,conn:gaierror
 http://daiitorestaurante1.placeweb.site,site,,2,quebrado,conn,,http://daiitorestaurante1.placeweb.site,4,2026-11-29,2026-10-25T14:21:15Z,2026-11-29T18:38:15Z,,,,,,conn:gaierror
@@ -1722,7 +1722,7 @@ http://diggy.menu/cardápioterranova,site,,2,quebrado,conn,,http://diggy.menu/ca
 http://diggy.menu/menu,site,,1,ok,ok,200,https://www.diggy.menu/menu,0,,2026-10-19T03:32:23Z,2026-11-18T18:34:51Z,2026-11-18T18:34:51Z,1,Estação do sabor - Igaratinga - Catálogo Digital Diggy,,,
 http://dihburguers.menudino.com/,plataforma,menudino,2,incerto,blocked,403,http://dihburguers.menudino.com/,,,2026-10-18T15:08:06Z,2026-11-29T18:22:47Z,,,Attention Required! | Cloudflare,,,
 http://dilicialanchesporcoes.placeweb.site,site,,2,quebrado,conn,,http://dilicialanchesporcoes.placeweb.site,4,2026-12-02,2026-10-26T13:44:58Z,2026-12-02T07:33:27Z,,,,,,conn:gaierror
-http://dilicialanchesporcoes.placeweb.site/,site,,1,quebrado,parked,200,http://dilicialanchesporcoes.placeweb.site/,3,2026-11-05,2026-11-02T17:05:53Z,2026-11-05T17:41:09Z,,,placeweb.site,,,
+http://dilicialanchesporcoes.placeweb.site/,site,,1,quebrado,conn,,http://dilicialanchesporcoes.placeweb.site/,4,2026-12-05,2026-11-02T17:05:53Z,2026-12-05T18:27:20Z,,,,,,conn:gaierror
 http://dimadrepizzaria.com.br,site,,2,ok,ok,200,https://dimadrepizzaria.com.br/,0,,2026-10-18T14:58:23Z,2026-11-17T18:57:55Z,2026-11-17T18:57:55Z,0,Di Madre,,,
 http://dimatteoacai.com.br/,site,,1,ok,ok,200,https://dimatteoacai.com.br/,0,,2026-11-02T16:46:59Z,2026-12-02T07:17:28Z,2026-12-02T07:17:28Z,1,Home - Di Matteo Açaí,,,
 http://dimatteoacai.com.br/bauru,site,,2,quebrado,redirect_home,200,https://dimatteoacai.alfalabs.com.br/#/filiais?filial_id=1085,3,2026-11-26,2026-10-26T13:20:34Z,2026-11-26T19:19:00Z,,,Di Matteo Açaí - Pedido online,,,
@@ -1776,7 +1776,7 @@ http://doceiraguaxupe.com.br/,site,,1,quebrado,conn,,http://doceiraguaxupe.com.b
 http://doceiraguaxupe.com.br/site,site,,2,quebrado,conn,,http://doceiraguaxupe.com.br/site,3,2026-11-18,2026-10-18T14:51:54Z,2026-11-18T18:29:59Z,,,,,,conn:gaierror
 http://doceirarene1.placeweb.site/,site,,2,quebrado,server,,http://doceirarene1.placeweb.site/,4,2026-11-21,2026-10-18T15:39:17Z,2026-11-21T17:12:16Z,,,,,,timeout
 http://docepandistribuidoraprodutosalimenticios.placeweb.site,site,,2,quebrado,conn,,http://docepandistribuidoraprodutosalimenticios.placeweb.site,4,2026-12-02,2026-10-26T13:49:40Z,2026-12-02T07:37:51Z,,,,,,conn:gaierror
-http://docepandistribuidoraprodutosalimenticios.placeweb.site/,site,,1,quebrado,parked,200,http://docepandistribuidoraprodutosalimenticios.placeweb.site/,3,2026-11-05,2026-11-02T17:07:45Z,2026-11-05T17:41:05Z,,,placeweb.site,,,
+http://docepandistribuidoraprodutosalimenticios.placeweb.site/,site,,1,quebrado,conn,,http://docepandistribuidoraprodutosalimenticios.placeweb.site/,4,2026-12-05,2026-11-02T17:07:45Z,2026-12-05T18:27:16Z,,,,,,conn:gaierror
 http://docepotinho.com.br,site,,2,quebrado,conn,,http://docepotinho.com.br,3,2026-11-18,2026-10-18T14:52:27Z,2026-11-18T18:30:13Z,,,,,,conn:gaierror
 http://docepotinho.com.br/,site,,1,quebrado,conn,,http://docepotinho.com.br/,3,2026-11-19,2026-10-19T03:31:04Z,2026-11-19T18:42:12Z,,,,,,conn:gaierror
 http://doceriachantilly.com.br/,site,,2,quebrado,conn,,http://doceriachantilly.com.br/,3,2026-11-18,2026-10-18T14:57:01Z,2026-11-18T18:32:02Z,,,,,,conn:gaierror
@@ -1822,7 +1822,7 @@ http://domsabormarmitariaa.menudino.com/,plataforma,menudino,2,incerto,blocked,4
 http://domsaborrestaurante.com/,site,,2,quebrado,conn,,http://domsaborrestaurante.com/,3,2026-11-18,2026-10-18T14:54:51Z,2026-11-18T18:31:10Z,,,,,,conn:gaierror
 http://dona-meire.negocio.site/,site,,2,quebrado,dead,404,https://dona-meire.negocio.site/,3,2026-11-18,2026-10-18T15:10:07Z,2026-11-18T18:40:05Z,,,Error 404 (Not Found)!!1,,,
 http://donaamelia.placeweb.site,site,,2,quebrado,conn,,http://donaamelia.placeweb.site,4,2026-12-02,2026-10-26T13:40:22Z,2026-12-02T07:28:59Z,,,,,,conn:gaierror
-http://donaamelia.placeweb.site/,site,,1,quebrado,server,,http://donaamelia.placeweb.site/,3,2026-11-05,2026-11-02T16:48:59Z,2026-11-05T17:42:57Z,,,,,,timeout
+http://donaamelia.placeweb.site/,site,,1,quebrado,conn,,http://donaamelia.placeweb.site/,4,2026-12-05,2026-11-02T16:48:59Z,2026-12-05T18:28:56Z,,,,,,conn:gaierror
 http://donaana3.placeweb.site/,site,,2,quebrado,conn,,http://donaana3.placeweb.site/,4,2026-12-03,2026-10-26T14:08:18Z,2026-12-03T12:16:35Z,,,,,,conn:gaierror
 http://donaanamassa.com.br/,site,,2,incerto,blocked,,http://donaanamassa.com.br/,,,2026-10-18T14:50:14Z,2026-11-29T18:19:28Z,,,,,,robots.txt
 http://donaangela2.placeweb.site,site,,2,quebrado,conn,,http://donaangela2.placeweb.site,4,2026-12-02,2026-10-26T13:32:18Z,2026-12-02T07:22:39Z,,,,,,conn:gaierror
@@ -1920,7 +1920,7 @@ http://edomaesushibar.hospedagemdesites.ws,site,,2,incerto,blocked,403,http://ed
 http://edsonrodriguesjl.com/,site,,2,quebrado,conn,,http://edsonrodriguesjl.com/,3,2026-11-18,2026-10-18T14:45:15Z,2026-11-18T18:27:29Z,,,,,,conn:gaierror
 http://edubardeminas.com.br/,site,,2,ok,ok,200,https://edubardeminas.com.br/,0,,2026-10-18T14:44:18Z,2026-11-17T19:01:45Z,2026-11-17T19:01:45Z,1,Edú Bar de Minas | Bar Mineiro em Campinas há 18 Anos,,https://edubardeminas.com.br/cardapio.html,
 http://eealbertobacan.placeweb.site,site,,2,quebrado,conn,,http://eealbertobacan.placeweb.site,4,2026-12-02,2026-10-26T13:43:08Z,2026-12-02T07:31:41Z,,,,,,conn:gaierror
-http://eealbertobacan.placeweb.site/,site,,1,quebrado,server,,http://eealbertobacan.placeweb.site/,3,2026-11-05,2026-11-02T16:59:49Z,2026-11-05T17:41:47Z,,,,,,timeout
+http://eealbertobacan.placeweb.site/,site,,1,quebrado,conn,,http://eealbertobacan.placeweb.site/,4,2026-12-05,2026-11-02T16:59:49Z,2026-12-05T18:27:46Z,,,,,,conn:gaierror
 http://eijopastelaria1.placeweb.site,site,,2,quebrado,server,,http://eijopastelaria1.placeweb.site,4,2026-11-20,2026-10-18T15:21:13Z,2026-11-20T18:17:50Z,,,,,,timeout
 http://eijopastelaria1.placeweb.site/,site,,1,quebrado,conn,,http://eijopastelaria1.placeweb.site/,4,2026-11-29,2026-10-26T16:40:36Z,2026-11-29T18:31:09Z,,,,,,conn:gaierror
 http://elainepaesedoces.placeweb.site,site,,2,quebrado,parked,200,http://elainepaesedoces.placeweb.site,4,2026-11-21,2026-10-18T15:25:25Z,2026-11-21T16:59:06Z,,,placeweb.site,,,
@@ -3527,7 +3527,7 @@ http://marazul3.placeweb.site/,site,,1,quebrado,conn,,http://marazul3.placeweb.s
 http://marazul7.placeweb.site,site,,2,quebrado,server,,http://marazul7.placeweb.site,4,2026-11-21,2026-10-18T15:29:03Z,2026-11-21T17:03:12Z,,,,,,timeout
 http://marazul7.placeweb.site/,site,,1,quebrado,conn,,http://marazul7.placeweb.site/,4,2026-11-29,2026-10-26T16:36:40Z,2026-11-29T18:24:03Z,,,,,,conn:gaierror
 http://marazulrestaurante.placeweb.site,site,,2,quebrado,conn,,http://marazulrestaurante.placeweb.site,3,2026-11-29,2026-10-26T13:31:02Z,2026-11-29T18:40:35Z,,,,,,conn:gaierror
-http://marazulrestaurante.placeweb.site/,site,,1,quebrado,server,,http://marazulrestaurante.placeweb.site/,3,2026-11-05,2026-11-02T17:08:05Z,2026-11-05T17:41:41Z,,,,,,timeout
+http://marazulrestaurante.placeweb.site/,site,,1,quebrado,conn,,http://marazulrestaurante.placeweb.site/,4,2026-12-05,2026-11-02T17:08:05Z,2026-12-05T18:27:40Z,,,,,,conn:gaierror
 http://marbellesjc.com.br/,site,,2,quebrado,conn,,http://marbellesjc.com.br/,3,2026-11-18,2026-10-18T14:53:31Z,2026-11-18T18:30:37Z,,,,,,conn:gaierror
 http://marcialanches2.placeweb.site,site,,2,quebrado,conn,,http://marcialanches2.placeweb.site,4,2026-12-02,2026-10-26T13:39:36Z,2026-12-02T07:27:53Z,,,,,,conn:gaierror
 http://marcialanches2.placeweb.site/,site,,1,quebrado,conn,,http://marcialanches2.placeweb.site/,4,2026-12-04,2026-11-02T17:11:51Z,2026-12-04T18:27:04Z,,,,,,conn:gaierror
@@ -3768,7 +3768,7 @@ http://mobile.guiamais.com.br/menu,site,,1,quebrado,redirect_home,200,https://ww
 http://mocapiracicaba.cardapex.com.br/,site,,2,ok,ok,200,https://app.cardapex.com.br/site-desativado/4fcaa125-e2a1-49d6-b3f7-0ed431b27f92/,0,,2026-10-18T14:50:10Z,2026-11-17T18:54:55Z,2026-11-17T18:54:55Z,1,Cardapex » Cardápio de Pedidos On-line,,,
 http://mochicabistro.coz.br/,site,,2,ok,ok,200,http://mochicabistro.coz.br/,0,,2026-10-18T15:04:05Z,2026-11-17T18:58:06Z,2026-11-17T18:58:06Z,0,Mochica Bistró | Restaurante Peruano,,,
 http://mocofavadocazuza1.placeweb.site,site,,2,quebrado,conn,,http://mocofavadocazuza1.placeweb.site,4,2026-12-02,2026-10-26T13:41:04Z,2026-12-02T07:29:29Z,,,,,,conn:gaierror
-http://mocofavadocazuza1.placeweb.site/,site,,1,quebrado,server,,http://mocofavadocazuza1.placeweb.site/,3,2026-11-05,2026-11-02T16:48:27Z,2026-11-05T17:41:33Z,,,,,,timeout
+http://mocofavadocazuza1.placeweb.site/,site,,1,quebrado,conn,,http://mocofavadocazuza1.placeweb.site/,4,2026-12-05,2026-11-02T16:48:27Z,2026-12-05T18:27:32Z,,,,,,conn:gaierror
 http://moendarestaurante.placeweb.site/,site,,2,quebrado,server,,http://moendarestaurante.placeweb.site/,4,2026-11-21,2026-10-18T22:09:48Z,2026-11-21T17:18:26Z,,,,,,timeout
 http://moisasgrill.placeweb.site/,site,,2,quebrado,conn,,http://moisasgrill.placeweb.site/,4,2026-12-02,2026-10-26T13:39:54Z,2026-12-02T07:28:23Z,,,,,,conn:gaierror
 http://monalisa-hotdog-restaurant.negocio.site/,site,,2,quebrado,dead,404,https://monalisa-hotdog-restaurant.negocio.site/,3,2026-11-18,2026-10-18T15:07:57Z,2026-11-18T18:37:42Z,,,Error 404 (Not Found)!!1,,,
@@ -3895,7 +3895,7 @@ http://newnessgourmet.com.br/,site,,2,ok,ok,200,https://www.newnessgourmet.com.b
 http://newpointcitypizzaria1.placeweb.site/,site,,2,quebrado,server,,http://newpointcitypizzaria1.placeweb.site/,4,2026-11-20,2026-10-18T15:20:25Z,2026-11-20T18:16:52Z,,,,,,timeout
 http://nfespetinhosepicanha.placeweb.site/,site,,2,quebrado,server,,http://nfespetinhosepicanha.placeweb.site/,3,2026-11-18,2026-10-18T15:14:02Z,2026-11-18T18:37:14Z,,,,,,timeout
 http://nhack.placeweb.site,site,,2,quebrado,conn,,http://nhack.placeweb.site,4,2026-12-02,2026-10-26T13:39:08Z,2026-12-02T07:27:29Z,,,,,,conn:gaierror
-http://nhack.placeweb.site/,site,,1,quebrado,server,,http://nhack.placeweb.site/,3,2026-11-05,2026-11-02T16:52:39Z,2026-11-05T17:43:15Z,,,,,,timeout
+http://nhack.placeweb.site/,site,,1,quebrado,conn,,http://nhack.placeweb.site/,4,2026-12-05,2026-11-02T16:52:39Z,2026-12-05T18:29:14Z,,,,,,conn:gaierror
 http://nhacpizzaria.com.br/,site,,2,quebrado,conn,,http://nhacpizzaria.com.br/,3,2026-11-18,2026-10-18T14:59:50Z,2026-11-18T18:33:09Z,,,,,,conn:gaierror
 http://nicanorrestaurante.com.br,site,,2,quebrado,conn,,http://nicanorrestaurante.com.br,3,2026-11-18,2026-10-18T15:02:46Z,2026-11-18T18:34:26Z,,,,,,conn:gaierror
 http://nicanorrestaurante.com.br/,site,,1,quebrado,conn,,http://nicanorrestaurante.com.br/,3,2026-11-26,2026-10-26T14:10:44Z,2026-11-26T19:18:11Z,,,,,,conn:gaierror
@@ -3975,9 +3975,9 @@ http://novapadariapaocia.placeweb.site/,site,,1,quebrado,conn,,http://novapadari
 http://novapaulistalimeira.com.br,site,,2,ok,ok,200,https://novapaulistalimeira.com.br/,0,,2026-10-18T14:55:53Z,2026-11-17T19:04:41Z,2026-11-17T19:04:41Z,1,"Nova Paulista Limeira Padaria e Bagueteria | A melhor padaria e bagueteria de Limeira - Aceitamos encomendas, peça por t",https://www.ifood.com.br/delivery/limeira-sp/padaria-nova-paulista-centro/10d99dbb-c41b-4577-8874-ec4b7836bc12,https://novapaulistalimeira.com.br/cardapio-nova-paulista/,
 http://novapaulistalimeira.com.br/,site,,1,ok,ok,200,https://novapaulistalimeira.com.br/,0,,2026-10-18T15:41:12Z,2026-11-17T18:49:55Z,2026-11-17T18:49:55Z,1,"Nova Paulista Limeira Padaria e Bagueteria | A melhor padaria e bagueteria de Limeira - Aceitamos encomendas, peça por t",https://www.ifood.com.br/delivery/limeira-sp/padaria-nova-paulista-centro/10d99dbb-c41b-4577-8874-ec4b7836bc12,https://novapaulistalimeira.com.br/cardapio-nova-paulista/,
 http://novaperolapaesedoces1.placeweb.site,site,,2,quebrado,conn,,http://novaperolapaesedoces1.placeweb.site,3,2026-11-30,2026-10-26T13:56:36Z,2026-11-30T19:31:42Z,,,,,,conn:gaierror
-http://novaperolapaesedoces1.placeweb.site/,site,,1,quebrado,parked,200,http://novaperolapaesedoces1.placeweb.site/,3,2026-11-05,2026-11-02T17:01:39Z,2026-11-05T17:41:03Z,,,placeweb.site,,,
+http://novaperolapaesedoces1.placeweb.site/,site,,1,quebrado,conn,,http://novaperolapaesedoces1.placeweb.site/,4,2026-12-05,2026-11-02T17:01:39Z,2026-12-05T18:27:14Z,,,,,,conn:gaierror
 http://novaprincesapadaria.placeweb.site,site,,2,quebrado,conn,,http://novaprincesapadaria.placeweb.site,4,2026-12-02,2026-10-26T13:32:22Z,2026-12-02T07:22:41Z,,,,,,conn:gaierror
-http://novaprincesapadaria.placeweb.site/,site,,1,quebrado,server,,http://novaprincesapadaria.placeweb.site/,3,2026-11-05,2026-11-02T16:50:57Z,2026-11-05T17:43:11Z,,,,,,timeout
+http://novaprincesapadaria.placeweb.site/,site,,1,quebrado,conn,,http://novaprincesapadaria.placeweb.site/,4,2026-12-05,2026-11-02T16:50:57Z,2026-12-05T18:29:10Z,,,,,,conn:gaierror
 http://novariopaivapadaria1.placeweb.site/,site,,2,quebrado,parked,200,http://novariopaivapadaria1.placeweb.site/,4,2026-11-20,2026-10-18T15:17:47Z,2026-11-20T18:14:08Z,,,placeweb.site,,,
 http://novasabor.wabiz.delivery/,site,,2,incerto,blocked,403,http://novasabor.wabiz.delivery/,,,2026-10-18T15:10:31Z,2026-11-29T18:24:08Z,,,Attention Required! | Cloudflare,,,
 http://novasantaterezinha1.placeweb.site,site,,2,quebrado,parked,200,http://novasantaterezinha1.placeweb.site,4,2026-11-21,2026-10-18T15:23:17Z,2026-11-21T16:58:32Z,,,placeweb.site,,,
@@ -4191,7 +4191,7 @@ http://padariabemtevi1.placeweb.site/,site,,1,quebrado,conn,,http://padariabemte
 http://padariaberta.com.br/,site,,2,quebrado,conn,,http://padariaberta.com.br/,3,2026-11-18,2026-10-18T14:48:18Z,2026-11-18T18:28:39Z,,,,,,conn:gaierror
 http://padariabetoni.com.br/,site,,2,quebrado,conn,,http://padariabetoni.com.br/,3,2026-11-18,2026-10-18T14:52:57Z,2026-11-18T18:30:25Z,,,,,,conn:gaierror
 http://padariabigpao7.placeweb.site,site,,2,quebrado,conn,,http://padariabigpao7.placeweb.site,4,2026-12-02,2026-10-26T13:46:26Z,2026-12-02T07:34:47Z,,,,,,conn:gaierror
-http://padariabigpao7.placeweb.site/,site,,1,quebrado,server,,http://padariabigpao7.placeweb.site/,3,2026-11-05,2026-11-02T17:09:33Z,2026-11-05T17:43:19Z,,,,,,timeout
+http://padariabigpao7.placeweb.site/,site,,1,quebrado,conn,,http://padariabigpao7.placeweb.site/,4,2026-12-05,2026-11-02T17:09:33Z,2026-12-05T18:29:18Z,,,,,,conn:gaierror
 http://padariaboapraca2.placeweb.site,site,,2,quebrado,conn,,http://padariaboapraca2.placeweb.site,3,2026-12-02,2026-10-26T14:00:10Z,2026-12-02T07:34:03Z,,,,,,conn:gaierror
 http://padariaboapraca2.placeweb.site/,site,,1,quebrado,conn,,http://padariaboapraca2.placeweb.site/,4,2026-12-04,2026-11-02T16:54:45Z,2026-12-04T18:27:16Z,,,,,,conn:gaierror
 http://padariabocadoforno3.placeweb.site,site,,2,quebrado,server,,http://padariabocadoforno3.placeweb.site,4,2026-11-24,2026-10-23T14:36:20Z,2026-11-24T20:24:20Z,,,,,,timeout
@@ -4201,7 +4201,7 @@ http://padariabomdia1.placeweb.site,site,,2,quebrado,server,,http://padariabomdi
 http://padariabomdia1.placeweb.site/,site,,1,quebrado,conn,,http://padariabomdia1.placeweb.site/,4,2026-11-28,2026-10-26T16:27:20Z,2026-11-28T18:03:05Z,,,,,,conn:gaierror
 http://padariabompao.placeweb.site/,site,,2,quebrado,server,,http://padariabompao.placeweb.site/,4,2026-11-21,2026-10-18T15:33:51Z,2026-11-21T17:07:40Z,,,,,,timeout
 http://padariabompao3.placeweb.site,site,,2,quebrado,conn,,http://padariabompao3.placeweb.site,4,2026-12-02,2026-10-26T13:52:16Z,2026-12-02T07:40:23Z,,,,,,conn:gaierror
-http://padariabompao3.placeweb.site/,site,,1,quebrado,server,,http://padariabompao3.placeweb.site/,3,2026-11-05,2026-11-02T17:09:29Z,2026-11-05T17:42:05Z,,,,,,timeout
+http://padariabompao3.placeweb.site/,site,,1,quebrado,conn,,http://padariabompao3.placeweb.site/,4,2026-12-05,2026-11-02T17:09:29Z,2026-12-05T18:28:04Z,,,,,,conn:gaierror
 http://padariabrancadeneve.placeweb.site/,site,,2,quebrado,conn,,http://padariabrancadeneve.placeweb.site/,4,2026-12-02,2026-10-26T13:35:54Z,2026-12-02T07:24:33Z,,,,,,conn:gaierror
 http://padariabraseiro1.placeweb.site,site,,2,quebrado,server,,http://padariabraseiro1.placeweb.site,3,2026-11-18,2026-10-18T15:24:35Z,2026-11-18T18:38:17Z,,,,,,timeout
 http://padariabraseiro1.placeweb.site/,site,,1,quebrado,conn,,http://padariabraseiro1.placeweb.site/,3,2026-11-26,2026-10-26T16:25:22Z,2026-11-26T19:20:34Z,,,,,,conn:gaierror
@@ -4234,11 +4234,11 @@ http://padariaceara1.placeweb.site,site,,2,quebrado,server,,http://padariaceara1
 http://padariaceara1.placeweb.site/,site,,1,quebrado,conn,,http://padariaceara1.placeweb.site/,4,2026-11-29,2026-10-26T14:13:19Z,2026-11-29T18:27:19Z,,,,,,conn:gaierror
 http://padariacentralmirante1.placeweb.site/,site,,2,quebrado,server,,http://padariacentralmirante1.placeweb.site/,4,2026-11-20,2026-10-18T15:16:27Z,2026-11-20T18:12:24Z,,,,,,timeout
 http://padariacharlespotel1.placeweb.site,site,,2,quebrado,conn,,http://padariacharlespotel1.placeweb.site,4,2026-12-02,2026-10-26T13:39:22Z,2026-12-02T07:27:39Z,,,,,,conn:gaierror
-http://padariacharlespotel1.placeweb.site/,site,,1,quebrado,server,,http://padariacharlespotel1.placeweb.site/,3,2026-11-05,2026-11-02T17:05:05Z,2026-11-05T17:41:35Z,,,,,,timeout
+http://padariacharlespotel1.placeweb.site/,site,,1,quebrado,conn,,http://padariacharlespotel1.placeweb.site/,4,2026-12-05,2026-11-02T17:05:05Z,2026-12-05T18:27:34Z,,,,,,conn:gaierror
 http://padariacharmosa.placeweb.site,site,,2,quebrado,conn,,http://padariacharmosa.placeweb.site,4,2026-12-03,2026-10-26T14:01:10Z,2026-12-03T12:09:37Z,,,,,,conn:gaierror
 http://padariacharmosa.placeweb.site/,site,,1,quebrado,conn,,http://padariacharmosa.placeweb.site/,4,2026-12-04,2026-11-02T16:48:42Z,2026-12-04T18:24:54Z,,,,,,conn:gaierror
 http://padariacidade1.placeweb.site,site,,2,quebrado,conn,,http://padariacidade1.placeweb.site,4,2026-12-02,2026-10-26T13:38:10Z,2026-12-02T07:26:45Z,,,,,,conn:gaierror
-http://padariacidade1.placeweb.site/,site,,1,quebrado,parked,200,http://padariacidade1.placeweb.site/,3,2026-11-05,2026-11-02T17:04:27Z,2026-11-05T17:41:07Z,,,placeweb.site,,,
+http://padariacidade1.placeweb.site/,site,,1,quebrado,conn,,http://padariacidade1.placeweb.site/,4,2026-12-05,2026-11-02T17:04:27Z,2026-12-05T18:27:18Z,,,,,,conn:gaierror
 http://padariacincinato.com.br/contato.html,site,,2,ok,ok,200,http://padariacincinato.com.br/contato.html,0,,2026-10-18T14:46:14Z,2026-11-17T18:53:21Z,2026-11-17T18:53:21Z,0,Padaria Cincinato,,http://padariacincinato.com.br/cardapio.html,
 http://padariacolinasdosol.com.br/cardapio/Main.php?MagID=6&MagNo=17,site,,1,ok,ok,200,http://padariacolinasdosol.com.br/cardapio/Main.php?MagID=6&MagNo=17,0,,2026-10-18T15:41:52Z,2026-11-17T18:49:29Z,2026-11-17T18:49:29Z,0,Padaria Colinas do Sol - Cardpio,,,
 http://padariacolonial.wix.com/,site,,1,quebrado,dead,404,https://padariacolonial.wix.com/,3,2026-11-26,2026-10-26T14:14:17Z,2026-11-26T19:20:53Z,,,ConnectYourDomain Error | Wix.com,,,
@@ -4318,7 +4318,7 @@ http://padariaeconfeitariadapedreira.placeweb.site/,site,,1,quebrado,conn,,http:
 http://padariaeconfeitariaditalia.placeweb.site,site,,2,quebrado,server,,http://padariaeconfeitariaditalia.placeweb.site,4,2026-11-20,2026-10-18T15:10:36Z,2026-11-20T18:08:30Z,,,,,,timeout
 http://padariaeconfeitariaditalia.placeweb.site/,site,,1,quebrado,conn,,http://padariaeconfeitariaditalia.placeweb.site/,4,2026-11-28,2026-10-26T16:34:18Z,2026-11-28T18:15:09Z,,,,,,conn:gaierror
 http://padariaeconfeitariajardimluiza.placeweb.site,site,,2,quebrado,conn,,http://padariaeconfeitariajardimluiza.placeweb.site,4,2026-12-03,2026-10-26T14:08:10Z,2026-12-03T12:16:33Z,,,,,,conn:gaierror
-http://padariaeconfeitariajardimluiza.placeweb.site/,site,,1,quebrado,server,,http://padariaeconfeitariajardimluiza.placeweb.site/,3,2026-11-05,2026-11-02T17:05:25Z,2026-11-05T17:43:01Z,,,,,,timeout
+http://padariaeconfeitariajardimluiza.placeweb.site/,site,,1,quebrado,conn,,http://padariaeconfeitariajardimluiza.placeweb.site/,4,2026-12-05,2026-11-02T17:05:25Z,2026-12-05T18:29:00Z,,,,,,conn:gaierror
 http://padariaeconfeitariajcsanches1.placeweb.site,site,,2,quebrado,server,,http://padariaeconfeitariajcsanches1.placeweb.site,4,2026-11-20,2026-10-18T14:02:49Z,2026-11-20T18:03:42Z,,,,,,timeout
 http://padariaeconfeitariajcsanches1.placeweb.site/,site,,1,quebrado,conn,,http://padariaeconfeitariajcsanches1.placeweb.site/,4,2026-11-28,2026-10-26T16:33:50Z,2026-11-28T18:13:51Z,,,,,,conn:gaierror
 http://padariaeconfeitarialuardeprata1.placeweb.site/,site,,2,quebrado,server,,http://padariaeconfeitarialuardeprata1.placeweb.site/,4,2026-11-21,2026-10-18T15:28:49Z,2026-11-21T17:02:06Z,,,,,,timeout
@@ -4477,7 +4477,7 @@ http://padariamassapura5.placeweb.site/,site,,1,quebrado,conn,,http://padariamas
 http://padariamercadomoreira.placeweb.site,site,,2,quebrado,server,,http://padariamercadomoreira.placeweb.site,4,2026-11-24,2026-10-23T14:50:22Z,2026-11-24T20:36:30Z,,,,,,timeout
 http://padariamercadomoreira.placeweb.site/,site,,1,quebrado,conn,,http://padariamercadomoreira.placeweb.site/,4,2026-11-29,2026-10-26T16:43:32Z,2026-11-29T18:36:43Z,,,,,,conn:gaierror
 http://padariamerceariajoisin.placeweb.site,site,,2,quebrado,conn,,http://padariamerceariajoisin.placeweb.site,4,2026-12-03,2026-10-26T14:02:34Z,2026-12-03T12:11:05Z,,,,,,conn:gaierror
-http://padariamerceariajoisin.placeweb.site/,site,,1,quebrado,server,,http://padariamerceariajoisin.placeweb.site/,3,2026-11-05,2026-11-02T17:12:10Z,2026-11-05T17:41:43Z,,,,,,timeout
+http://padariamerceariajoisin.placeweb.site/,site,,1,quebrado,conn,,http://padariamerceariajoisin.placeweb.site/,4,2026-12-05,2026-11-02T17:12:10Z,2026-12-05T18:27:42Z,,,,,,conn:gaierror
 http://padariamerceariarainha1.placeweb.site/,site,,2,quebrado,parked,200,http://padariamerceariarainha1.placeweb.site/,4,2026-11-21,2026-10-18T15:37:13Z,2026-11-21T17:10:26Z,,,placeweb.site,,,
 http://padariamichelli.com.br,site,,2,ok,ok,200,https://www.padariamichelli.com.br/,0,,2026-10-18T15:04:39Z,2026-11-17T19:05:06Z,2026-11-17T19:05:06Z,1,Padaria Michelli,,,
 http://padariamichelli.com.br/,site,,1,ok,ok,200,https://www.padariamichelli.com.br/,0,,2026-10-18T15:05:35Z,2026-11-17T19:03:57Z,2026-11-17T19:03:57Z,1,Padaria Michelli,,,
@@ -4534,7 +4534,7 @@ http://padarianovapaobom2.placeweb.site,site,,2,quebrado,server,,http://padarian
 http://padarianovapaobom2.placeweb.site/,site,,1,quebrado,conn,,http://padarianovapaobom2.placeweb.site/,4,2026-11-29,2026-10-26T14:35:33Z,2026-11-29T18:29:51Z,,,,,,conn:gaierror
 http://padarianovapresidente1.placeweb.site/,site,,2,quebrado,conn,,http://padarianovapresidente1.placeweb.site/,4,2026-12-02,2026-10-26T13:38:34Z,2026-12-02T07:27:03Z,,,,,,conn:gaierror
 http://padarianovariodouro.placeweb.site,site,,2,quebrado,conn,,http://padarianovariodouro.placeweb.site,4,2026-12-02,2026-10-26T13:42:14Z,2026-12-02T07:30:45Z,,,,,,conn:gaierror
-http://padarianovariodouro.placeweb.site/,site,,1,quebrado,server,,http://padarianovariodouro.placeweb.site/,3,2026-11-05,2026-11-02T16:54:55Z,2026-11-05T17:41:55Z,,,,,,timeout
+http://padarianovariodouro.placeweb.site/,site,,1,quebrado,conn,,http://padarianovariodouro.placeweb.site/,4,2026-12-05,2026-11-02T16:54:55Z,2026-12-05T18:27:54Z,,,,,,conn:gaierror
 http://padarianovaunida1.placeweb.site,site,,2,quebrado,conn,,http://padarianovaunida1.placeweb.site,4,2026-12-02,2026-10-26T13:48:06Z,2026-12-02T07:36:11Z,,,,,,conn:gaierror
 http://padarianovaunida1.placeweb.site/,site,,1,quebrado,conn,,http://padarianovaunida1.placeweb.site/,4,2026-12-04,2026-11-02T16:49:57Z,2026-12-04T18:32:20Z,,,,,,conn:gaierror
 http://padariaoliveira.com.br/,site,,2,ok,ok,200,http://padariaoliveira.com.br/,0,,2026-10-18T14:55:14Z,2026-11-17T18:56:48Z,2026-11-17T18:56:48Z,0,Padaria Oliveira,,,
@@ -4561,7 +4561,7 @@ http://padariapaodemel23.placeweb.site/,site,,1,quebrado,conn,,http://padariapao
 http://padariapaodemelaracariguama.placeweb.site,site,,2,quebrado,server,,http://padariapaodemelaracariguama.placeweb.site,4,2026-11-24,2026-10-23T14:38:22Z,2026-11-24T20:26:38Z,,,,,,timeout
 http://padariapaodemelaracariguama.placeweb.site/,site,,1,quebrado,conn,,http://padariapaodemelaracariguama.placeweb.site/,4,2026-11-29,2026-10-26T14:31:35Z,2026-11-29T18:23:43Z,,,,,,conn:gaierror
 http://padariapaodeouro13.placeweb.site,site,,2,quebrado,conn,,http://padariapaodeouro13.placeweb.site,4,2026-12-02,2026-10-26T13:53:54Z,2026-12-02T07:42:17Z,,,,,,conn:gaierror
-http://padariapaodeouro13.placeweb.site/,site,,1,quebrado,parked,200,http://padariapaodeouro13.placeweb.site/,3,2026-11-05,2026-11-02T17:13:09Z,2026-11-05T17:40:57Z,,,placeweb.site,,,
+http://padariapaodeouro13.placeweb.site/,site,,1,quebrado,conn,,http://padariapaodeouro13.placeweb.site/,4,2026-12-05,2026-11-02T17:13:09Z,2026-12-05T18:27:08Z,,,,,,conn:gaierror
 http://padariapaodoceu2.placeweb.site,site,,2,quebrado,server,,http://padariapaodoceu2.placeweb.site,4,2026-11-21,2026-10-18T15:32:05Z,2026-11-21T17:05:40Z,,,,,,timeout
 http://padariapaodoceu2.placeweb.site/,site,,1,quebrado,conn,,http://padariapaodoceu2.placeweb.site/,4,2026-11-28,2026-10-26T14:23:35Z,2026-11-28T18:01:09Z,,,,,,conn:gaierror
 http://padariapaododia1.placeweb.site,site,,2,quebrado,server,,http://padariapaododia1.placeweb.site,4,2026-11-24,2026-10-23T14:52:30Z,2026-11-24T20:38:38Z,,,,,,timeout
@@ -4623,7 +4623,7 @@ http://padariarainhadoslagos.placeweb.site,site,,2,quebrado,server,,http://padar
 http://padariarainhadoslagos.placeweb.site/,site,,1,quebrado,conn,,http://padariarainhadoslagos.placeweb.site/,4,2026-11-28,2026-10-26T14:31:51Z,2026-11-28T18:03:25Z,,,,,,conn:gaierror
 http://padariarainhadosmananciais1.placeweb.site/,site,,2,quebrado,server,,http://padariarainhadosmananciais1.placeweb.site/,4,2026-11-20,2026-10-18T15:06:15Z,2026-11-20T18:04:48Z,,,,,,timeout
 http://padariarealeza.placeweb.site,site,,2,quebrado,conn,,http://padariarealeza.placeweb.site,4,2026-12-02,2026-10-26T13:44:28Z,2026-12-02T07:33:05Z,,,,,,conn:gaierror
-http://padariarealeza.placeweb.site/,site,,1,quebrado,server,,http://padariarealeza.placeweb.site/,3,2026-11-05,2026-11-02T19:51:37Z,2026-11-05T17:41:39Z,,,,,,timeout
+http://padariarealeza.placeweb.site/,site,,1,quebrado,conn,,http://padariarealeza.placeweb.site/,4,2026-12-05,2026-11-02T19:51:37Z,2026-12-05T18:27:38Z,,,,,,conn:gaierror
 http://padariarenascer.com.br,site,,2,quebrado,conn,,http://padariarenascer.com.br,3,2026-11-18,2026-10-18T14:52:23Z,2026-11-18T18:30:12Z,,,,,,conn:gaierror
 http://padariarenascer.com.br/,site,,1,quebrado,conn,,http://padariarenascer.com.br/,3,2026-11-19,2026-10-19T03:30:32Z,2026-11-19T18:43:23Z,,,,,,conn:gaierror
 http://padariasamambaia.placeweb.site/,site,,2,quebrado,conn,,http://padariasamambaia.placeweb.site/,4,2026-11-25,2026-10-24T14:01:48Z,2026-11-25T19:40:01Z,,,,,,conn:gaierror
@@ -4917,7 +4917,7 @@ http://panificadorakidelicia16.placeweb.site/,site,,1,quebrado,conn,,http://pani
 http://panificadoralala1.placeweb.site,site,,2,quebrado,server,,http://panificadoralala1.placeweb.site,4,2026-11-21,2026-10-18T15:29:53Z,2026-11-21T17:03:28Z,,,,,,timeout
 http://panificadoralala1.placeweb.site/,site,,1,quebrado,conn,,http://panificadoralala1.placeweb.site/,4,2026-11-28,2026-10-26T16:31:45Z,2026-11-28T18:10:13Z,,,,,,conn:gaierror
 http://panificadoralasemolinalima.placeweb.site,site,,2,quebrado,conn,,http://panificadoralasemolinalima.placeweb.site,4,2026-12-02,2026-10-26T13:41:16Z,2026-12-02T07:29:37Z,,,,,,conn:gaierror
-http://panificadoralasemolinalima.placeweb.site/,site,,1,quebrado,server,,http://panificadoralasemolinalima.placeweb.site/,3,2026-11-05,2026-11-02T16:59:35Z,2026-11-05T17:43:21Z,,,,,,timeout
+http://panificadoralasemolinalima.placeweb.site/,site,,1,quebrado,conn,,http://panificadoralasemolinalima.placeweb.site/,4,2026-12-05,2026-11-02T16:59:35Z,2026-12-05T18:29:20Z,,,,,,conn:gaierror
 http://panificadoraleoneza1.placeweb.site,site,,2,quebrado,conn,,http://panificadoraleoneza1.placeweb.site,4,2026-12-02,2026-10-26T13:48:22Z,2026-12-02T07:36:37Z,,,,,,conn:gaierror
 http://panificadoraleoneza1.placeweb.site/,site,,1,quebrado,conn,,http://panificadoraleoneza1.placeweb.site/,4,2026-12-04,2026-11-02T17:05:43Z,2026-12-04T18:38:06Z,,,,,,conn:gaierror
 http://panificadoralindoia.placeweb.site,site,,2,quebrado,conn,,http://panificadoralindoia.placeweb.site,4,2026-11-25,2026-10-24T13:59:55Z,2026-11-25T19:38:01Z,,,,,,conn:gaierror
@@ -4938,7 +4938,7 @@ http://panificadoramarengo.com.br/,site,,1,quebrado,conn,,http://panificadoramar
 http://panificadoramarpao.placeweb.site/,site,,2,quebrado,parked,200,http://panificadoramarpao.placeweb.site/,4,2026-11-20,2026-10-18T15:17:53Z,2026-11-20T18:14:08Z,,,placeweb.site,,,
 http://panificadoramasp1.placeweb.site/,site,,2,quebrado,server,,http://panificadoramasp1.placeweb.site/,3,2026-11-23,2026-10-23T14:33:38Z,2026-11-23T18:28:16Z,,,,,,timeout
 http://panificadoramassarica.placeweb.site,site,,2,quebrado,conn,,http://panificadoramassarica.placeweb.site,4,2026-12-02,2026-10-26T13:38:42Z,2026-12-02T07:27:09Z,,,,,,conn:gaierror
-http://panificadoramassarica.placeweb.site/,site,,1,quebrado,server,,http://panificadoramassarica.placeweb.site/,3,2026-11-05,2026-11-02T17:05:47Z,2026-11-05T17:41:57Z,,,,,,timeout
+http://panificadoramassarica.placeweb.site/,site,,1,quebrado,conn,,http://panificadoramassarica.placeweb.site/,4,2026-12-05,2026-11-02T17:05:47Z,2026-12-05T18:27:56Z,,,,,,conn:gaierror
 http://panificadoramazon1.placeweb.site/,site,,2,quebrado,conn,,http://panificadoramazon1.placeweb.site/,4,2026-12-02,2026-10-26T13:36:40Z,2026-12-02T07:25:05Z,,,,,,conn:gaierror
 http://panificadoramercurio.com.br/,site,,2,ok,ok,200,https://www.panificadoramercurio.com.br/,0,,2026-10-18T15:01:22Z,2026-11-17T19:01:15Z,2026-11-17T19:01:15Z,1,Panificadora Mercúrio |,,https://www.panificadoramercurio.com.br/storage/Cardapio-Geral-Site.pdf,
 http://panificadoramg.placeweb.site,site,,2,quebrado,conn,,http://panificadoramg.placeweb.site,4,2026-12-02,2026-10-26T13:52:28Z,2026-12-02T07:40:35Z,,,,,,conn:gaierror
@@ -5024,7 +5024,7 @@ http://panificadorasaobras.placeweb.site/,site,,1,quebrado,conn,,http://panifica
 http://panificadorasaoluiz3.placeweb.site,site,,2,quebrado,server,,http://panificadorasaoluiz3.placeweb.site,4,2026-11-21,2026-10-18T22:09:20Z,2026-11-21T17:18:12Z,,,,,,timeout
 http://panificadorasaoluiz3.placeweb.site/,site,,1,quebrado,conn,,http://panificadorasaoluiz3.placeweb.site/,4,2026-11-29,2026-10-26T14:18:47Z,2026-11-29T18:36:31Z,,,,,,conn:gaierror
 http://panificadorasaopaulo8.placeweb.site,site,,2,quebrado,conn,,http://panificadorasaopaulo8.placeweb.site,4,2026-12-02,2026-10-26T13:40:36Z,2026-12-02T07:29:07Z,,,,,,conn:gaierror
-http://panificadorasaopaulo8.placeweb.site/,site,,1,quebrado,parked,200,http://panificadorasaopaulo8.placeweb.site/,3,2026-11-05,2026-11-02T16:54:25Z,2026-11-05T17:41:01Z,,,placeweb.site,,,
+http://panificadorasaopaulo8.placeweb.site/,site,,1,quebrado,conn,,http://panificadorasaopaulo8.placeweb.site/,4,2026-12-05,2026-11-02T16:54:25Z,2026-12-05T18:27:12Z,,,,,,conn:gaierror
 http://panificadorascala1.placeweb.site,site,,2,quebrado,server,,http://panificadorascala1.placeweb.site,4,2026-11-24,2026-10-23T14:44:02Z,2026-11-24T20:31:38Z,,,,,,timeout
 http://panificadorascala1.placeweb.site/,site,,1,quebrado,conn,,http://panificadorascala1.placeweb.site/,4,2026-11-29,2026-10-26T14:33:29Z,2026-11-29T18:37:03Z,,,,,,conn:gaierror
 http://panificadorasoares.placeweb.site,site,,2,quebrado,parked,200,http://panificadorasoares.placeweb.site,4,2026-11-24,2026-10-23T14:46:30Z,2026-11-24T20:33:06Z,,,placeweb.site,,,
@@ -5039,7 +5039,7 @@ http://panificadoratangara.placeweb.site/,site,,1,quebrado,conn,,http://panifica
 http://panificadoratatui1.placeweb.site/,site,,2,quebrado,conn,,http://panificadoratatui1.placeweb.site/,4,2026-12-03,2026-10-26T14:01:16Z,2026-12-03T12:09:41Z,,,,,,conn:gaierror
 http://panificadorathomeo.com.br/,site,,2,quebrado,conn,,http://panificadorathomeo.com.br/,3,2026-11-18,2026-10-18T14:48:45Z,2026-11-18T18:28:49Z,,,,,,conn:gaierror
 http://panificadoratrevisan1.placeweb.site,site,,2,quebrado,conn,,http://panificadoratrevisan1.placeweb.site,3,2026-11-30,2026-10-26T13:33:34Z,2026-11-30T19:29:20Z,,,,,,conn:gaierror
-http://panificadoratrevisan1.placeweb.site/,site,,1,quebrado,server,,http://panificadoratrevisan1.placeweb.site/,3,2026-11-05,2026-11-02T16:55:23Z,2026-11-05T17:43:07Z,,,,,,timeout
+http://panificadoratrevisan1.placeweb.site/,site,,1,quebrado,conn,,http://panificadoratrevisan1.placeweb.site/,4,2026-12-05,2026-11-02T16:55:23Z,2026-12-05T18:29:06Z,,,,,,conn:gaierror
 http://panificadoratrigobom.placeweb.site,site,,2,quebrado,server,,http://panificadoratrigobom.placeweb.site,4,2026-11-24,2026-10-23T14:50:36Z,2026-11-24T20:37:00Z,,,,,,timeout
 http://panificadoratrigobom.placeweb.site/,site,,1,quebrado,conn,,http://panificadoratrigobom.placeweb.site/,4,2026-11-28,2026-10-26T16:25:50Z,2026-11-28T17:59:39Z,,,,,,conn:gaierror
 http://panificadoraubatuba1.placeweb.site,site,,2,quebrado,conn,,http://panificadoraubatuba1.placeweb.site,4,2026-12-02,2026-10-26T13:37:28Z,2026-12-02T07:25:45Z,,,,,,conn:gaierror
@@ -5055,7 +5055,7 @@ http://panificadoravilapaulista1.placeweb.site,site,,2,quebrado,conn,,http://pan
 http://panificadoravilapaulista1.placeweb.site/,site,,1,quebrado,conn,,http://panificadoravilapaulista1.placeweb.site/,4,2026-12-04,2026-11-02T16:59:51Z,2026-12-04T18:35:18Z,,,,,,conn:gaierror
 http://panificadoravitoria32.placeweb.site/,site,,2,quebrado,conn,,http://panificadoravitoria32.placeweb.site/,4,2026-12-02,2026-10-26T13:42:58Z,2026-12-02T07:31:25Z,,,,,,conn:gaierror
 http://panificadorawashingtonluizdesantosltda1.placeweb.site,site,,2,quebrado,conn,,http://panificadorawashingtonluizdesantosltda1.placeweb.site,4,2026-12-02,2026-10-26T13:42:02Z,2026-12-02T07:30:31Z,,,,,,conn:gaierror
-http://panificadorawashingtonluizdesantosltda1.placeweb.site/,site,,1,quebrado,parked,200,http://panificadorawashingtonluizdesantosltda1.placeweb.site/,3,2026-11-05,2026-11-02T16:48:17Z,2026-11-05T17:40:59Z,,,placeweb.site,,,
+http://panificadorawashingtonluizdesantosltda1.placeweb.site/,site,,1,quebrado,conn,,http://panificadorawashingtonluizdesantosltda1.placeweb.site/,4,2026-12-05,2026-11-02T16:48:17Z,2026-12-05T18:27:10Z,,,,,,conn:gaierror
 http://paninipizzas.com.br,site,,2,ok,ok,200,https://paninipizzas.com.br/,0,,2026-10-18T15:03:33Z,2026-11-17T19:00:19Z,2026-11-17T19:00:19Z,0,Pizzaria Panini,,,
 http://panitalia.placeweb.site,site,,2,quebrado,conn,,http://panitalia.placeweb.site,4,2026-11-29,2026-10-25T14:22:05Z,2026-11-29T18:39:19Z,,,,,,conn:gaierror
 http://panitalia.placeweb.site/,site,,1,quebrado,conn,,http://panitalia.placeweb.site/,4,2026-12-04,2026-11-02T19:51:07Z,2026-12-04T18:37:52Z,,,,,,conn:gaierror
@@ -5239,7 +5239,7 @@ http://patronipizza.com.br/,site,,1,ok,ok,200,https://patronipizza.com.br/,0,,20
 http://patropilanches.com.br/,site,,2,ok,ok,200,https://www.patropilanches.com.br/,0,,2026-10-18T14:56:56Z,2026-11-17T18:57:22Z,2026-11-17T18:57:22Z,1,Patropi Lanches | Tradição em Campinas há mais de 50 anos,https://www.ifood.com.br/delivery/campinas-sp/patropi-auto-lanches-jardim-paraiso/f847abf6-3656-448e-befd-27183b5c5c81,,
 http://patropirotisserie.com.br/,site,,2,ok,ok,200,https://patropirotisserie.com.br/,0,,2026-10-18T14:54:46Z,2026-11-17T19:00:43Z,2026-11-17T19:00:43Z,1,Patropi Rotisserie - Patropi Rotisserie,,https://patropirotisserie.com.br/cardapio/,
 http://paturyesfiha.placeweb.site,site,,2,quebrado,conn,,http://paturyesfiha.placeweb.site,4,2026-12-02,2026-10-26T13:32:26Z,2026-12-02T07:22:43Z,,,,,,conn:gaierror
-http://paturyesfiha.placeweb.site/,site,,1,quebrado,server,,http://paturyesfiha.placeweb.site/,3,2026-11-05,2026-11-02T17:09:41Z,2026-11-05T17:41:59Z,,,,,,timeout
+http://paturyesfiha.placeweb.site/,site,,1,quebrado,conn,,http://paturyesfiha.placeweb.site/,4,2026-12-05,2026-11-02T17:09:41Z,2026-12-05T18:27:58Z,,,,,,conn:gaierror
 http://patybatizados.com.br/,site,,2,ok,ok,200,https://patybatizados.com.br/,0,,2026-10-18T14:47:17Z,2026-11-17T18:53:43Z,2026-11-17T18:53:43Z,0,Loja online de Paty Batizados,,,
 http://paulinhodoespeto.placeweb.site,site,,2,quebrado,parked,200,http://paulinhodoespeto.placeweb.site,4,2026-11-24,2026-10-23T14:46:42Z,2026-11-24T20:33:23Z,,,placeweb.site,,,
 http://paulinhodoespeto.placeweb.site/,site,,1,quebrado,conn,,http://paulinhodoespeto.placeweb.site/,4,2026-11-29,2026-10-26T14:36:03Z,2026-11-29T18:35:47Z,,,,,,conn:gaierror
@@ -5247,7 +5247,7 @@ http://paulispan.com.br/,site,,2,ok,ok,200,https://paulispan.com.br/,0,,2026-10-
 http://paulistano.org.br,site,,2,ok,ok,200,https://paulistano.org.br/,0,,2026-10-18T15:05:32Z,2026-11-17T18:58:33Z,2026-11-17T18:58:33Z,0,CAP Club,,,
 http://paulolanches.com/,site,,0,incerto,blocked,,http://paulolanches.com/,,,2026-10-18T13:46:59Z,2026-11-29T18:19:14Z,,,,,,robots.txt
 http://paulolanches8.placeweb.site,site,,2,quebrado,conn,,http://paulolanches8.placeweb.site,4,2026-12-03,2026-10-26T14:01:22Z,2026-12-03T12:09:45Z,,,,,,conn:gaierror
-http://paulolanches8.placeweb.site/,site,,1,quebrado,server,,http://paulolanches8.placeweb.site/,3,2026-11-05,2026-11-02T16:55:39Z,2026-11-05T17:43:23Z,,,,,,timeout
+http://paulolanches8.placeweb.site/,site,,1,quebrado,conn,,http://paulolanches8.placeweb.site/,4,2026-12-05,2026-11-02T16:55:39Z,2026-12-05T18:29:22Z,,,,,,conn:gaierror
 http://pavirada.com.br/,site,,0,ok,ok,200,https://pavirada.com.br/,0,,2026-10-18T13:47:00Z,2026-11-17T18:45:53Z,2026-11-17T18:45:53Z,1,Gelateria Da Pá Virada - Gelato Artesanal desde 2015,https://www.ifood.com.br/delivery/sao-paulo-sp/da-pa-virada-gelateria-guedala-vila-progredior/5d23cf0b-3088-4d70-b935-dd1c1580db80,,
 http://pedecomida.com.br/,site,,1,ok,ok,200,https://pedecomida.com.br/,0,,2026-10-26T14:09:58Z,2026-11-25T19:36:38Z,2026-11-25T19:36:38Z,1,PedeComida,,,
 http://pedecomida.com.br/cardapio,site,,1,quebrado,redirect_home,200,https://pedecomida.com.br/,3,2026-11-26,2026-10-26T14:36:27Z,2026-11-26T19:18:53Z,,,PedeComida,,,
@@ -5469,7 +5469,7 @@ http://pizzariaagata.placeweb.site/,site,,2,quebrado,server,,http://pizzariaagat
 http://pizzariaaguabenta1.placeweb.site,site,,2,quebrado,conn,,http://pizzariaaguabenta1.placeweb.site,3,2026-11-30,2026-10-26T13:34:48Z,2026-11-30T19:30:44Z,,,,,,conn:gaierror
 http://pizzariaaguabenta1.placeweb.site/,site,,1,quebrado,conn,,http://pizzariaaguabenta1.placeweb.site/,4,2026-12-04,2026-11-02T17:12:17Z,2026-12-04T18:35:42Z,,,,,,conn:gaierror
 http://pizzariaaguanaboca16.placeweb.site,site,,2,quebrado,conn,,http://pizzariaaguanaboca16.placeweb.site,4,2026-12-03,2026-10-26T14:07:04Z,2026-12-03T12:15:17Z,,,,,,conn:gaierror
-http://pizzariaaguanaboca16.placeweb.site/,site,,1,quebrado,parked,200,http://pizzariaaguanaboca16.placeweb.site/,3,2026-11-05,2026-11-02T17:10:43Z,2026-11-05T17:41:11Z,,,placeweb.site,,,
+http://pizzariaaguanaboca16.placeweb.site/,site,,1,quebrado,conn,,http://pizzariaaguanaboca16.placeweb.site/,4,2026-12-05,2026-11-02T17:10:43Z,2026-12-05T18:27:22Z,,,,,,conn:gaierror
 http://pizzariaanarella.com.br,site,,2,quebrado,conn,,http://pizzariaanarella.com.br,3,2026-11-18,2026-10-18T14:50:26Z,2026-11-18T18:29:27Z,,,,,,conn:gaierror
 http://pizzariaanarella.com.br/,site,,1,quebrado,conn,,http://pizzariaanarella.com.br/,3,2026-11-19,2026-10-19T01:22:07Z,2026-11-19T18:41:19Z,,,,,,conn:gaierror
 http://pizzariaanjosoficial.com/,site,,2,quebrado,conn,,http://pizzariaanjosoficial.com/,3,2026-11-18,2026-10-18T15:03:02Z,2026-11-18T18:34:35Z,,,,,,conn:gaierror
@@ -5594,11 +5594,11 @@ http://pizzariaflorida.com.br/,site,,2,quebrado,conn,,http://pizzariaflorida.com
 http://pizzariafogaodelenha.webnode.com/,site,,2,quebrado,dead,404,http://pizzariafogaodelenha.webnode.com/,3,2026-11-18,2026-10-18T15:07:40Z,2026-11-18T18:36:01Z,,,Webnode Error Page,,,
 http://pizzariafornalha.com/,site,,2,ok,ok,200,https://pizzariafornalha.com/,0,,2026-10-18T15:00:09Z,2026-11-17T18:58:34Z,2026-11-17T18:58:34Z,0,Fornalha Pizzaria,,,
 http://pizzariafratello2.placeweb.site,site,,2,quebrado,conn,,http://pizzariafratello2.placeweb.site,3,2026-12-02,2026-10-26T14:00:08Z,2026-12-02T07:34:01Z,,,,,,conn:gaierror
-http://pizzariafratello2.placeweb.site/,site,,1,quebrado,server,,http://pizzariafratello2.placeweb.site/,3,2026-11-05,2026-11-02T16:57:43Z,2026-11-05T17:41:37Z,,,,,,timeout
+http://pizzariafratello2.placeweb.site/,site,,1,quebrado,conn,,http://pizzariafratello2.placeweb.site/,4,2026-12-05,2026-11-02T16:57:43Z,2026-12-05T18:27:36Z,,,,,,conn:gaierror
 http://pizzariafussy.com.br/,site,,2,quebrado,conn,,http://pizzariafussy.com.br/,3,2026-11-18,2026-10-18T14:49:25Z,2026-11-18T18:29:04Z,,,,,,conn:gaierror
 http://pizzariagiordano.saipos.com/,plataforma,saipos,2,ok,ok,200,https://pizzariagiordano.saipos.com/,0,,2026-10-18T15:14:43Z,2026-11-18T18:40:27Z,2026-11-18T18:40:27Z,1,Faça o seu pedido!,https://pizzariagiordano.saipos.com/home,,
 http://pizzariagostonatural.placeweb.site,site,,2,quebrado,conn,,http://pizzariagostonatural.placeweb.site,4,2026-12-03,2026-10-26T14:04:14Z,2026-12-03T12:12:41Z,,,,,,conn:gaierror
-http://pizzariagostonatural.placeweb.site/,site,,1,quebrado,server,,http://pizzariagostonatural.placeweb.site/,3,2026-11-05,2026-11-02T19:51:39Z,2026-11-05T17:41:53Z,,,,,,timeout
+http://pizzariagostonatural.placeweb.site/,site,,1,quebrado,conn,,http://pizzariagostonatural.placeweb.site/,4,2026-12-05,2026-11-02T19:51:39Z,2026-12-05T18:27:52Z,,,,,,conn:gaierror
 http://pizzariagulagula.placeweb.site,site,,2,quebrado,conn,,http://pizzariagulagula.placeweb.site,4,2026-12-02,2026-10-26T13:53:32Z,2026-12-02T07:41:59Z,,,,,,conn:gaierror
 http://pizzariagulagula.placeweb.site/,site,,1,quebrado,conn,,http://pizzariagulagula.placeweb.site/,4,2026-12-04,2026-11-02T19:51:09Z,2026-12-04T18:37:54Z,,,,,,conn:gaierror
 http://pizzariahorus.menudino.com/,plataforma,menudino,2,incerto,blocked,403,http://pizzariahorus.menudino.com/,,,2026-10-18T15:27:53Z,2026-11-29T18:36:57Z,,,Attention Required! | Cloudflare,,,
@@ -5884,7 +5884,7 @@ http://portosegurorestaurante.com.br,site,,2,quebrado,conn,,http://portosegurore
 http://portosegurorestaurante.com.br/,site,,1,quebrado,conn,,http://portosegurorestaurante.com.br/,3,2026-11-26,2026-10-26T14:10:45Z,2026-11-26T19:17:48Z,,,,,,conn:gaierror
 http://portovillares.com.br/,site,,2,ok,ok,200,http://portovillares.com.br/,0,,2026-10-18T14:55:52Z,2026-11-17T18:57:01Z,2026-11-17T18:57:01Z,1,Porto Villares | Home,,,
 http://posto4r.placeweb.site,site,,2,quebrado,conn,,http://posto4r.placeweb.site,4,2026-12-02,2026-10-26T13:27:46Z,2026-12-02T07:18:19Z,,,,,,conn:gaierror
-http://posto4r.placeweb.site/,site,,1,quebrado,server,,http://posto4r.placeweb.site/,3,2026-11-05,2026-11-02T16:59:31Z,2026-11-05T17:41:27Z,,,,,,timeout
+http://posto4r.placeweb.site/,site,,1,quebrado,conn,,http://posto4r.placeweb.site/,4,2026-12-05,2026-11-02T16:59:31Z,2026-12-05T18:27:26Z,,,,,,conn:gaierror
 http://postoaldo.placeweb.site,site,,2,quebrado,server,,http://postoaldo.placeweb.site,3,2026-11-19,2026-10-18T15:37:29Z,2026-11-19T18:47:36Z,,,,,,timeout
 http://postoaldo.placeweb.site/,site,,1,quebrado,conn,,http://postoaldo.placeweb.site/,4,2026-11-28,2026-10-26T14:27:08Z,2026-11-28T18:11:53Z,,,,,,conn:gaierror
 http://postoavenidamareca.blogspot.com.br/,site,,2,ok,ok,200,http://postoavenidamareca.blogspot.com/,0,,2026-10-18T15:09:23Z,2026-12-02T07:18:49Z,2026-12-02T07:18:49Z,1,POSTO AVENIDA,,,
@@ -6292,7 +6292,7 @@ http://restaurantedivino3.placeweb.site,site,,2,quebrado,parked,200,http://resta
 http://restaurantedivino3.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedivino3.placeweb.site/,4,2026-11-29,2026-10-26T16:36:06Z,2026-11-29T18:22:01Z,,,,,,conn:gaierror
 http://restaurantedjulia.placeweb.site/,site,,2,quebrado,server,,http://restaurantedjulia.placeweb.site/,4,2026-11-21,2026-10-18T22:12:34Z,2026-11-21T17:20:38Z,,,,,,timeout
 http://restaurantedoalemao6.placeweb.site,site,,2,quebrado,conn,,http://restaurantedoalemao6.placeweb.site,4,2026-12-02,2026-10-26T13:29:38Z,2026-12-02T07:20:35Z,,,,,,conn:gaierror
-http://restaurantedoalemao6.placeweb.site/,site,,1,quebrado,server,,http://restaurantedoalemao6.placeweb.site/,3,2026-11-05,2026-11-02T19:51:41Z,2026-11-05T17:42:47Z,,,,,,timeout
+http://restaurantedoalemao6.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedoalemao6.placeweb.site/,4,2026-12-05,2026-11-02T19:51:41Z,2026-12-05T18:28:46Z,,,,,,conn:gaierror
 http://restaurantedoalemao8.placeweb.site,site,,2,quebrado,conn,,http://restaurantedoalemao8.placeweb.site,4,2026-12-03,2026-10-26T14:02:18Z,2026-12-03T12:10:57Z,,,,,,conn:gaierror
 http://restaurantedoalemao8.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedoalemao8.placeweb.site/,4,2026-12-04,2026-11-02T16:48:23Z,2026-12-04T18:39:18Z,,,,,,conn:gaierror
 http://restaurantedoanizio1.placeweb.site,site,,2,quebrado,conn,,http://restaurantedoanizio1.placeweb.site,3,2026-11-30,2026-10-26T13:34:12Z,2026-11-30T19:30:00Z,,,,,,conn:gaierror
@@ -6302,7 +6302,7 @@ http://restaurantedoari.com.br/,site,,1,ok,ok,200,https://restaurantedoari.com.b
 http://restaurantedobahia1.placeweb.site,site,,2,quebrado,server,,http://restaurantedobahia1.placeweb.site,4,2026-11-24,2026-10-23T14:40:00Z,2026-11-24T20:27:48Z,,,,,,timeout
 http://restaurantedobahia1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedobahia1.placeweb.site/,4,2026-11-29,2026-10-26T16:42:58Z,2026-11-29T18:35:21Z,,,,,,conn:gaierror
 http://restaurantedobelao1.placeweb.site,site,,2,quebrado,conn,,http://restaurantedobelao1.placeweb.site,3,2026-11-30,2026-10-26T13:34:26Z,2026-11-30T19:30:24Z,,,,,,conn:gaierror
-http://restaurantedobelao1.placeweb.site/,site,,1,quebrado,server,,http://restaurantedobelao1.placeweb.site/,3,2026-11-05,2026-11-02T19:51:33Z,2026-11-05T17:41:29Z,,,,,,timeout
+http://restaurantedobelao1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedobelao1.placeweb.site/,4,2026-12-05,2026-11-02T19:51:33Z,2026-12-05T18:27:28Z,,,,,,conn:gaierror
 http://restaurantedocarrijo.placeweb.site,site,,2,quebrado,server,,http://restaurantedocarrijo.placeweb.site,3,2026-11-20,2026-10-18T22:11:52Z,2026-11-20T18:19:44Z,,,,,,timeout
 http://restaurantedocarrijo.placeweb.site/,site,,1,quebrado,conn,,http://restaurantedocarrijo.placeweb.site/,4,2026-11-28,2026-10-26T16:21:48Z,2026-11-28T17:52:29Z,,,,,,conn:gaierror
 http://restaurantedochefia1.placeweb.site,site,,2,quebrado,server,,http://restaurantedochefia1.placeweb.site,4,2026-11-20,2026-10-18T15:06:01Z,2026-11-20T18:04:38Z,,,,,,timeout
@@ -6354,13 +6354,13 @@ http://restauranteebutekodoedineu.placeweb.site/,site,,1,quebrado,conn,,http://r
 http://restauranteecafeexpresso22.placeweb.site,site,,2,quebrado,server,,http://restauranteecafeexpresso22.placeweb.site,4,2026-11-20,2026-10-18T15:06:45Z,2026-11-20T18:05:02Z,,,,,,timeout
 http://restauranteecafeexpresso22.placeweb.site/,site,,1,quebrado,conn,,http://restauranteecafeexpresso22.placeweb.site/,4,2026-11-29,2026-10-26T14:26:29Z,2026-11-29T18:27:59Z,,,,,,conn:gaierror
 http://restauranteechoperiavitoria1.placeweb.site,site,,2,quebrado,conn,,http://restauranteechoperiavitoria1.placeweb.site,4,2026-12-02,2026-10-26T13:43:00Z,2026-12-02T07:31:37Z,,,,,,conn:gaierror
-http://restauranteechoperiavitoria1.placeweb.site/,site,,1,quebrado,server,,http://restauranteechoperiavitoria1.placeweb.site/,3,2026-11-05,2026-11-02T16:49:01Z,2026-11-05T17:43:17Z,,,,,,timeout
+http://restauranteechoperiavitoria1.placeweb.site/,site,,1,quebrado,conn,,http://restauranteechoperiavitoria1.placeweb.site/,4,2026-12-05,2026-11-02T16:49:01Z,2026-12-05T18:29:16Z,,,,,,conn:gaierror
 http://restauranteechurrascariagaucho2.placeweb.site/,site,,2,quebrado,conn,,http://restauranteechurrascariagaucho2.placeweb.site/,4,2026-12-02,2026-10-26T13:36:20Z,2026-12-02T07:24:55Z,,,,,,conn:gaierror
 http://restauranteelanchoneteavenida.negocio.site/,site,,2,quebrado,dead,404,https://restauranteelanchoneteavenida.negocio.site/,3,2026-11-19,2026-10-18T15:30:33Z,2026-11-19T18:55:10Z,,,Error 404 (Not Found)!!1,,,
 http://restauranteelanchonetebarbosa.placeweb.site,site,,2,quebrado,server,,http://restauranteelanchonetebarbosa.placeweb.site,3,2026-11-19,2026-10-18T15:37:25Z,2026-11-19T18:47:34Z,,,,,,timeout
 http://restauranteelanchonetebarbosa.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchonetebarbosa.placeweb.site/,4,2026-11-29,2026-10-26T16:38:16Z,2026-11-29T18:25:25Z,,,,,,conn:gaierror
 http://restauranteelanchonetechen.placeweb.site,site,,2,quebrado,conn,,http://restauranteelanchonetechen.placeweb.site,4,2026-12-02,2026-10-26T13:53:27Z,2026-12-02T07:41:53Z,,,,,,conn:gaierror
-http://restauranteelanchonetechen.placeweb.site/,site,,1,quebrado,server,,http://restauranteelanchonetechen.placeweb.site/,3,2026-11-05,2026-11-02T16:58:53Z,2026-11-05T17:43:05Z,,,,,,timeout
+http://restauranteelanchonetechen.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchonetechen.placeweb.site/,4,2026-12-05,2026-11-02T16:58:53Z,2026-12-05T18:29:04Z,,,,,,conn:gaierror
 http://restauranteelanchonetedescansodosul.placeweb.site,site,,2,quebrado,conn,,http://restauranteelanchonetedescansodosul.placeweb.site,4,2026-12-03,2026-10-26T14:03:30Z,2026-12-03T12:11:53Z,,,,,,conn:gaierror
 http://restauranteelanchonetedescansodosul.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchonetedescansodosul.placeweb.site/,4,2026-12-04,2026-11-02T17:05:37Z,2026-12-04T18:33:12Z,,,,,,conn:gaierror
 http://restauranteelanchonetedoratinho1.placeweb.site,site,,2,quebrado,server,,http://restauranteelanchonetedoratinho1.placeweb.site,4,2026-11-24,2026-10-23T14:42:06Z,2026-11-24T20:29:52Z,,,,,,timeout
@@ -6373,7 +6373,7 @@ http://restauranteelanchonetelazarotto.placeweb.site/,site,,1,quebrado,conn,,htt
 http://restauranteelanchonetenakayoshi.placeweb.site,site,,2,quebrado,server,,http://restauranteelanchonetenakayoshi.placeweb.site,4,2026-11-20,2026-10-18T15:16:15Z,2026-11-20T18:12:14Z,,,,,,timeout
 http://restauranteelanchonetenakayoshi.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchonetenakayoshi.placeweb.site/,3,2026-11-27,2026-10-26T16:42:36Z,2026-11-27T19:14:33Z,,,,,,conn:gaierror
 http://restauranteelanchonetenovopedido.placeweb.site,site,,2,quebrado,conn,,http://restauranteelanchonetenovopedido.placeweb.site,4,2026-12-02,2026-10-26T13:27:38Z,2026-12-02T07:18:11Z,,,,,,conn:gaierror
-http://restauranteelanchonetenovopedido.placeweb.site/,site,,1,quebrado,server,,http://restauranteelanchonetenovopedido.placeweb.site/,3,2026-11-05,2026-11-02T17:07:57Z,2026-11-05T17:41:49Z,,,,,,timeout
+http://restauranteelanchonetenovopedido.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchonetenovopedido.placeweb.site/,4,2026-12-05,2026-11-02T17:07:57Z,2026-12-05T18:27:48Z,,,,,,conn:gaierror
 http://restauranteelanchoneteotche1.placeweb.site,site,,2,quebrado,conn,,http://restauranteelanchoneteotche1.placeweb.site,4,2026-12-03,2026-10-26T14:04:44Z,2026-12-03T12:13:17Z,,,,,,conn:gaierror
 http://restauranteelanchoneteotche1.placeweb.site/,site,,1,quebrado,conn,,http://restauranteelanchoneteotche1.placeweb.site/,4,2026-12-04,2026-11-02T19:49:00Z,2026-12-04T18:25:12Z,,,,,,conn:gaierror
 http://restauranteelanchonetepaiol.placeweb.site,site,,2,quebrado,server,,http://restauranteelanchonetepaiol.placeweb.site,3,2026-11-20,2026-10-18T22:12:22Z,2026-11-20T18:20:08Z,,,,,,timeout
@@ -6477,11 +6477,11 @@ http://restaurantelanchonetesorveteriamarcao1.placeweb.site/,site,,2,quebrado,co
 http://restaurantelanchonetexavier.com/,site,,2,quebrado,conn,,http://restaurantelanchonetexavier.com/,3,2026-11-18,2026-10-18T14:53:57Z,2026-11-18T18:30:47Z,,,,,,conn:gaierror
 http://restaurantelaranjeira.placeweb.site/,site,,2,quebrado,server,,http://restaurantelaranjeira.placeweb.site/,4,2026-11-20,2026-10-18T14:02:45Z,2026-11-20T18:03:38Z,,,,,,timeout
 http://restaurantelasvegas2.placeweb.site,site,,2,quebrado,conn,,http://restaurantelasvegas2.placeweb.site,4,2026-12-02,2026-10-26T13:42:06Z,2026-12-02T07:30:39Z,,,,,,conn:gaierror
-http://restaurantelasvegas2.placeweb.site/,site,,1,quebrado,server,,http://restaurantelasvegas2.placeweb.site/,3,2026-11-05,2026-11-02T17:01:47Z,2026-11-05T17:42:03Z,,,,,,timeout
+http://restaurantelasvegas2.placeweb.site/,site,,1,quebrado,conn,,http://restaurantelasvegas2.placeweb.site/,4,2026-12-05,2026-11-02T17:01:47Z,2026-12-05T18:28:02Z,,,,,,conn:gaierror
 http://restaurantelimaocravo.com.br/cardapio/cardapio_limao_cravo.pdf,pdf,,1,ok,ok,200,http://restaurantelimaocravo.com.br/cardapio/cardapio_limao_cravo.pdf,0,,2026-10-18T15:43:00Z,2026-11-17T19:00:56Z,2026-11-17T19:00:56Z,1,,,,
 http://restaurantelm.com/,site,,2,ok,ok,200,https://restaurantelm.fi/,0,,2026-10-18T14:47:47Z,2026-11-17T18:53:57Z,2026-11-17T18:53:57Z,1,Welcome to Restaurant Elm | Book a Table & Explore our Menus,,https://restaurantelm.fi/menu/,
 http://restaurantelufalu1.placeweb.site,site,,2,quebrado,conn,,http://restaurantelufalu1.placeweb.site,4,2026-12-02,2026-10-26T13:42:44Z,2026-12-02T07:31:15Z,,,,,,conn:gaierror
-http://restaurantelufalu1.placeweb.site/,site,,1,quebrado,server,,http://restaurantelufalu1.placeweb.site/,3,2026-11-05,2026-11-02T17:01:21Z,2026-11-05T17:43:09Z,,,,,,timeout
+http://restaurantelufalu1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantelufalu1.placeweb.site/,4,2026-12-05,2026-11-02T17:01:21Z,2026-12-05T18:29:08Z,,,,,,conn:gaierror
 http://restaurantelume.com.br/,site,,2,ok,ok,200,http://restaurantelume.com.br/,0,,2026-10-18T14:00:46Z,2026-11-17T18:51:52Z,2026-11-17T18:51:52Z,1,lume | lume,,,
 http://restaurantelunelight.placeweb.site,site,,2,quebrado,server,,http://restaurantelunelight.placeweb.site,4,2026-11-21,2026-10-18T15:29:11Z,2026-11-21T17:03:16Z,,,,,,timeout
 http://restaurantelunelight.placeweb.site/,site,,1,quebrado,conn,,http://restaurantelunelight.placeweb.site/,4,2026-11-29,2026-10-26T16:35:42Z,2026-11-29T18:20:29Z,,,,,,conn:gaierror
@@ -6524,7 +6524,7 @@ http://restaurantemegamax.com.br/,site,,2,quebrado,conn,,http://restaurantemegam
 http://restaurantemendes1.placeweb.site,site,,2,quebrado,parked,200,http://restaurantemendes1.placeweb.site,4,2026-11-20,2026-10-18T14:02:14Z,2026-11-20T18:02:44Z,,,placeweb.site,,,
 http://restaurantemendes1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantemendes1.placeweb.site/,4,2026-11-29,2026-10-26T16:36:08Z,2026-11-29T18:22:05Z,,,,,,conn:gaierror
 http://restaurantemenudo.placeweb.site,site,,2,quebrado,conn,,http://restaurantemenudo.placeweb.site,4,2026-12-03,2026-10-26T14:08:44Z,2026-12-03T12:16:57Z,,,,,,conn:gaierror
-http://restaurantemenudo.placeweb.site/,site,,1,quebrado,server,,http://restaurantemenudo.placeweb.site/,3,2026-11-05,2026-11-02T17:01:10Z,2026-11-05T17:42:55Z,,,,,,timeout
+http://restaurantemenudo.placeweb.site/,site,,1,quebrado,conn,,http://restaurantemenudo.placeweb.site/,4,2026-12-05,2026-11-02T17:01:10Z,2026-12-05T18:28:54Z,,,,,,conn:gaierror
 http://restaurantemercatto.com.br,site,,2,ok,ok,200,https://restaurantemercatto.com.br/,0,,2026-10-18T15:03:14Z,2026-11-17T18:59:46Z,2026-11-17T18:59:46Z,0,Restaurante Mercatto – Restaurante de comida artesanala Italiana e Brasileira,,,
 http://restaurantemilmilhas.com.br,site,,2,quebrado,conn,,http://restaurantemilmilhas.com.br,3,2026-11-18,2026-10-18T14:54:37Z,2026-11-18T18:31:03Z,,,,,,conn:gaierror
 http://restaurantemilmilhas.com.br/,site,,1,quebrado,conn,,http://restaurantemilmilhas.com.br/,3,2026-11-19,2026-10-19T03:30:32Z,2026-11-19T18:42:25Z,,,,,,conn:gaierror
@@ -6545,7 +6545,7 @@ http://restaurantemorumbicaires.blogspot.com.br/,site,,1,quebrado,dead,404,http:
 http://restaurantemoshimoshi.placeweb.site,site,,2,quebrado,conn,,http://restaurantemoshimoshi.placeweb.site,4,2026-12-03,2026-10-26T13:58:14Z,2026-12-03T12:07:25Z,,,,,,conn:gaierror
 http://restaurantemoshimoshi.placeweb.site/,site,,1,quebrado,conn,,http://restaurantemoshimoshi.placeweb.site/,4,2026-12-04,2026-11-02T16:57:33Z,2026-12-04T18:35:54Z,,,,,,conn:gaierror
 http://restaurantenafont1.placeweb.site,site,,2,quebrado,conn,,http://restaurantenafont1.placeweb.site,4,2026-12-03,2026-10-26T14:03:18Z,2026-12-03T12:11:45Z,,,,,,conn:gaierror
-http://restaurantenafont1.placeweb.site/,site,,1,quebrado,server,,http://restaurantenafont1.placeweb.site/,3,2026-11-05,2026-11-02T17:02:03Z,2026-11-05T17:42:07Z,,,,,,timeout
+http://restaurantenafont1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantenafont1.placeweb.site/,4,2026-12-05,2026-11-02T17:02:03Z,2026-12-05T18:28:06Z,,,,,,conn:gaierror
 http://restaurantenatuia.placeweb.site,site,,2,quebrado,conn,,http://restaurantenatuia.placeweb.site,4,2026-12-03,2026-10-26T14:02:38Z,2026-12-03T12:11:07Z,,,,,,conn:gaierror
 http://restaurantenatuia.placeweb.site/,site,,1,quebrado,conn,,http://restaurantenatuia.placeweb.site/,4,2026-12-04,2026-11-02T19:49:20Z,2026-12-04T18:28:04Z,,,,,,conn:gaierror
 http://restaurantenatureza.placeweb.site/,site,,2,quebrado,conn,,http://restaurantenatureza.placeweb.site/,4,2026-11-29,2026-10-25T14:22:27Z,2026-11-29T18:40:03Z,,,,,,conn:gaierror
@@ -6575,7 +6575,7 @@ http://restauranteoposto2.placeweb.site/,site,,1,quebrado,conn,,http://restauran
 http://restauranteoriente.placeweb.site,site,,2,quebrado,conn,,http://restauranteoriente.placeweb.site,4,2026-12-03,2026-10-26T14:08:38Z,2026-12-03T12:16:51Z,,,,,,conn:gaierror
 http://restauranteoriente.placeweb.site/,site,,1,quebrado,conn,,http://restauranteoriente.placeweb.site/,4,2026-12-04,2026-11-02T19:51:31Z,2026-12-04T18:46:20Z,,,,,,conn:gaierror
 http://restauranteorla7.placeweb.site,site,,2,quebrado,conn,,http://restauranteorla7.placeweb.site,4,2026-12-02,2026-10-26T13:28:22Z,2026-12-02T07:18:59Z,,,,,,conn:gaierror
-http://restauranteorla7.placeweb.site/,site,,1,quebrado,server,,http://restauranteorla7.placeweb.site/,3,2026-11-05,2026-11-02T17:10:15Z,2026-11-05T17:42:01Z,,,,,,timeout
+http://restauranteorla7.placeweb.site/,site,,1,quebrado,conn,,http://restauranteorla7.placeweb.site/,4,2026-12-05,2026-11-02T17:10:15Z,2026-12-05T18:28:00Z,,,,,,conn:gaierror
 http://restaurantepaineira.placeweb.site,site,,2,quebrado,conn,,http://restaurantepaineira.placeweb.site,4,2026-12-03,2026-10-26T13:57:00Z,2026-12-03T12:06:41Z,,,,,,conn:gaierror
 http://restaurantepaineira.placeweb.site/,site,,1,quebrado,conn,,http://restaurantepaineira.placeweb.site/,4,2026-12-04,2026-11-02T16:57:23Z,2026-12-04T18:34:28Z,,,,,,conn:gaierror
 http://restaurantepaladar17.placeweb.site,site,,2,quebrado,conn,,http://restaurantepaladar17.placeweb.site,4,2026-11-29,2026-10-25T14:20:41Z,2026-11-29T18:37:47Z,,,,,,conn:gaierror
@@ -6759,7 +6759,7 @@ http://restaurantewanfu.webnode.pt/,site,,1,quebrado,dead,404,http://restaurante
 http://restaurantexeroverde.placeweb.site,site,,2,quebrado,server,,http://restaurantexeroverde.placeweb.site,4,2026-11-21,2026-10-18T15:33:43Z,2026-11-21T17:07:36Z,,,,,,timeout
 http://restaurantexeroverde.placeweb.site/,site,,1,quebrado,conn,,http://restaurantexeroverde.placeweb.site/,3,2026-11-27,2026-10-26T14:25:43Z,2026-11-27T19:14:43Z,,,,,,conn:gaierror
 http://restaurantexodo1.placeweb.site,site,,2,quebrado,conn,,http://restaurantexodo1.placeweb.site,4,2026-12-02,2026-10-26T13:38:06Z,2026-12-02T07:26:41Z,,,,,,conn:gaierror
-http://restaurantexodo1.placeweb.site/,site,,1,quebrado,server,,http://restaurantexodo1.placeweb.site/,3,2026-11-05,2026-11-02T16:59:05Z,2026-11-05T17:41:51Z,,,,,,timeout
+http://restaurantexodo1.placeweb.site/,site,,1,quebrado,conn,,http://restaurantexodo1.placeweb.site/,4,2026-12-05,2026-11-02T16:59:05Z,2026-12-05T18:27:50Z,,,,,,conn:gaierror
 http://restauranteyanase.placeweb.site/,site,,2,quebrado,server,,http://restauranteyanase.placeweb.site/,4,2026-11-21,2026-10-18T15:38:35Z,2026-11-21T17:11:52Z,,,,,,timeout
 http://restauranteyu.com.br/,site,,2,ok,ok,200,https://restauranteyu.com.br/,0,,2026-10-18T14:58:53Z,2026-11-17T18:58:10Z,2026-11-17T18:58:10Z,0,Encerramento - Yū | Restaurante Japonês | Itaim Bibi,,,
 http://restaurantezamboim.com.br/,site,,1,quebrado,conn,,http://restaurantezamboim.com.br/,3,2026-11-19,2026-10-19T03:30:42Z,2026-11-19T18:44:12Z,,,,,,conn:gaierror
@@ -6964,7 +6964,7 @@ http://santopao.com.br/,site,,2,ok,ok,200,http://santopao.com.br/,0,,2026-10-18T
 http://santossabores013.com.br,site,,2,quebrado,conn,,http://santossabores013.com.br,3,2026-11-18,2026-10-18T14:55:46Z,2026-11-18T18:31:33Z,,,,,,conn:gaierror
 http://santossabores013.com.br/,site,,1,quebrado,conn,,http://santossabores013.com.br/,3,2026-11-19,2026-10-19T03:31:22Z,2026-11-19T18:41:35Z,,,,,,conn:gaierror
 http://santury.placeweb.site,site,,2,quebrado,conn,,http://santury.placeweb.site,4,2026-12-02,2026-10-26T13:28:06Z,2026-12-02T07:18:43Z,,,,,,conn:gaierror
-http://santury.placeweb.site/,site,,1,quebrado,parked,200,http://santury.placeweb.site/,3,2026-11-05,2026-11-02T17:08:09Z,2026-11-05T17:40:55Z,,,placeweb.site,,,
+http://santury.placeweb.site/,site,,1,quebrado,conn,,http://santury.placeweb.site/,4,2026-12-05,2026-11-02T17:08:09Z,2026-12-05T18:27:06Z,,,,,,conn:gaierror
 http://saojoaquimburguers.com.br/,site,,2,quebrado,conn,,http://saojoaquimburguers.com.br/,3,2026-11-18,2026-10-18T14:52:45Z,2026-11-18T18:30:20Z,,,,,,conn:gaierror
 http://saomiguelpanificadora1.placeweb.site/,site,,2,quebrado,server,,http://saomiguelpanificadora1.placeweb.site/,3,2026-11-18,2026-10-18T15:23:43Z,2026-11-18T18:37:28Z,,,,,,timeout
 http://saopaulo.entrei.net/empresa/cachacaria-emporio-santo-antonio/4014625.html,site,,2,incerto,blocked,403,http://saopaulo.entrei.net/empresa/cachacaria-emporio-santo-antonio/4014625.html,,,2026-10-18T14:47:44Z,2026-11-29T18:19:26Z,,,Just a moment...,,,
@@ -6985,7 +6985,7 @@ http://scadacafe.com.br,site,,2,ok,ok,200,https://scadacafe.com.br/,0,,2026-10-1
 http://schmitt-burguer.business.site/,site,,2,quebrado,dead,404,https://schmitt-burguer.business.site/,3,2026-11-18,2026-10-18T15:09:14Z,2026-11-18T18:38:53Z,,,Error 404 (Not Found)!!1,,,
 http://schneiderbebidas.com.br/,site,,2,ok,ok,200,https://schneiderbebidas.com.br/,0,,2026-10-18T15:02:42Z,2026-11-17T18:59:29Z,2026-11-17T18:59:29Z,1,"Schneider Bebidas - (19) 98430-0102 em Campinas, São Paulo.",,,
 http://scoobydoolanches10.placeweb.site,site,,2,quebrado,conn,,http://scoobydoolanches10.placeweb.site,4,2026-12-02,2026-10-26T13:55:16Z,2026-12-02T07:43:35Z,,,,,,conn:gaierror
-http://scoobydoolanches10.placeweb.site/,site,,1,quebrado,server,,http://scoobydoolanches10.placeweb.site/,3,2026-11-05,2026-11-02T17:11:45Z,2026-11-05T17:42:49Z,,,,,,timeout
+http://scoobydoolanches10.placeweb.site/,site,,1,quebrado,conn,,http://scoobydoolanches10.placeweb.site/,4,2026-12-05,2026-11-02T17:11:45Z,2026-12-05T18:28:48Z,,,,,,conn:gaierror
 http://secretlist.online/,site,,2,quebrado,conn,,http://secretlist.online/,3,2026-11-18,2026-10-18T14:53:24Z,2026-11-18T18:30:35Z,,,,,,conn:gaierror
 http://segue.se/rusticosburguer,site,,2,ok,ok,200,https://segue.se/rusticosburguer,0,,2026-10-18T15:01:55Z,2026-11-17T18:59:11Z,2026-11-17T18:59:11Z,0,,,,
 http://selcy1.placeweb.site/,site,,2,quebrado,conn,,http://selcy1.placeweb.site/,4,2026-12-02,2026-10-26T13:52:22Z,2026-12-02T07:40:27Z,,,,,,conn:gaierror
@@ -7258,7 +7258,7 @@ http://sushipirituba.com.br/,site,,2,ok,ok,200,https://sushipirituba.com.br/,0,,
 http://suzanafofa20124.wix.com/,site,,1,quebrado,dead,404,https://suzanafofa20124.wix.com/,3,2026-11-26,2026-10-26T14:14:49Z,2026-11-26T19:20:43Z,,,ConnectYourDomain Error | Wix.com,,,
 http://suzanafofa20124.wix.com/padariabomjesusrp,site,,2,quebrado,dead,404,https://suzanafofa20124.wix.com/padariabomjesusrp,3,2026-11-18,2026-10-18T15:07:32Z,2026-11-18T18:37:10Z,,,ConnectYourDomain Error | Wix.com,,,
 http://suzanpao1.placeweb.site,site,,2,quebrado,conn,,http://suzanpao1.placeweb.site,4,2026-12-02,2026-10-26T13:51:50Z,2026-12-02T07:40:01Z,,,,,,conn:gaierror
-http://suzanpao1.placeweb.site/,site,,1,quebrado,server,,http://suzanpao1.placeweb.site/,3,2026-11-05,2026-11-02T16:59:07Z,2026-11-05T17:42:51Z,,,,,,timeout
+http://suzanpao1.placeweb.site/,site,,1,quebrado,conn,,http://suzanpao1.placeweb.site/,4,2026-12-05,2026-11-02T16:59:07Z,2026-12-05T18:28:50Z,,,,,,conn:gaierror
 http://sweetamora.com/,site,,2,ok,ok,200,https://sweetamora.com/,0,,2026-10-18T14:48:34Z,2026-11-17T18:54:17Z,2026-11-17T18:54:17Z,0,"Café E Confeitaria, - Sweet Amora Café e Confeitaria",,,
 http://sweetcake7.placeweb.site,site,,2,quebrado,server,,http://sweetcake7.placeweb.site,4,2026-11-24,2026-10-23T14:42:38Z,2026-11-24T20:30:54Z,,,,,,timeout
 http://sweetcake7.placeweb.site/,site,,1,quebrado,conn,,http://sweetcake7.placeweb.site/,4,2026-11-29,2026-10-26T16:40:20Z,2026-11-29T18:30:13Z,,,,,,conn:gaierror
@@ -7459,7 +7459,7 @@ http://tocadoursoamericana.com.br,site,,2,quebrado,conn,,http://tocadoursoameric
 http://tocadoursoamericana.com.br/,site,,1,quebrado,conn,,http://tocadoursoamericana.com.br/,3,2026-11-26,2026-10-26T14:10:44Z,2026-11-26T19:17:33Z,,,,,,conn:gaierror
 http://tokadaspizzas.com.br/,site,,2,quebrado,conn,,http://tokadaspizzas.com.br/,3,2026-11-18,2026-10-18T14:44:59Z,2026-11-18T18:27:22Z,,,,,,conn:gaierror
 http://tokioyakissoba.placeweb.site,site,,2,quebrado,conn,,http://tokioyakissoba.placeweb.site,4,2026-12-02,2026-10-26T13:43:44Z,2026-12-02T07:31:57Z,,,,,,conn:gaierror
-http://tokioyakissoba.placeweb.site/,site,,1,quebrado,parked,200,http://tokioyakissoba.placeweb.site/,3,2026-11-05,2026-11-02T16:55:19Z,2026-11-05T17:40:53Z,,,placeweb.site,,,
+http://tokioyakissoba.placeweb.site/,site,,1,quebrado,conn,,http://tokioyakissoba.placeweb.site/,4,2026-12-05,2026-11-02T16:55:19Z,2026-12-05T18:27:04Z,,,,,,conn:gaierror
 http://tokyo011.com.br/,site,,0,ok,ok,200,https://tokyo011.com.br/,0,,2026-10-18T13:47:15Z,2026-11-17T18:47:50Z,2026-11-17T18:47:50Z,1,Tokyo 東 京 | Karaokê + Restaurante + Pista de dança com terraço em 9 andares no coração de São Paulo,,,
 http://tokyo99delivery.com.br/,site,,2,incerto,blocked,,http://tokyo99delivery.com.br/,,,2026-10-18T14:45:07Z,2026-11-29T18:19:20Z,,,,,,robots.txt
 http://tokyosushibar.com.br/,site,,2,ok,ok,200,https://www.tokyosushibar.com.br/,0,,2026-10-18T14:45:21Z,2026-11-17T19:02:10Z,2026-11-17T19:02:10Z,1,Tokyo – Sushi Bar,,https://www.tokyosushibar.com.br/cardapio/,
@@ -7779,9 +7779,9 @@ http://wa.we/,site,,1,quebrado,conn,,http://wa.we/,3,2026-11-19,2026-10-19T01:21
 http://wa.we/5519998555965,site,,2,quebrado,conn,,http://wa.we/5519998555965,3,2026-11-18,2026-10-18T14:45:55Z,2026-11-18T18:27:44Z,,,,,,conn:gaierror
 http://wagnaohamburgueria.placeweb.site/,site,,2,quebrado,server,,http://wagnaohamburgueria.placeweb.site/,3,2026-11-18,2026-10-18T15:13:38Z,2026-11-18T18:36:56Z,,,,,,timeout
 http://walcileylanches.placeweb.site,site,,2,quebrado,conn,,http://walcileylanches.placeweb.site,4,2026-12-02,2026-10-26T13:53:58Z,2026-12-02T07:42:19Z,,,,,,conn:gaierror
-http://walcileylanches.placeweb.site/,site,,1,quebrado,parked,200,http://walcileylanches.placeweb.site/,3,2026-11-05,2026-11-02T17:03:09Z,2026-11-05T17:41:13Z,,,placeweb.site,,,
+http://walcileylanches.placeweb.site/,site,,1,quebrado,conn,,http://walcileylanches.placeweb.site/,4,2026-12-05,2026-11-02T17:03:09Z,2026-12-05T18:27:24Z,,,,,,conn:gaierror
 http://wandarestaurante1.placeweb.site,site,,2,quebrado,conn,,http://wandarestaurante1.placeweb.site,4,2026-12-02,2026-10-26T13:32:56Z,2026-12-02T07:22:57Z,,,,,,conn:gaierror
-http://wandarestaurante1.placeweb.site/,site,,1,quebrado,server,,http://wandarestaurante1.placeweb.site/,3,2026-11-05,2026-11-02T19:51:43Z,2026-11-05T17:43:03Z,,,,,,timeout
+http://wandarestaurante1.placeweb.site/,site,,1,quebrado,conn,,http://wandarestaurante1.placeweb.site/,4,2026-12-05,2026-11-02T19:51:43Z,2026-12-05T18:29:02Z,,,,,,conn:gaierror
 http://wanikawa.blogspot.com,site,,2,ok,ok,200,https://wanikawa.blogspot.com/,0,,2026-10-18T15:07:26Z,2026-12-02T07:18:33Z,2026-12-02T07:18:33Z,1,Lock Every Door: A Novel,,,
 http://wappimenu.com.br/sushisan,site,,2,ok,ok,200,https://wappi.delivery/sushisan,0,,2026-10-18T15:06:04Z,2026-11-17T19:05:03Z,2026-11-17T19:05:03Z,1,Sushi San - Wappimenu Delivery,,,
 http://washi-sushi3.webnode.com/,site,,2,ok,ok,200,https://washi-sushi3.webnode.page/,0,,2026-10-18T15:08:13Z,2026-11-17T19:06:56Z,2026-11-17T19:06:56Z,1,Washi-sushi3,,https://washi-sushi3.webnode.page/cardapio/,
