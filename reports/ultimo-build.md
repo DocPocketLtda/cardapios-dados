@@ -1,4 +1,4 @@
-# Relatório do build (30/11/2026 19:55 UTC)
+# Relatório do build (07/12/2026 20:20 UTC)
 
 ## ⚠️ Publicação recusada (trava de regressão)
 
@@ -10,10 +10,10 @@
 - `sp/sorocaba`: 676 → 38 linhas (-94%)
 - `sp/vale-do-paraiba`: 856 → 51 linhas (-94%)
 - `sp/piracicaba`: 725 → 41 linhas (-94%)
-- `sp/ribeirao-preto`: 745 → 42 linhas (-94%)
+- `sp/ribeirao-preto`: 745 → 43 linhas (-94%)
 - `sp/araraquara`: 418 → 24 linhas (-94%)
 - `sp/bauru`: 417 → 20 linhas (-95%)
-- `sp/marilia`: 294 → 11 linhas (-96%)
+- `sp/marilia`: 294 → 12 linhas (-96%)
 - `sp/presidente-prudente`: 150 → 6 linhas (-96%)
 - `sp/aracatuba`: 241 → 5 linhas (-98%)
 - `sp/sao-jose-do-rio-preto`: 464 → 27 linhas (-94%)
@@ -32,10 +32,10 @@
 | `sp/sorocaba` | 676 | 38 | 38 | 0 | 630 | 11 KB |
 | `sp/vale-do-paraiba` | 856 | 51 | 51 | 1 | 801 | 16 KB |
 | `sp/piracicaba` | 725 | 41 | 41 | 1 | 681 | 12 KB |
-| `sp/ribeirao-preto` | 745 | 42 | 42 | 2 | 699 | 12 KB |
+| `sp/ribeirao-preto` | 745 | 43 | 43 | 2 | 698 | 13 KB |
 | `sp/araraquara` | 418 | 24 | 24 | 0 | 391 | 8 KB |
 | `sp/bauru` | 417 | 20 | 20 | 0 | 394 | 6 KB |
-| `sp/marilia` | 294 | 11 | 11 | 0 | 280 | 3 KB |
+| `sp/marilia` | 294 | 12 | 12 | 0 | 279 | 4 KB |
 | `sp/presidente-prudente` | 150 | 6 | 6 | 0 | 144 | 2 KB |
 | `sp/aracatuba` | 241 | 5 | 5 | 1 | 237 | 2 KB |
 | `sp/sao-jose-do-rio-preto` | 464 | 27 | 27 | 0 | 434 | 8 KB |
@@ -45,14 +45,14 @@
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:incerto | 212 |
-| overture:ok | 663 |
-| overture:omitidas | 2535 |
+| overture:incerto | 210 |
+| overture:ok | 665 |
+| overture:omitidas | 2533 |
 | overture:pendente | 1841 |
 | overture:quebrado | 531 |
 | overture:reparadas | 172 |
-| planilha:incerto | 133 |
-| planilha:ok | 2277 |
+| planilha:incerto | 116 |
+| planilha:ok | 2294 |
 | planilha:omitidas | 44 |
 | planilha:pendente | 24 |
 | planilha:quebrado | 44 |
