@@ -1884,7 +1884,7 @@ http://dueder.com.br/,site,,2,quebrado,conn,,http://dueder.com.br/,3,2026-11-18,
 http://dukepizza.com.br/,site,,2,quebrado,conn,,http://dukepizza.com.br/,3,2026-11-18,2026-10-18T14:47:57Z,2026-11-18T18:28:31Z,,,,,,conn:gaierror
 http://dulca.com.br,site,,2,ok,ok,200,http://dulca.com.br,0,,2026-10-18T15:05:22Z,2026-11-17T19:04:19Z,2026-11-17T19:04:19Z,1,Dulca,,,
 http://dulca.com.br/,site,,2,ok,ok,200,http://dulca.com.br/,0,,2026-10-18T14:43:57Z,2026-11-17T18:52:33Z,2026-11-17T18:52:33Z,1,Dulca,,,
-http://dunella.com.br/,site,,1,incerto,blocked,403,http://dunella.com.br/,3,2026-10-21,2026-10-19T03:30:45Z,2026-12-04T18:23:36Z,,,Hospedagem Locaweb,,,
+http://dunella.com.br/,site,,1,incerto,blocked,403,http://dunella.com.br/,3,2026-10-21,2026-10-19T03:30:45Z,2026-12-11T02:54:45Z,,,Hospedagem Locaweb,,,
 http://dunella.com.br/cardapio/,site,,2,quebrado,dead,404,http://dunella.com.br/cardapio/,3,2026-11-18,2026-10-18T14:51:25Z,2026-11-18T18:29:47Z,,,Hospedagem Locaweb,,,
 http://dunguitasrestaurante.com.br/,site,,2,quebrado,conn,,http://dunguitasrestaurante.com.br/,3,2026-11-18,2026-10-18T14:42:16Z,2026-11-18T18:26:25Z,,,,,,conn:gaierror
 http://dunkduni.negocio.site/,site,,2,quebrado,dead,404,https://dunkduni.negocio.site/,3,2026-11-18,2026-10-18T15:15:41Z,2026-11-18T18:44:51Z,,,Error 404 (Not Found)!!1,,,
@@ -1916,7 +1916,7 @@ http://edilmabbf.wix.com/edilma,site,,2,quebrado,dead,404,https://edilmabbf.wix.
 http://edinharestaurante.com.br/,site,,2,quebrado,conn,,http://edinharestaurante.com.br/,3,2026-11-18,2026-10-18T14:42:35Z,2026-11-18T18:26:30Z,,,,,,conn:gaierror
 http://ednapazfelipeme1.placeweb.site,site,,2,quebrado,parked,200,http://ednapazfelipeme1.placeweb.site,4,2026-11-21,2026-10-18T15:37:05Z,2026-11-21T17:10:10Z,,,placeweb.site,,,
 http://ednapazfelipeme1.placeweb.site/,site,,1,quebrado,conn,,http://ednapazfelipeme1.placeweb.site/,4,2026-11-28,2026-10-26T14:35:31Z,2026-11-28T18:14:11Z,,,,,,conn:gaierror
-http://edomaesushibar.hospedagemdesites.ws,site,,2,falhando,server,,http://edomaesushibar.hospedagemdesites.ws,1,2026-12-10,2026-10-18T14:48:10Z,2026-12-10T00:23:20Z,2026-10-18T14:48:10Z,0,,,,timeout
+http://edomaesushibar.hospedagemdesites.ws,site,,2,falhando,server,,http://edomaesushibar.hospedagemdesites.ws,2,2026-12-11,2026-10-18T14:48:10Z,2026-12-11T02:54:57Z,2026-10-18T14:48:10Z,0,,,,timeout
 http://edsonrodriguesjl.com/,site,,2,quebrado,conn,,http://edsonrodriguesjl.com/,3,2026-11-18,2026-10-18T14:45:15Z,2026-11-18T18:27:29Z,,,,,,conn:gaierror
 http://edubardeminas.com.br/,site,,2,ok,ok,200,https://edubardeminas.com.br/,0,,2026-10-18T14:44:18Z,2026-11-17T19:01:45Z,2026-11-17T19:01:45Z,1,Edú Bar de Minas | Bar Mineiro em Campinas há 18 Anos,,https://edubardeminas.com.br/cardapio.html,
 http://eealbertobacan.placeweb.site,site,,2,quebrado,conn,,http://eealbertobacan.placeweb.site,4,2026-12-02,2026-10-26T13:43:08Z,2026-12-02T07:31:41Z,,,,,,conn:gaierror
@@ -7429,7 +7429,7 @@ http://ticoetecolanches.placeweb.site/,site,,1,quebrado,conn,,http://ticoetecola
 http://tictacbuffet.com.br/,site,,2,quebrado,conn,,http://tictacbuffet.com.br/,3,2026-11-18,2026-10-18T14:54:07Z,2026-11-18T18:30:52Z,,,,,,conn:gaierror
 http://tilapiacaipirabar.com.br,site,,2,quebrado,conn,,http://tilapiacaipirabar.com.br,3,2026-11-18,2026-10-18T14:58:12Z,2026-11-18T18:32:30Z,,,,,,conn:gaierror
 http://tilapiacaipirabar.com.br/,site,,1,quebrado,conn,,http://tilapiacaipirabar.com.br/,3,2026-11-19,2026-10-19T03:31:23Z,2026-11-19T18:41:08Z,,,,,,conn:gaierror
-http://timaria.com.br/,site,,1,falhando,server,,http://timaria.com.br/,2,2026-12-10,2026-10-19T03:30:37Z,2026-12-10T00:23:17Z,,,,,,timeout
+http://timaria.com.br/,site,,1,incerto,blocked,403,http://timaria.com.br/,2,2026-12-10,2026-10-19T03:30:37Z,2026-12-11T02:54:45Z,,,Hospedagem Locaweb,,,
 http://timaria.com.br/fotos,site,,2,quebrado,dead,404,http://timaria.com.br/fotos,3,2026-11-18,2026-10-18T14:50:47Z,2026-11-18T18:29:34Z,,,Hospedagem Locaweb,,,
 http://timeshowbar.com,site,,2,quebrado,conn,,http://timeshowbar.com,3,2026-11-18,2026-10-18T14:54:41Z,2026-11-18T18:31:05Z,,,,,,conn:gaierror
 http://timeshowbar.com/,site,,1,quebrado,conn,,http://timeshowbar.com/,3,2026-11-19,2026-10-19T03:30:55Z,2026-11-19T18:43:03Z,,,,,,conn:gaierror
@@ -16762,7 +16762,7 @@ http://www.paraisogrill.com.br/,site,,2,quebrado,conn,,http://www.paraisogrill.c
 http://www.paraitinga.com.br/,site,,1,ok,ok,200,http://www.paraitinga.com.br/,0,2026-11-26,2026-10-19T03:30:41Z,2026-11-27T19:11:09Z,2026-11-27T19:11:09Z,0,Verificação de segurança,,,
 http://www.paraitinga.com.br/cardapio,site,,1,quebrado,server,,http://www.paraitinga.com.br/cardapio,3,2026-11-18,2026-10-19T03:32:09Z,2026-11-18T18:35:47Z,,,,,,timeout
 http://www.paraitinga.com.br/cardapio.pdf,pdf,,1,ok,ok,200,http://www.paraitinga.com.br/cardapio.pdf,0,2026-11-19,2026-10-19T03:32:28Z,2026-11-27T19:11:41Z,2026-11-27T19:11:41Z,,,,,
-http://www.paraitinga.com.br/menu,site,,1,incerto,blocked,403,http://www.paraitinga.com.br/menu,3,2026-11-04,2026-10-19T03:32:21Z,2026-12-04T18:23:37Z,,,Hospedagem Locaweb,,,
+http://www.paraitinga.com.br/menu,site,,1,incerto,blocked,403,http://www.paraitinga.com.br/menu,3,2026-11-04,2026-10-19T03:32:21Z,2026-12-11T02:54:45Z,,,Hospedagem Locaweb,,,
 http://www.paraitinga.com.br/slparaitinga/Servicos/Alimentacao/198/Canto%20da%20Pra%C3%A7a,site,,2,quebrado,server,,http://www.paraitinga.com.br/slparaitinga/Servicos/Alimentacao/198/Canto%20da%20Pra%C3%A7a,3,2026-11-18,2026-10-18T14:53:32Z,2026-11-18T18:35:59Z,,,,,,timeout
 http://www.paralelo1227.com.br/,site,,0,incerto,blocked,403,http://www.paralelo1227.com.br/,,,2026-10-18T14:40:16Z,2026-12-06T18:16:44Z,,,Just a moment...,,,
 http://www.paranalanches.com.br/,site,,2,quebrado,conn,,http://www.paranalanches.com.br/,3,2026-11-18,2026-10-18T14:45:57Z,2026-11-18T18:27:45Z,,,,,,conn:gaierror
@@ -18337,7 +18337,7 @@ http://www.redelevepizza.com.br/,site,,1,quebrado,conn,,http://www.redelevepizza
 http://www.redemacarronadaitaliana.com.br/,site,,2,quebrado,conn,,http://www.redemacarronadaitaliana.com.br/,3,2026-11-18,2026-10-18T14:47:03Z,2026-11-18T18:28:12Z,,,,,,conn:gaierror
 http://www.redemrfit.com.br/,site,,2,ok,ok,200,https://www.redemrfit.com.br/,0,,2026-10-18T14:48:27Z,2026-11-17T18:54:13Z,2026-11-17T18:54:13Z,1,Mr Fit | Mrfit,,,
 http://www.redentorchurrasqueiras.com.br/,site,,2,ok,ok,200,https://redentorchurrasqueiras.com.br/,0,,2026-10-18T14:50:25Z,2026-11-17T18:55:00Z,2026-11-17T18:55:00Z,0,"Redentor Churrasqueiras - 3572-7519 em Leme, São Paulo.",,,
-http://www.redepaulistao.com.br,site,,2,falhando,server,,http://www.redepaulistao.com.br,2,2026-12-10,2026-10-18T14:00:49Z,2026-12-10T00:23:32Z,2026-10-18T14:00:49Z,0,,,,timeout
+http://www.redepaulistao.com.br,site,,2,incerto,blocked,403,http://www.redepaulistao.com.br,2,2026-12-10,2026-10-18T14:00:49Z,2026-12-11T02:54:45Z,2026-10-18T14:00:49Z,0,,,,
 http://www.redepizzafrita.com.br/,site,,0,ok,ok,200,https://redepizzafrita.com.br/,0,,2026-10-18T14:40:09Z,2026-11-17T18:46:23Z,2026-11-17T18:46:23Z,1,"Rede Pizza Frita – Bem-vindo à nossa pizzaria, onde o sabor e a qualidade são nossos maiores compromissos.",,,
 http://www.redesantafe.com.br,site,,2,quebrado,dead,404,http://www.redesantafe.com.br/site,3,2026-11-26,2026-10-26T13:20:18Z,2026-11-26T19:18:26Z,,,404 Not Found,,,
 http://www.redesantafe.com.br/,site,,1,quebrado,dead,404,http://www.redesantafe.com.br/site,3,2026-12-03,2026-11-02T16:46:59Z,2026-12-03T12:03:04Z,,,404 Not Found,,,
@@ -20871,7 +20871,7 @@ http://www.villacaluipizzaria.com.br/,site,,2,incerto,blocked,,http://www.villac
 http://www.villadicampos.com.br,site,,2,quebrado,conn,,http://www.villadicampos.com.br,3,2026-11-26,2026-10-26T13:20:16Z,2026-11-26T19:18:25Z,,,,,,conn:gaierror
 http://www.villadicampos.com.br/,site,,1,quebrado,conn,,http://www.villadicampos.com.br/,3,2026-12-03,2026-11-02T16:46:58Z,2026-12-03T12:03:04Z,,,,,,conn:gaierror
 http://www.villadiphoenix.com.br/,site,,2,ok,ok,200,https://www.villadiphoenix.com.br/,0,,2026-10-18T14:46:47Z,2026-11-17T19:02:49Z,2026-11-17T19:02:49Z,1,VILLA DI PHOENIX,,https://www.villadiphoenix.com.br/cardapio,
-http://www.villadmarco.com.br,site,,2,falhando,server,,http://www.villadmarco.com.br,2,2026-12-10,2026-10-18T15:04:37Z,2026-12-10T00:23:24Z,2026-10-18T15:04:37Z,0,,,,timeout
+http://www.villadmarco.com.br,site,,2,incerto,blocked,403,http://www.villadmarco.com.br,2,2026-12-10,2026-10-18T15:04:37Z,2026-12-11T02:54:45Z,2026-10-18T15:04:37Z,0,Hospedagem Locaweb,,,
 http://www.villadmarco.com.br/,site,,2,quebrado,server,,http://www.villadmarco.com.br/,3,2026-12-10,2026-10-18T14:51:13Z,2026-12-10T00:23:22Z,2026-10-18T14:51:13Z,0,,,,timeout
 http://www.villadoespeto.com.br,site,,2,quebrado,conn,,http://www.villadoespeto.com.br,3,2026-11-18,2026-10-18T15:04:17Z,2026-11-18T18:34:51Z,,,,,,conn:gaierror
 http://www.villadoespeto.com.br/,site,,1,quebrado,conn,,http://www.villadoespeto.com.br/,3,2026-11-18,2026-10-18T14:46:43Z,2026-11-18T18:25:30Z,,,,,,conn:gaierror
@@ -23192,7 +23192,7 @@ https://cardapiodigital.io/yakissobadelivery,plataforma,cardapiodigital,2,quebra
 https://cardapiofacil.newgo.com.br/,site,,1,quebrado,conn,,https://cardapiofacil.newgo.com.br/,3,2026-11-19,2026-10-19T01:21:40Z,2026-11-19T18:42:01Z,,,,,,conn:gaierror
 https://cardapiofacil.newgo.com.br/restaurantes/7FRMD3zNhsE2U5qwxX9S8e,site,,2,quebrado,conn,,https://cardapiofacil.newgo.com.br/restaurantes/7FRMD3zNhsE2U5qwxX9S8e,3,2026-11-18,2026-10-18T14:43:27Z,2026-11-18T18:26:49Z,,,,,,conn:gaierror
 https://cardapiofratelli.wixsite.com/cardapio,site,,2,ok,ok,200,https://cardapiofratelli.wixsite.com/cardapio,0,,2026-10-18T15:14:27Z,2026-11-18T18:35:43Z,2026-11-18T18:35:43Z,1,Início | cardapio,,https://cardapiofratelli.wixsite.com/cardapio,
-https://cardapioja.com.br/disorelle,site,,2,falhando,dead,404,https://cardapioja.com.br/disorelle,1,2026-12-10,2026-10-18T15:04:45Z,2026-12-10T00:23:23Z,2026-10-18T15:04:45Z,1,Página não encontrada | Cardápio Já,,https://cardapioja.com.br/cardapios.php,
+https://cardapioja.com.br/disorelle,site,,2,quebrado,dead,404,https://cardapioja.com.br/disorelle,2,2026-12-11,2026-10-18T15:04:45Z,2026-12-11T02:54:45Z,2026-10-18T15:04:45Z,1,Página não encontrada | Cardápio Já,,https://cardapioja.com.br/cardapios.php,
 https://cardapionuvem.com/o-barracao/,site,,2,ok,ok,200,https://cardapionuvem.com/o-barracao/,0,,2026-10-18T14:51:20Z,2026-11-17T18:55:23Z,2026-11-17T18:55:23Z,1,O Barracão - CARDAPIO NUVEM,,,
 https://cardapioraiz.obamenu.com/,site,,2,ok,ok,200,https://cardapioraiz.obamenu.com/,0,,2026-10-18T15:04:23Z,2026-11-17T19:03:10Z,2026-11-17T19:03:10Z,1,Meu cartão,,,
 https://cardapiosatfacil.com.br:5678/,site,,2,ok,ok,200,https://cardapiosatfacil.com.br:5678/,0,,2026-10-18T14:43:55Z,2026-11-17T18:52:32Z,2026-11-17T18:52:32Z,0,,,,
