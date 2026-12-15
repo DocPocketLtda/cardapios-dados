@@ -1,9 +1,9 @@
-# Relatório do build (07/12/2026 20:20 UTC)
+# Relatório do build (15/12/2026 02:07 UTC)
 
 ## ⚠️ Publicação recusada (trava de regressão)
 
 - `sp/capital`: 6775 → 2399 linhas (-65%)
-- `sp/metropolitana`: 2637 → 317 linhas (-88%)
+- `sp/metropolitana`: 2637 → 316 linhas (-88%)
 - `sp/campinas`: 1480 → 82 linhas (-94%)
 - `sp/litoral`: 875 → 36 linhas (-96%)
 - `sp/jundiai`: 685 → 39 linhas (-94%)
@@ -12,7 +12,7 @@
 - `sp/piracicaba`: 725 → 41 linhas (-94%)
 - `sp/ribeirao-preto`: 745 → 43 linhas (-94%)
 - `sp/araraquara`: 418 → 24 linhas (-94%)
-- `sp/bauru`: 417 → 20 linhas (-95%)
+- `sp/bauru`: 417 → 21 linhas (-95%)
 - `sp/marilia`: 294 → 12 linhas (-96%)
 - `sp/presidente-prudente`: 150 → 6 linhas (-96%)
 - `sp/aracatuba`: 241 → 5 linhas (-98%)
@@ -23,9 +23,9 @@
 
 | Região | Linhas antes | Linhas agora | Restaurantes | Entraram | Saíram | Tamanho |
 |---|---:|---:|---:|---:|---:|---:|
-| `sp/grande-sp` | 2460 | 2434 | 2430 | 5 | 31 | 719 KB |
+| `sp/grande-sp` | 2460 | 2433 | 2429 | 5 | 32 | 719 KB |
 | `sp/capital` | 6775 | 2399 | 2395 | 10 | 4376 | 709 KB |
-| `sp/metropolitana` | 2637 | 317 | 317 | 4 | 2318 | 94 KB |
+| `sp/metropolitana` | 2637 | 316 | 316 | 4 | 2319 | 94 KB |
 | `sp/campinas` | 1480 | 82 | 82 | 2 | 1397 | 24 KB |
 | `sp/litoral` | 875 | 36 | 36 | 0 | 837 | 11 KB |
 | `sp/jundiai` | 685 | 39 | 39 | 0 | 645 | 11 KB |
@@ -34,7 +34,7 @@
 | `sp/piracicaba` | 725 | 41 | 41 | 1 | 681 | 12 KB |
 | `sp/ribeirao-preto` | 745 | 43 | 43 | 2 | 698 | 13 KB |
 | `sp/araraquara` | 418 | 24 | 24 | 0 | 391 | 8 KB |
-| `sp/bauru` | 417 | 20 | 20 | 0 | 394 | 6 KB |
+| `sp/bauru` | 417 | 21 | 21 | 1 | 394 | 6 KB |
 | `sp/marilia` | 294 | 12 | 12 | 0 | 279 | 4 KB |
 | `sp/presidente-prudente` | 150 | 6 | 6 | 0 | 144 | 2 KB |
 | `sp/aracatuba` | 241 | 5 | 5 | 1 | 237 | 2 KB |
@@ -45,17 +45,17 @@
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:incerto | 210 |
-| overture:ok | 665 |
-| overture:omitidas | 2533 |
+| overture:incerto | 209 |
+| overture:ok | 666 |
+| overture:omitidas | 2532 |
 | overture:pendente | 1841 |
 | overture:quebrado | 531 |
 | overture:reparadas | 172 |
-| planilha:incerto | 116 |
-| planilha:ok | 2294 |
-| planilha:omitidas | 44 |
+| planilha:incerto | 114 |
+| planilha:ok | 2295 |
+| planilha:omitidas | 45 |
 | planilha:pendente | 24 |
-| planilha:quebrado | 44 |
+| planilha:quebrado | 45 |
 | planilha:reparadas | 75 |
 
 ## Merge
@@ -68,7 +68,7 @@ blacklisted_keys: 4363
 sp-estado: {'overture_release': '2026-11-18.0', 'overture_records': 3439, 'after_internal_dedupe': 3435, 'matched_sheet': 62, 'duplicates_absorbed': 0, 'blacklisted': 126, 'new_places': 3247}
 ```
 
-## Linhas da planilha fora da publicação por link quebrado (44)
+## Linhas da planilha fora da publicação por link quebrado (45)
 
 Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver certo.
 
@@ -92,6 +92,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | 1970 | Cuordicrema | http://www.cuordicrema.com/ |
 | 1971 | Cuordicrema | http://www.cuordicrema.com/ |
 | 1972 | Cuor di Crema | http://www.cuordicrema.com/loja/tatuape/ |
+| 1995 | Dela Dele Confeitaria | http://www.deladeleconfeitaria.com.br/ |
 | 2024 | Dinner In The Sky, Sao Paulo | http://www.dinnerinthesky.com.br/ |
 | 3150 | Fitó | http://www.fitocozinha.com.br/ |
 | 3175 | Fortunato Bar e Gastronomia | http://www.fortunatobar.com.br/ |
