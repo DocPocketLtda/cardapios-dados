@@ -930,10 +930,10 @@ http://burgerart.com.br/,site,,1,quebrado,conn,,http://burgerart.com.br/,3,2026-
 http://burgerbarpizza.com.br/,site,,2,ok,ok,301,https://www.sweet-salon.at/,0,,2026-10-18T15:00:40Z,2026-11-17T18:58:51Z,2026-11-17T18:58:51Z,0,301 Moved Permanently,,,
 http://burgerbits.onpedido.com.br/,site,,2,quebrado,soft404,200,https://burgerbits.onpedido.com.br/,3,2026-11-18,2026-10-18T15:03:44Z,2026-11-18T18:35:12Z,,,Erro 404 - Página não encontrada,,,
 http://burgerking.com.br,site,,2,incerto,blocked,403,http://burgerking.com.br,,,2026-10-18T15:07:14Z,2026-12-13T01:36:38Z,,,Access Denied,,,
-http://burgerlab.com.br/,site,,1,ok,ok,200,https://burgerlab.com.br/,0,,2026-11-16T16:30:56Z,2026-11-16T16:30:56Z,2026-11-16T16:30:56Z,1,LAB Tecnologia - Tudo sobre aplicativos Android,,,
+http://burgerlab.com.br/,site,,1,incerto,blocked,403,http://burgerlab.com.br/,0,,2026-11-16T16:30:56Z,2026-12-16T04:32:42Z,2026-11-16T16:30:56Z,1,403 Forbidden,,,
 http://burgerlab.com.br/cardapio,site,,1,quebrado,redirect_home,200,https://burgerlab.com.br/,2,2026-12-02,2026-11-16T16:31:13Z,2026-12-02T07:17:33Z,,,LAB Tecnologia - Tudo sobre aplicativos Android,,,
 http://burgerlab.com.br/cardapio.pdf,pdf,,1,quebrado,redirect_home,200,https://burgerlab.com.br/,2,2026-12-02,2026-11-16T16:31:08Z,2026-12-02T07:17:36Z,,,,,,
-http://burgerlab.com.br/experience,site,,0,quebrado,redirect_home,200,https://burgerlab.com.br/,2,2026-11-16,2026-10-18T13:46:36Z,2026-11-16T16:04:32Z,,,LAB Tecnologia - Tudo sobre aplicativos Android,,,
+http://burgerlab.com.br/experience,site,,0,incerto,blocked,403,http://burgerlab.com.br/experience,2,2026-11-16,2026-10-18T13:46:36Z,2026-12-16T04:32:40Z,,,403 Forbidden,,,
 http://burgerlab.com.br/menu,site,,1,quebrado,redirect_home,200,https://burgerlab.com.br/,2,2026-12-02,2026-11-16T16:31:10Z,2026-12-02T07:17:38Z,,,LAB Tecnologia - Tudo sobre aplicativos Android,,,
 http://burgermais.com.br,site,,2,quebrado,conn,,http://burgermais.com.br,3,2026-11-18,2026-10-18T14:43:23Z,2026-11-18T18:26:48Z,,,,,,conn:gaierror
 http://burgermais.com.br/,site,,1,quebrado,conn,,http://burgermais.com.br/,3,2026-11-19,2026-10-19T01:21:38Z,2026-11-19T18:42:17Z,,,,,,conn:gaierror
@@ -9122,7 +9122,7 @@ http://www.blendbar.com.br/,site,,0,ok,ok,200,http://www.blendbar.com.br/,0,,202
 http://www.blenzcafe.com.br,site,,2,ok,ok,200,https://blenzcafe.com.br/,0,,2026-10-18T15:05:09Z,2026-11-17T19:04:57Z,2026-11-17T19:04:57Z,0,"Blenz Café - O café é nosso, o prazer é seu.",,,
 http://www.blenzcafe.com.br/,site,,0,ok,ok,200,https://blenzcafe.com.br/,0,,2026-10-18T14:40:10Z,2026-11-17T18:46:27Z,2026-11-17T18:46:27Z,0,"Blenz Café - O café é nosso, o prazer é seu.",,,
 http://www.blitzburger.com.br/,site,,2,ok,ok,200,https://www.blitzburger.com.br/,0,,2026-10-18T15:00:49Z,2026-11-17T18:58:49Z,2026-11-17T18:58:49Z,1,Delivery - Blitz Burger,,,
-http://www.bloomingburger.com.br/,site,,0,quebrado,conn,,http://www.bloomingburger.com.br/,2,2026-11-16,2026-10-18T14:40:25Z,2026-11-16T16:04:28Z,,,,,,conn:gaierror
+http://www.bloomingburger.com.br/,site,,0,incerto,blocked,403,http://www.bloomingburger.com.br/,2,2026-11-16,2026-10-18T14:40:25Z,2026-12-16T04:32:40Z,,,,,,
 http://www.boabrasaoficial.com.br/,site,,2,quebrado,conn,,http://www.boabrasaoficial.com.br/,3,2026-11-18,2026-10-18T14:50:00Z,2026-11-18T18:29:20Z,,,,,,conn:gaierror
 http://www.boagula.com.br/,site,,2,ok,ok,200,https://boagula.com.br/,0,,2026-10-18T14:47:23Z,2026-11-17T18:53:46Z,2026-11-17T18:53:46Z,1,Boa Gula Campinas | Doces e Salgados - Boa Gula,,,
 http://www.boali.com.br,site,,2,ok,ok,200,https://www.boali.com.br/,0,,2026-10-18T15:05:57Z,2026-11-17T19:05:20Z,2026-11-17T19:05:20Z,1,BOALI Franquia de Alimentação Saudável | A Boa Alimentação Oficial do IronMan Brasil,,https://www.boali.com.br/cardapio-saudavel/,
@@ -14707,7 +14707,7 @@ http://www.lojaconfeiteiro.com/,site,,2,quebrado,conn,,http://www.lojaconfeiteir
 http://www.lojagourmetdicapri.com.br,site,,2,quebrado,conn,,http://www.lojagourmetdicapri.com.br,3,2026-11-18,2026-10-18T14:48:19Z,2026-11-18T18:28:40Z,,,,,,conn:gaierror
 http://www.lojagourmetdicapri.com.br/,site,,1,quebrado,conn,,http://www.lojagourmetdicapri.com.br/,3,2026-11-19,2026-10-19T01:21:05Z,2026-11-19T18:43:01Z,,,,,,conn:gaierror
 http://www.lojagrill.com.br/,site,,2,quebrado,conn,,http://www.lojagrill.com.br/,3,2026-11-18,2026-10-18T14:42:21Z,2026-11-18T18:26:26Z,,,,,,conn:gaierror
-http://www.lojaminnas.com.br/,site,,2,quebrado,conn,,http://www.lojaminnas.com.br/,2,2026-11-16,2026-10-18T15:02:20Z,2026-11-16T16:04:28Z,,,,,,conn:gaierror
+http://www.lojaminnas.com.br/,site,,2,quebrado,conn,,http://www.lojaminnas.com.br/,3,2026-12-16,2026-10-18T15:02:20Z,2026-12-16T04:32:40Z,,,,,,conn:gaierror
 http://www.lojamirai.com/,site,,2,incerto,blocked,403,http://www.whatsapp.com/catalog/551334275625/,,,2026-10-18T14:46:42Z,2026-12-13T01:35:44Z,,,,,,
 http://www.lojanakayoshi.com.br/,site,,2,ok,ok,200,https://lojanakayoshi.com.br/,0,,2026-10-18T15:04:32Z,2026-11-17T19:04:47Z,2026-11-17T19:04:47Z,1,Nakayoshi Restaurante Japonês Indaiatuba/Sorocaba - Mercado Oriental,,https://lojanakayoshi.com.br/cardapio-comida-japonesa/,
 http://www.lojasantoantonio.com.br/,site,,2,ok,ok,200,https://www.lojasantoantonio.com.br/,0,,2026-10-18T15:01:51Z,2026-11-17T18:59:09Z,2026-11-17T18:59:09Z,0,"Confeitaria em Geral, Guloseimas e Decorações | Loja Santo Antonio",,,
@@ -15651,7 +15651,7 @@ http://www.nayumisushi.com.br/,site,,2,ok,ok,200,http://www.nayumisushi.com.br/,
 http://www.nazcarestobar.com.br/,site,,2,quebrado,conn,,http://www.nazcarestobar.com.br/,3,2026-11-18,2026-10-18T14:50:24Z,2026-11-18T18:29:26Z,,,,,,conn:gaierror
 http://www.nbsteak.com.br/,site,,0,ok,ok,200,http://www.nbsteak.com.br/,0,,2026-10-18T14:41:31Z,2026-11-17T18:48:04Z,2026-11-17T18:48:04Z,1,NB Steak House - Rodízio de Carnes,,https://www.nbsteak.com.br/menu,
 http://www.nchef.com.br/,site,,2,quebrado,dead,404,https://www.nchef.com.br/,3,2026-11-25,2026-10-18T14:46:53Z,2026-11-25T19:36:56Z,,,,,,
-http://www.negroni.com.br/,site,,0,ok,ok,200,http://www.negroni.com.br/,0,2026-10-25,2026-10-18T14:39:42Z,2026-11-16T16:04:43Z,2026-11-16T16:04:43Z,0,Cargo,,,
+http://www.negroni.com.br/,site,,0,incerto,blocked,,http://www.negroni.com.br/,0,2026-10-25,2026-10-18T14:39:42Z,2026-12-16T04:32:50Z,2026-11-16T16:04:43Z,0,,,,robots.txt
 http://www.nellipizzaria.com.br,site,,2,quebrado,conn,,http://www.nellipizzaria.com.br,3,2026-11-18,2026-10-18T14:56:12Z,2026-11-18T18:31:44Z,,,,,,conn:gaierror
 http://www.nellipizzaria.com.br/,site,,1,quebrado,conn,,http://www.nellipizzaria.com.br/,3,2026-11-19,2026-10-19T03:31:09Z,2026-11-19T18:43:02Z,,,,,,conn:gaierror
 http://www.nellos.com.br/,site,,0,incerto,blocked,403,http://www.nellos.com.br/,,,2026-10-18T14:41:16Z,2026-12-13T01:35:36Z,,,Just a moment...,,,
@@ -17596,7 +17596,7 @@ http://www.pizzarianovadomfernando.com.br/,site,,2,quebrado,conn,,http://www.piz
 http://www.pizzarianovaesperanca.com.br/,site,,2,incerto,blocked,403,https://www.pizzarianovaesperanca.com.br/,,,2026-10-18T14:57:20Z,2026-12-13T01:35:56Z,,,Just a moment...,,,
 http://www.pizzarianovaheins.com.br/,site,,2,ok,ok,200,https://www.pizzarianovaheins.com.br/,0,,2026-10-18T15:01:20Z,2026-11-17T18:58:58Z,2026-11-17T18:58:58Z,0,"Pizzaria e Esfiharia Nova Heins | Nova Heins | Av. Deputado Cantídio Sampaio, 639",,,
 http://www.pizzarianovaideal.com.br/,site,,2,quebrado,conn,,http://www.pizzarianovaideal.com.br/,3,2026-11-18,2026-10-18T14:58:07Z,2026-11-18T18:32:28Z,,,,,,conn:gaierror
-http://www.pizzarianovara.com.br/,site,,2,quebrado,conn,,http://www.pizzarianovara.com.br/,2,2026-11-16,2026-10-18T14:43:05Z,2026-11-16T16:04:28Z,,,,,,conn:ConnectionRefusedError
+http://www.pizzarianovara.com.br/,site,,2,quebrado,server,,http://www.pizzarianovara.com.br/,3,2026-12-16,2026-10-18T14:43:05Z,2026-12-16T04:33:03Z,,,,,,timeout
 http://www.pizzarianovataubate.com.br/,site,,2,quebrado,conn,,http://www.pizzarianovataubate.com.br/,3,2026-11-18,2026-10-18T15:01:02Z,2026-11-18T18:33:42Z,,,,,,conn:gaierror
 http://www.pizzarianovaveneza.com.br/,site,,0,ok,ok,200,https://www.pizzarianovaveneza.com.br/,0,,2026-10-18T14:41:52Z,2026-11-17T18:48:29Z,2026-11-17T18:48:29Z,0,Pizzaria Nova Venezza,,,
 http://www.pizzarianovavienna.com.br/,site,,2,quebrado,conn,,http://www.pizzarianovavienna.com.br/,3,2026-11-18,2026-10-18T14:50:44Z,2026-11-18T18:29:32Z,,,,,,conn:gaierror
@@ -17961,7 +17961,7 @@ http://www.pousadanocaminho.com/,site,,1,quebrado,conn,,http://www.pousadanocami
 http://www.pousadapaiol.com.br,site,,2,ok,ok,200,https://www.pousadapaiol.com.br/,0,,2026-10-18T14:51:14Z,2026-11-17T18:55:19Z,2026-11-17T18:55:19Z,0,,,,
 http://www.pousadasolecia.com.br/,site,,2,incerto,blocked,403,http://www.pousadasolecia.com.br/,,,2026-10-18T14:44:26Z,2026-12-13T01:35:41Z,,,403 - Acesso negado,,,
 http://www.pousadavilarica.com.br/,site,,2,ok,ok,200,https://www.pousadavilarica.com.br/,0,,2026-10-18T15:01:51Z,2026-11-17T18:59:09Z,2026-11-17T18:59:09Z,0,"Pousada Vila Rica - Cunha, SP",,,
-http://www.pousoalegre.mg.gov.br/,site,,2,ok,ok,200,https://www.pousoalegre.mg.gov.br/,0,,2026-10-26T13:20:45Z,2026-11-16T16:04:32Z,2026-11-16T16:04:32Z,0,Prefeitura Municipal de Pouso Alegre,,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,
+http://www.pousoalegre.mg.gov.br/,site,,2,ok,ok,200,https://www.pousoalegre.mg.gov.br/,0,,2026-10-26T13:20:45Z,2026-12-16T04:32:46Z,2026-12-16T04:32:46Z,0,Prefeitura Municipal de Pouso Alegre,,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,
 http://www.powermenu.com.br/Nu/lojas/pizzaria-don-valori,site,,2,ok,ok,200,https://www.powermenu.com.br/Nu/lojas/pizzaria-don-valori/,0,,2026-10-26T13:20:10Z,2026-11-25T19:36:53Z,2026-11-25T19:36:53Z,1,Pizzaria Don Valori — Cardápio Digital,,,
 http://www.ppsucre.com.br/,site,,2,quebrado,conn,,http://www.ppsucre.com.br/,3,2026-11-18,2026-10-18T14:52:39Z,2026-11-18T18:30:17Z,,,,,,conn:gaierror
 http://www.praca31.com.br/,site,,0,ok,ok,200,https://www.praca31.com.br/,0,,2026-10-18T14:39:57Z,2026-11-17T18:46:12Z,2026-11-17T18:46:12Z,1,Praça31 – Restaurante,,,
@@ -20643,7 +20643,7 @@ http://www.urbanremedy.com.br/,site,,0,ok,ok,200,http://www.urbanremedy.com.br/,
 http://www.urbanrestaurante.com.br/,site,,2,quebrado,conn,,http://www.urbanrestaurante.com.br/,3,2026-11-18,2026-10-18T14:47:50Z,2026-11-18T18:28:28Z,,,,,,conn:gaierror
 http://www.urbecafe.com.br/,site,,2,ok,ok,200,https://www.urbecafe.com.br/,0,,2026-10-18T14:58:44Z,2026-11-17T18:58:02Z,2026-11-17T18:58:02Z,1,Urbe Café - Cafés Especiais | Assine ou Compre Cafés Especiais Online,,,
 http://www.ursulaopizzas.com.br/,site,,2,ok,ok,200,https://www.ursulaopizzas.com.br/,0,,2026-10-18T14:52:33Z,2026-11-17T19:02:47Z,2026-11-17T19:02:47Z,1,Ursulão Pizzas,,https://www.ursulaopizzas.com.br/Card%C3%A1pio/,
-http://www.usinafoods.com/,site,,2,quebrado,parked,200,https://sedo.com/search/details/?domain=www.usinafoods.com&campaignId=329145&origin=sales_lander_15,2,2026-11-16,2026-10-18T15:02:02Z,2026-11-16T16:04:31Z,,,Domain Details Page,,,
+http://www.usinafoods.com/,site,,2,quebrado,parked,200,https://sedo.com/search/details/?domain=www.usinafoods.com&campaignId=329145&origin=sales_lander_15,3,2026-12-16,2026-10-18T15:02:02Z,2026-12-16T04:32:41Z,,,Domain Details Page,,,
 http://www.usp.br,site,,2,quebrado,server,503,https://www.usp.br:443/,4,2026-11-19,2026-10-18T15:04:27Z,2026-11-19T18:44:46Z,,,,,,
 http://www.usp.br/,site,,1,quebrado,server,503,https://www.usp.br:443/,4,2026-11-27,2026-10-26T14:09:59Z,2026-11-27T19:11:25Z,,,,,,
 http://www.v8burger.com.br/,site,,2,quebrado,server,500,http://www.v8burger.com.br/,4,2026-11-19,2026-10-18T14:46:58Z,2026-11-19T18:44:40Z,,,500 Internal Server Error,,,
@@ -21721,7 +21721,7 @@ https://app.anota.ai/m/KBDSdLSOw,plataforma,anota.ai,1,ok,ok,200,https://pedido.
 https://app.anota.ai/m/KX1kZg-ww,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/pizzariapertuttiatibaia,0,,2026-10-18T15:35:59Z,2026-11-25T19:42:20Z,2026-11-25T19:42:20Z,1,,,,
 https://app.anota.ai/m/Kagu1-_pw,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/akay-sushi,0,,2026-10-18T15:24:25Z,2026-11-24T20:41:01Z,2026-11-24T20:41:01Z,1,,,,
 https://app.anota.ai/m/Kc2aue8xw,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/koiumi-sushi-bar-1,0,,2026-10-18T15:21:27Z,2026-11-24T20:38:37Z,2026-11-24T20:38:37Z,1,,,,
-https://app.anota.ai/m/Lcvt9R_Gw,plataforma,anota.ai,1,ok,ok,200,https://pedido.anota.ai/loja/rei-do-frango-a-passarinho,0,,2026-11-16T16:31:00Z,2026-11-16T16:31:00Z,2026-11-16T16:31:00Z,1,,,,
+https://app.anota.ai/m/Lcvt9R_Gw,plataforma,anota.ai,1,ok,ok,200,https://pedido.anota.ai/loja/rei-do-frango-a-passarinho,0,,2026-11-16T16:31:00Z,2026-12-16T04:32:41Z,2026-12-16T04:32:41Z,1,,,,
 https://app.anota.ai/m/MDZJ-tlEw,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/pizzaria-viena,0,,2026-10-18T15:31:19Z,2026-11-25T19:39:54Z,2026-11-25T19:39:54Z,1,,,,
 https://app.anota.ai/m/MHVE-nyUw,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/kakkoi-sushi-bar,0,,2026-10-18T15:24:35Z,2026-11-24T20:41:07Z,2026-11-24T20:41:07Z,1,,,,
 https://app.anota.ai/m/MJqgqyJKw,plataforma,anota.ai,2,ok,ok,200,https://pedido.anota.ai/loja/brasileiro-pastis-aa-e-hambrguer,0,,2026-10-18T15:10:34Z,2026-11-24T20:28:17Z,2026-11-24T20:28:17Z,1,,,,
@@ -31706,7 +31706,7 @@ https://www.galetos.com.br,site,,2,quebrado,conn,,https://www.galetos.com.br,3,2
 https://www.galetos.com.br/,site,,1,quebrado,conn,,https://www.galetos.com.br/,3,2026-11-19,2026-10-19T03:31:25Z,2026-11-19T18:41:18Z,,,,,,conn:gaierror
 https://www.galiciaeducacao.com.br/,site,,2,ok,ok,200,https://www.galiciaeducacao.com.br/,0,,2026-10-18T14:48:12Z,2026-11-17T18:54:06Z,2026-11-17T18:54:06Z,1,Galícia Educação · Faculdade credenciada pelo MEC,,,
 https://www.galozebrasil.com.br/,site,,2,quebrado,conn,,https://www.galozebrasil.com.br/,3,2026-11-18,2026-10-18T14:43:40Z,2026-11-18T18:26:54Z,,,,,,conn:SSLCertVerificationError
-https://www.gauchaolanches.com.br/cardapio.html,site,,1,ok,ok,200,https://www.gauchaolanches.com.br/cardapio,0,,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,1,"Cardápio Gauchão Lanches — Lanches, Porções e Bebidas em SJC",,https://www.gauchaolanches.com.br/cardapio.html,
+https://www.gauchaolanches.com.br/cardapio.html,site,,1,incerto,blocked,403,https://www.gauchaolanches.com.br/cardapio.html,0,,2026-11-16T16:31:02Z,2026-12-16T04:32:40Z,2026-11-16T16:31:02Z,1,Attention Required! | Cloudflare,,https://www.gauchaolanches.com.br/cardapio.html,
 https://www.gauchofigueiras.com.br/cardapio/,site,,1,ok,ok,200,https://www.gauchofigueiras.com.br/cardapio/,0,,2026-10-18T15:42:39Z,2026-11-17T18:49:38Z,2026-11-17T18:49:38Z,1,Cardápio – Gaucho Grill Figueiras,,https://www.gauchofigueiras.com.br/cardapio/,
 https://www.gendai.com.br/home,site,,2,ok,ok,200,https://www.gendai.com.br/home,0,,2026-10-18T15:05:42Z,2026-11-17T19:04:37Z,2026-11-17T19:04:37Z,0,Gendai | O seu Restaurante Japonês favorito,,,
 https://www.getinapp.com.br/sao-paulo/goya-zushi,site,,2,ok,ok,200,https://www.getin.app/sao-paulo/goya-zushi,0,,2026-10-18T15:06:15Z,2026-11-17T18:55:49Z,2026-11-17T18:55:49Z,1,GoyaZushi,,,
@@ -32858,7 +32858,7 @@ https://www.imperialgrill.com.br/,site,,2,ok,ok,200,https://www.imperialgrill.co
 https://www.imperiodokibefranca.com.br/,site,,2,quebrado,conn,,https://www.imperiodokibefranca.com.br/,3,2026-11-18,2026-10-18T14:59:59Z,2026-11-18T18:33:15Z,,,,,,conn:gaierror
 https://www.imperioespetobar.com.br/,site,,2,ok,ok,200,https://www.imperioespetobar.com.br/,0,,2026-10-18T14:51:17Z,2026-11-17T19:02:34Z,2026-11-17T19:02:34Z,0,,,,
 https://www.imperioespetobar.com.br/cardapio,site,,1,ok,ok,200,https://www.imperioespetobar.com.br/cardapio,0,,2026-10-18T15:43:34Z,2026-11-17T18:51:26Z,2026-11-17T18:51:26Z,0,,,,
-https://www.imperiolanchesdelivery.com.br/,site,,2,quebrado,conn,,https://www.imperiolanchesdelivery.com.br/,2,2026-11-16,2026-10-18T14:53:10Z,2026-11-16T16:04:28Z,,,,,,conn:gaierror
+https://www.imperiolanchesdelivery.com.br/,site,,2,incerto,blocked,403,https://www.imperiolanchesdelivery.com.br/,2,2026-11-16,2026-10-18T14:53:10Z,2026-12-16T04:32:40Z,,,Just a moment...,,,
 https://www.imperiomineiro.com.br/cardapio-comida-mineira-menu-imperio-mineiro-ac1021,site,,1,ok,ok,200,https://www.imperiomineiro.com.br/cardapio-comida-mineira-menu-imperio-mineiro-ac1021/,0,,2026-10-18T15:44:02Z,2026-11-17T19:02:18Z,2026-11-17T19:02:18Z,1,Cardápio – SP Market - Império Mineiro,,,
 https://www.infranca.com.br/empresa/413/cozinha-e-cia-restaurante.html,site,,2,ok,ok,200,https://www.infranca.com.br/empresa/413/cozinha-e-cia-restaurante.html,0,,2026-10-18T14:52:31Z,2026-11-17T18:55:51Z,2026-11-17T18:55:51Z,0,Restaurante Cozinha e Cia - IN FRANCA,,,
 https://www.ingresse.com/inauguracao-quintal-gastrobar-eventos%23comprar,site,,2,ok,ok,200,https://www.ingresse.com/inauguracao-quintal-gastrobar-eventos%23comprar/,0,,2026-10-18T14:54:32Z,2026-12-06T18:17:05Z,2026-12-06T18:17:05Z,0,,,,
@@ -32985,7 +32985,7 @@ https://www.latechmenu.com.br/,site,,1,incerto,blocked,403,https://www.latechmen
 https://www.latechmenu.com.br/RossoCucina/,site,,2,quebrado,dead,404,https://www.latechmenu.com.br/RossoCucina/,3,2026-11-18,2026-10-18T14:50:18Z,2026-11-18T18:29:24Z,,,,,,
 https://www.lattelie.com.br/menu,site,,1,ok,ok,200,https://www.lattelie.com.br/menu,0,,2026-10-18T15:42:20Z,2026-11-17T18:49:51Z,2026-11-17T18:49:51Z,1,Aqui você pode conhecer um pouco do nosso Cardápio. | lattelie,,,
 https://www.lavva.com.br/_files/ugd/006a27_1832fc12d1a841e5bd43f0301c945062.pdf,pdf,,0,ok,ok,200,https://www.lavva.com.br/_files/ugd/006a27_1832fc12d1a841e5bd43f0301c945062.pdf,0,,2026-10-18T14:41:15Z,2026-11-17T18:47:40Z,2026-11-17T18:47:40Z,1,,,,
-https://www.lebrecafe.com/cardapio,site,,1,ok,ok,200,https://www.lebrecafe.com/cardapio,0,,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,1,Cardápio · Lebre Café,https://www.ifood.com.br/delivery/ourinhos-sp/lebre-cafe-jardim-matilde/6d35ce54-cec3-4f9a-97ba-f18ffc1817f2,https://www.lebrecafe.com/cardapio,
+https://www.lebrecafe.com/cardapio,site,,1,ok,ok,200,https://www.lebrecafe.com/cardapio,0,,2026-11-16T16:31:02Z,2026-12-16T04:32:42Z,2026-12-16T04:32:42Z,1,Cardápio · Lebre Café,https://www.ifood.com.br/delivery/ourinhos-sp/lebre-cafe-jardim-matilde/6d35ce54-cec3-4f9a-97ba-f18ffc1817f2,https://www.lebrecafe.com/cardapio,
 https://www.leilarestaurante.com.br/,site,,2,ok,ok,200,https://www.leilarestaurante.com.br/,0,,2026-10-18T14:57:40Z,2026-11-17T19:02:10Z,2026-11-17T19:02:10Z,1,Leila Restaurante - Savoir-faire e cozinha afetiva.,,https://www.leilarestaurante.com.br/menus/cardapio-principal/file.pdf,
 https://www.leilarestaurante.com.br/menus/cardapio-principal/file.pdf,pdf,,1,ok,ok,200,https://www.leilarestaurante.com.br/menus/cardapio-principal/file.pdf,0,,2026-10-18T15:43:19Z,2026-11-17T18:50:50Z,2026-11-17T18:50:50Z,1,,,,
 https://www.lejazz.com.br/,site,,2,ok,ok,200,https://www.lejazz.com.br/,0,2026-10-18,2026-10-18T15:05:58Z,2026-11-18T18:35:24Z,2026-11-18T18:35:24Z,1,Le Jazz,https://www.ifood.com.br/delivery/sao-paulo-sp/le-jazz-brasserie---jardins-cerqueira-cesar/c9bdca92-dc99-4b5a-a721-c40713c25a78,https://www.lejazz.com.br/cardapio/CARDAPIO CAFE DA MANHA PATIO .pdf,
@@ -33556,7 +33556,7 @@ https://www.portobellopremium.com.br/salao-mesas.html,site,,1,ok,ok,200,https://
 https://www.portugabakeshop.com.br/,site,,2,ok,ok,200,https://www.portugabakeshop.com.br/,0,,2026-10-18T14:58:08Z,2026-11-17T19:02:07Z,2026-11-17T19:02:07Z,1,"Portuga Bake Shop | Cookies, cafeteria e confeitaria em São José dos Campos",https://www.ifood.com.br/delivery/sao-jose-dos-campos-sp/portuga-bake-shop---aquarius---cookies-parque-residencial-aquarius/37502ded-9367-462d-be2b-47c188eda7a6,https://www.portugabakeshop.com.br/cardapio,
 https://www.portugabakeshop.com.br/cardapio,site,,1,ok,ok,200,https://www.portugabakeshop.com.br/cardapio,0,,2026-10-18T15:44:38Z,2026-11-17T18:50:48Z,2026-11-17T18:50:48Z,1,"Cardápio: cookies, cafés e doces em São José dos Campos | Portuga Bake Shop",https://www.ifood.com.br/delivery/sao-jose-dos-campos-sp/portuga-bake-shop---aquarius---cookies-parque-residencial-aquarius/37502ded-9367-462d-be2b-47c188eda7a6,https://www.portugabakeshop.com.br/cardapio,
 https://www.portugo.com.br,site,,2,ok,ok,200,https://www.portugo.com.br,0,,2026-10-18T14:51:05Z,2026-11-17T18:55:15Z,2026-11-17T18:55:15Z,0,Portugo,,,
-https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,site,,1,ok,ok,200,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,0,,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,2026-11-16T16:31:02Z,0,Prefeitura Municipal de Pouso Alegre,,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,
+https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,site,,1,ok,ok,200,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,0,,2026-11-16T16:31:02Z,2026-12-16T04:32:47Z,2026-12-16T04:32:47Z,0,Prefeitura Municipal de Pouso Alegre,,https://www.pousoalegre.mg.gov.br/page_carta_de_servicos,
 https://www.pqbrasil-vp.com/,site,,2,quebrado,conn,,https://www.pqbrasil-vp.com/,3,2026-11-18,2026-10-18T14:56:18Z,2026-11-18T18:31:46Z,,,,,,conn:gaierror
 https://www.praca31.com.br/,site,,0,ok,ok,200,https://www.praca31.com.br/,0,,2026-10-18T15:03:17Z,2026-11-17T18:59:52Z,2026-11-17T18:59:52Z,1,Praça31 – Restaurante,,,
 https://www.pracinha.net/menu,site,,1,ok,ok,200,https://www.pracinha.net/menu,0,,2026-10-18T15:43:13Z,2026-11-17T18:50:25Z,2026-11-17T18:50:25Z,1,,,,
