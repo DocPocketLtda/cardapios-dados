@@ -1,62 +1,46 @@
-# Relatório do build (15/12/2026 02:07 UTC)
-
-## ⚠️ Publicação recusada (trava de regressão)
-
-- `sp/capital`: 6775 → 2399 linhas (-65%)
-- `sp/metropolitana`: 2637 → 316 linhas (-88%)
-- `sp/campinas`: 1480 → 82 linhas (-94%)
-- `sp/litoral`: 875 → 36 linhas (-96%)
-- `sp/jundiai`: 685 → 39 linhas (-94%)
-- `sp/sorocaba`: 676 → 38 linhas (-94%)
-- `sp/vale-do-paraiba`: 856 → 51 linhas (-94%)
-- `sp/piracicaba`: 725 → 41 linhas (-94%)
-- `sp/ribeirao-preto`: 745 → 43 linhas (-94%)
-- `sp/araraquara`: 418 → 24 linhas (-94%)
-- `sp/bauru`: 417 → 21 linhas (-95%)
-- `sp/marilia`: 294 → 12 linhas (-96%)
-- `sp/presidente-prudente`: 150 → 6 linhas (-96%)
-- `sp/aracatuba`: 241 → 5 linhas (-98%)
-- `sp/sao-jose-do-rio-preto`: 464 → 27 linhas (-94%)
-- `sp/vale-do-ribeira`: 137 → 8 linhas (-94%)
+# Relatório do build (19/12/2026 17:25 UTC)
 
 ## Regiões
 
 | Região | Linhas antes | Linhas agora | Restaurantes | Entraram | Saíram | Tamanho |
 |---|---:|---:|---:|---:|---:|---:|
-| `sp/grande-sp` | 2460 | 2433 | 2429 | 5 | 32 | 719 KB |
-| `sp/capital` | 6775 | 2399 | 2395 | 10 | 4376 | 709 KB |
-| `sp/metropolitana` | 2637 | 316 | 316 | 4 | 2319 | 94 KB |
-| `sp/campinas` | 1480 | 82 | 82 | 2 | 1397 | 24 KB |
-| `sp/litoral` | 875 | 36 | 36 | 0 | 837 | 11 KB |
-| `sp/jundiai` | 685 | 39 | 39 | 0 | 645 | 11 KB |
-| `sp/sorocaba` | 676 | 38 | 38 | 0 | 630 | 11 KB |
-| `sp/vale-do-paraiba` | 856 | 51 | 51 | 1 | 801 | 16 KB |
-| `sp/piracicaba` | 725 | 41 | 41 | 1 | 681 | 12 KB |
-| `sp/ribeirao-preto` | 745 | 43 | 43 | 2 | 698 | 13 KB |
-| `sp/araraquara` | 418 | 24 | 24 | 0 | 391 | 8 KB |
-| `sp/bauru` | 417 | 21 | 21 | 1 | 394 | 6 KB |
-| `sp/marilia` | 294 | 12 | 12 | 0 | 279 | 4 KB |
-| `sp/presidente-prudente` | 150 | 6 | 6 | 0 | 144 | 2 KB |
-| `sp/aracatuba` | 241 | 5 | 5 | 1 | 237 | 2 KB |
-| `sp/sao-jose-do-rio-preto` | 464 | 27 | 27 | 0 | 434 | 8 KB |
-| `sp/vale-do-ribeira` | 137 | 8 | 8 | 0 | 129 | 2 KB |
+| `sp/grande-sp` | 2460 | 2448 | 2444 | 6 | 18 | 853 KB |
+| `sp/capital` | 6775 | 7151 | 7132 | 1148 | 777 | 2213 KB |
+| `sp/metropolitana` | 2637 | 2767 | 2756 | 497 | 372 | 832 KB |
+| `sp/campinas` | 1480 | 1621 | 1608 | 316 | 185 | 476 KB |
+| `sp/litoral` | 875 | 909 | 905 | 167 | 135 | 266 KB |
+| `sp/jundiai` | 685 | 712 | 706 | 138 | 116 | 212 KB |
+| `sp/sorocaba` | 676 | 724 | 715 | 150 | 103 | 211 KB |
+| `sp/vale-do-paraiba` | 856 | 918 | 907 | 171 | 115 | 282 KB |
+| `sp/piracicaba` | 725 | 736 | 731 | 119 | 109 | 215 KB |
+| `sp/ribeirao-preto` | 745 | 825 | 819 | 160 | 80 | 245 KB |
+| `sp/araraquara` | 418 | 451 | 448 | 76 | 43 | 134 KB |
+| `sp/bauru` | 417 | 448 | 440 | 77 | 51 | 129 KB |
+| `sp/marilia` | 294 | 314 | 311 | 53 | 33 | 90 KB |
+| `sp/presidente-prudente` | 150 | 156 | 154 | 29 | 25 | 48 KB |
+| `sp/aracatuba` | 241 | 259 | 258 | 37 | 20 | 77 KB |
+| `sp/sao-jose-do-rio-preto` | 464 | 458 | 451 | 61 | 71 | 140 KB |
+| `sp/vale-do-ribeira` | 137 | 143 | 140 | 22 | 19 | 42 KB |
 
 ## Links
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:incerto | 209 |
-| overture:ok | 666 |
-| overture:omitidas | 2532 |
-| overture:pendente | 1841 |
-| overture:quebrado | 531 |
-| overture:reparadas | 172 |
-| planilha:incerto | 114 |
-| planilha:ok | 2295 |
-| planilha:omitidas | 45 |
-| planilha:pendente | 24 |
-| planilha:quebrado | 45 |
-| planilha:reparadas | 75 |
+| overture:falhando | 1354 |
+| overture:incerto | 5405 |
+| overture:ok | 14888 |
+| overture:omitidas | 58359 |
+| overture:pendente | 47037 |
+| overture:quebrado | 5667 |
+| overture:reparadas | 3793 |
+| overture:sem link | 152 |
+| planilha:falhando | 1 |
+| planilha:incerto | 126 |
+| planilha:ok | 2257 |
+| planilha:omitidas | 30 |
+| planilha:pendente | 64 |
+| planilha:quebrado | 30 |
+| planilha:reparadas | 117 |
 
 ## Merge
 
@@ -65,62 +49,47 @@ sheet_rows: 6841
 sheet_available_rows: 2478
 sheet_restaurants: 2474
 blacklisted_keys: 4363
-sp-estado: {'overture_release': '2026-11-18.0', 'overture_records': 3439, 'after_internal_dedupe': 3435, 'matched_sheet': 62, 'duplicates_absorbed': 0, 'blacklisted': 126, 'new_places': 3247}
+sp-estado: {'overture_release': '2026-12-16.0', 'overture_records': 78777, 'after_internal_dedupe': 78481, 'matched_sheet': 1619, 'duplicates_absorbed': 85, 'blacklisted': 2274, 'new_places': 74503}
 ```
 
-## Linhas da planilha fora da publicação por link quebrado (45)
+## Linhas da planilha fora da publicação por link quebrado (30)
 
 Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver certo.
 
 | Linha | Nome | Link |
 |---:|---|---|
-| 219 | Restaurante China Imperial | http://chinaimperial.com.br/ |
-| 249 | Cuordicrema Adolfo Tabacow | http://cuordicrema.com/ |
-| 366 | Garage Burger | http://garageburger.com.br/ |
 | 396 | Hirota Food Express | http://hirotafoodexpress.com.br/lojas |
-| 571 | Mimo Restaurante | http://mimorestaurante.com.br/ |
 | 763 | Restaurante Angor | http://restauranteangor.ulcraft.com/ |
 | 997 | Subway Perdizes | http://w.subway.com/pt-BR |
 | 1089 | Allez Allez | http://www.allezallez.com.br/ |
-| 1209 | Baiao Cozinha Nordestina | http://www.baiaocozinhanordestina.com.br/ |
+| 1327 | Bec | http://www.becbar.com.br/ |
+| 1349 | Benzina Bar | http://www.benzina.bar/ |
 | 1355 | Betones Bbq - Pinheiros | http://www.betonesbbq.com.br/ |
 | 1438 | Boragó Jardins | http://www.borago.com.br/ |
 | 1715 | Casa Do Churrasqueiro | http://www.casadochurrasqueiro.com/ |
 | 1795 | Cervejaria Madalena | http://www.cervejamadalena.com/ |
 | 1842 | Chiquinho Sorvetes | http://www.chiquinho.com.br/ |
-| 1940 | Costela & Cia | http://www.costelaecia.com.br/ |
-| 1970 | Cuordicrema | http://www.cuordicrema.com/ |
-| 1971 | Cuordicrema | http://www.cuordicrema.com/ |
-| 1972 | Cuor di Crema | http://www.cuordicrema.com/loja/tatuape/ |
-| 1995 | Dela Dele Confeitaria | http://www.deladeleconfeitaria.com.br/ |
 | 2024 | Dinner In The Sky, Sao Paulo | http://www.dinnerinthesky.com.br/ |
-| 3150 | Fitó | http://www.fitocozinha.com.br/ |
-| 3175 | Fortunato Bar e Gastronomia | http://www.fortunatobar.com.br/ |
-| 3248 | Osteria Generale | http://www.generale.com.br/ |
-| 3366 | Hajime Sushi | http://www.hajimesushi.com.br/ |
 | 3391 | Hidden by 2nd Floor | http://www.hiddenby2ndfloor.com/contato |
-| 3578 | Jazz Resto & Burgueria | http://www.jazzrestaurante.com.br/ |
+| 3556 | Jacob Cozinha Árabe | http://www.jacobrestaurante.com.br/ |
+| 3824 | Le Vin Bistro - MorumbiShopping | http://www.levin.com.br/ |
+| 3826 | Le Vin Bistro | http://www.levin.com.br/ |
+| 3842 | Los Paleteros - Shopping ABC | http://www.lospaleteros.com.br/ |
 | 3897 | Mandacaru Cachaçaria | http://www.mandacarucachacaria.com.br/ |
-| 3964 | Masaki Sushi | http://www.masaki.com.br/ |
-| 4127 | Restaurante Nação Nordestina | http://www.nacaonordestina.com.br/ |
-| 4216 | O Burguer | http://www.oburguer.com.br/ |
-| 4360 | Paribar | http://www.paribar.com.br/ |
-| 4470 | Pizza Crek | http://www.pizzacrek.com.br/ |
-| 4471 | Pizza Crek | http://www.pizzacrek.com.br/ |
-| 4566 | Tia Bela | http://www.pizzariatiabela.com.br/ |
+| 4098 | Morrison | http://www.morrison.com.br/ |
+| 4158 | Natural da Vila | http://www.naturaldavila.com.br/ |
+| 4243 | Old Town English Pub | http://www.oldtownpub.com.br/ |
 | 4619 | Preta pitanga | http://www.pretapitanga.com.br/ |
-| 4948 | Sabor Do Norteste | http://www.sabordonordeste.com.br/ |
-| 5090 | Restaurante Sinhá Gomide | http://www.sinhagomide.com.br/ |
-| 5125 | Solopasta Delivery | http://www.solopasta.com.br/ |
-| 5267 | Taça Cheia | http://www.tacacheia.com/ |
-| 5293 | TATÁ Sushi | http://www.tatasushi.com.br/ |
-| 5482 | Vegas Burguer Beer | http://www.vegasburguerbeer.com.br/ |
-| 5690 | Coracao Mineiro | https://coracaomineiro.com.br/ |
-| 5772 | Piccini Cucina | https://restaurantepiccini.com/ |
+| 4670 | Empório Rancho Urbano | http://www.ranchourbano.com.br/ |
+| 4960 | Restaurante Safra Darling | http://www.safranatural.com/ |
+| 5137 | SP Diversoes | http://www.spdiversoes.com.br/ |
+| 5436 | Trivial do Chef Delivery | http://www.trivialdochef.com.br/ |
+| 5508 | Via Stella Café & Restaurante | http://www.viastella.com.br/ |
+| 5610 | Yummy Potato | http://www.yummypotato.com.br/ |
 | 5782 | Cervejaria Rivas Brewing Co | https://rivasbrewing.com.br/ |
 | 6830 | Yug Sushi | https://eatyug.com.br/wp-content/uploads/2026/06/yug-menu-online.pdf |
 
-## Links trocados automaticamente (247)
+## Links trocados automaticamente (3910)
 
 | Nome | Antes | Depois | Como |
 |---|---|---|---|
@@ -130,55 +99,91 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Coco bambu - JK | https://cardapio.cocobambu.com/cardapio/40/fbf0552b-4d08-4fb9-b22a-88c627acd1f3 | https://cocobambu.com/ | site |
 | Coco bambu - JK | https://cardapio.cocobambu.com/cardapio/40/2da73d36-f894-4980-9d30-6366b7ae47cf | https://cocobambu.com/ | site |
 | Coco bambu - JK | https://cardapio.cocobambu.com/cardapio/40/7c03b71b-fb5d-48e3-b495-4e61a8b22812 | https://cocobambu.com/ | site |
+| Arte Della Pizza | https://www.artedellapizza.com.br/pe%C3%A7a-agora | https://www.artedellapizza.com.br/ | site |
 | Bullguer | http://bullguer.com/berrini/ | https://bullguer.com/cardapio | pagina-cardapio |
-| Burger Lab Experience Itaim | http://burgerlab.com.br/experience | http://burgerlab.com.br/ | site |
 | Forneria Capannone | http://capannone.com.br/ | https://www.facebook.com/123275121114732 | rede social |
 | Fry's | http://centernorte.com.br/gourmet.asp | http://centernorte.com.br/cardapio.pdf | pagina-cardapio |
 | Coffee and Co. | http://coffeeandco.com.br/ | https://fillmorebr.com/menu.pdf | pagina-cardapio |
 | Dalva E Dito | https://dalvaedito.com.br/wp-content/uploads/2025/05/cardapio-mobile-dalva-dito.pdf | https://dalvaedito.com.br/wp-content/uploads/2026/11/cardapio-ptbr.pdf | pagina-cardapio |
 | Casa Garabed Esfihas Especiais | http://dire.to/garabed | https://www.facebook.com/116473104807058 | rede social |
 | Frangaria | http://frangaria.com.br/frangaria.php | http://frangaria.com.br/ | site |
+| Garage Burger | http://garageburger.com.br/ | https://www.facebook.com/107655569316747 | rede social |
+| Jacob Grill | http://jacobrestaurante.com.br/ | https://www.facebook.com/430417923662113 | rede social |
+| Jacob Restaurante Árabe | http://jacobrestaurante.com.br/ | https://www.facebook.com/215356748474746 | rede social |
+| Jeti's Burger & Grill | http://jetisburgeregrill.com.br/ | https://www.facebook.com/1433467670308663 | rede social |
+| Kadalora Pizzaria | http://kadalora.com.br/ | https://www.facebook.com/102844481235531 | rede social |
 | Lamen The Bowl | http://lamenthebowl.com/ | https://www.facebook.com/104497068513887 | rede social |
+| Mimo Restaurante | http://mimorestaurante.com.br/ | https://www.twitter.com/restaurantemimo | rede social |
 | Mocotó | https://mocoto.com.br/wp-content/uploads/Cardapio-Mocoto-Vila-Medeiros.pdf | https://mocoto.com.br/wp-content/uploads/2020/05/Menu-Pra-Viagem.pdf | pagina-cardapio |
 | Sorry Mama Pizza | http://sorrymama.com.br/ | https://www.facebook.com/110624700788430 | rede social |
+| Pizzaria Trivial | http://trivialpizzaria.com.br/ | https://www.facebook.com/451452398224928 | rede social |
 | Subway | http://w.subway.com/ | https://www.twitter.com/subwaybrasil | rede social |
+| SPONTA Pizza Bar | http://www.accorhotels.com/gb/hotel-2211-ibis-sao-paulo-expo/index.shtml | https://www.facebook.com/101625681661343 | rede social |
 | Água Doce Cachaçaria | http://www.aguadoce.com.br/nossas-casas-agua-doce/guarulhos/ | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
+| Akinai Sushi | http://www.akinaisushi.com.br/index.php | https://www.facebook.com/251381558323935 | rede social |
+| Baiao Cozinha Nordestina | http://www.baiaocozinhanordestina.com.br/ | https://www.facebook.com/100727062295638 | rede social |
 | Bar do Juarez - Itaim | https://www.bardojuarez.com.br/cardapio | https://www.bardojuarez.com.br/cardapio.html | pagina-cardapio |
-| Casa Bauducco | http://www.bauducco.com.br/casabauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
-| Casa Bauducco Shopping Morumbi | http://www.bauducco.com.br/casabauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
-| Blooming Burger | http://www.bloomingburger.com.br/ | https://www.facebook.com/207134085985932 | rede social |
+| Bar do Plínio | http://www.bardoplinio.com.br/ | https://www.facebook.com/234249233294842 | rede social |
 | Boteco São Bento | https://www.dguests.com.br/cardapio/saobentovilamadalena | https://www.dguests.com.br/cardapio.pdf | pagina-cardapio |
 | By Koji | https://bykojirestaurante.com.br/wp-content/uploads/2023/03/cardapio_koji_morumbi.pdf | https://bykojirestaurante.com.br/menu | pagina-cardapio |
 | Natural Das Anas | http://www.cachoeiratropical.com.br/site2/ | http://www.cachoeiratropical.com.br/ | site |
 | Casa Porteña Patio Higienópolis Shopping Mall | http://www.casaportena.com.br/ | https://www.facebook.com/107796204100481 | rede social |
+| Casarao De Minas | http://www.casaraodeminas.com.br/ | https://www.facebook.com/275328879597609 | rede social |
 | Casa Rios Restaurante | https://www.casariosrestaurante.com.br/menu | https://www.casariosrestaurante.com.br/cardapio/ | pagina-cardapio |
 | Axé | http://www.centernorte.com.br/alimentacao/axe | http://www.centernorte.com.br/cardapio.pdf | pagina-cardapio |
 | China In Box | http://www.chinainbox.com.br/cep/ | http://www.chinainbox.com.br/cardapio.pdf | pagina-cardapio |
 | China in Box | http://www.chinainbox.com.br/lojasdetalhe/131 | http://www.chinainbox.com.br/cardapio.pdf | pagina-cardapio |
 | China in Box - Higienopolis | http://www.chinainbox.com.br/lojasdetalhe/34 | http://www.chinainbox.com.br/cardapio.pdf | pagina-cardapio |
+| Costela & Cia | http://www.costelaecia.com.br/ | https://www.facebook.com/143173049080970 | rede social |
+| Dela Dele Confeitaria | http://www.deladeleconfeitaria.com.br/ | https://www.facebook.com/416889428480105 | rede social |
 | Deveras Pizza | https://menu.getinapp.com.br/pt-br/e63Rd91v/menus/g6GDvdk0 | https://menu.getinapp.com.br/cardapio.pdf | pagina-cardapio |
 | Dialetto Ristorante | http://www.dialettoristorante.com.br/ | https://www.facebook.com/105738107916601 | rede social |
+| Dinho's | https://dinhosjardins.com.br/wp-content/uploads/2026/04/cardapio-dinhos-jardins.pdf | https://dinhos.com.br/wp-content/uploads/2026/11/menu-dinhos-paraiso.pdf | pagina-cardapio |
+| DO Culinaria Japonesa | http://www.doculinariajaponesa.com.br/ | https://www.facebook.com/260161934030405 | rede social |
+| Do Culinária Japonesa | http://www.doculinariajaponesa.com.br/ | https://www.facebook.com/132394490162821 | rede social |
 | Dona Doceira | http://www.donadoceira.com.br/ | https://www.facebook.com/646134358815584 | rede social |
 | Estação Parrilla São Caetano | http://www.estacaoparrilla.com.br/novo/ | http://www.estacaoparrilla.com.br/ | site |
 | Bar dos Arcos | https://bardosarcos.com.br/cardapio-salao-dos-arcos/ | https://bardosarcos.com.br/ | site |
+| Bistrot Parigi | https://fasano.com.br/wp-content/uploads/2024/04/bistrot-menu-QR-240408-1.pdf | https://fasano.com.br/ | site |
+| Restaurante Fasano | https://fasano.com.br/wp-content/uploads/2023/06/Fasano_QR_260615.pdf | https://fasano.com.br/ | site |
+| Fitó | http://www.fitocozinha.com.br/ | https://www.facebook.com/168466770269464 | rede social |
 | Sorvetes Lips | http://www.franquiasorveterialips.com.br/franquias-sorveterias/sorveteria-sao-paulo-mooca | http://www.franquiasorveterialips.com.br/ | site |
+| Fresto | http://www.frestofood.com.br/ | http://www.frestofood.com.br | site |
 | Garage Burger | http://www.garageburger.com.br/ | https://www.facebook.com/312063958899410 | rede social |
 | Gendai | http://www.gendai.com.br/lojas | http://www.gendai.com.br/cardapio.pdf | pagina-cardapio |
 | Gendai | http://www.gendai.com.br/lojas | http://www.gendai.com.br/cardapio.pdf | pagina-cardapio |
-| Babilo | http://www.iguatemi.com.br/marketplace/alimentacao/#babil%C3%83%C2%B3 | http://www.iguatemi.com.br/cardapio.pdf | pagina-cardapio |
+| Osteria Generale | http://www.generale.com.br/ | https://www.facebook.com/456442971843845 | rede social |
+| Hajime Sushi | http://www.hajimesushi.com.br/ | https://www.facebook.com/113343282089563 | rede social |
+| Jacob Cozinha Árabe | http://www.jacobrestaurante.com.br/ | https://www.facebook.com/972793589397363 | rede social |
+| Jazz Resto & Burgueria | http://www.jazzrestaurante.com.br/ | https://www.facebook.com/465989890155336 | rede social |
 | Kazuo Restaurante | https://kazuorestaurante.com.br/ | https://www.facebook.com/103065735475077 | rede social |
+| La Barbara Forneria | http://www.labarbara.com.br/delivery/5901/menu | https://www.facebook.com/105048654775357 | rede social |
+| Le Vin Bistro & Patisserie - Itaim | http://www.levin.com.br/ | https://www.facebook.com/105492299530366 | rede social |
 | Marach Cozinha Armenia | http://www.marach.com.br/ | https://www.facebook.com/623927094768045 | rede social |
 | Marach Cozinha Armênia | http://www.marach.com.br/ | https://www.facebook.com/139394019463230 | rede social |
 | Marakuthai Itaim | http://www.marakuthai.com.br/ | https://www.facebook.com/108825081393552 | rede social |
 | Montana Grill Express | http://www.montanagrill.com.br/nossas-lojas | https://montanagrill.com.br/cardapio | pagina-cardapio |
+| Mortadela Brasil | http://www.mortadelabrasil.com.br/ | https://www.facebook.com/118869988812581 | rede social |
 | Mourisco Pizzaria | http://www.mouriscopizzeria.com.br/ | https://www.facebook.com/200392019987006 | rede social |
+| Restaurante Nação Nordestina | http://www.nacaonordestina.com.br/ | https://www.facebook.com/305379016145427 | rede social |
+| Nonna Paola Pizzaria | http://www.nonnapaola.com.br/ | https://www.facebook.com/129723543799643 | rede social |
+| Nonna Paola | http://www.nonnapaola.com.br/ | https://www.facebook.com/415973511768913 | rede social |
+| O Burguer | http://www.oburguer.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Padoka Panneteria | http://www.padokapanneteria.com/ | https://www.facebook.com/371942012940601 | rede social |
 | Pandaréu | http://www.pandareu.com.br/ | https://www.facebook.com/168692080287941 | rede social |
+| Paola di Verona | http://www.paoladiverona.com.br/ | https://www.instagram.com/paoladiverona | rede social |
+| Paribar | http://www.paribar.com.br/ | https://www.facebook.com/322581513519 | rede social |
 | Pizzaria E Grelhados Berlim | http://www.pizzariaberlim.com.br/ | https://www.facebook.com/616178081789090 | rede social |
+| Tia Bela | http://www.pizzariatiabela.com.br/ | https://www.facebook.com/100875669342449 | rede social |
 | Sao paulo Rascal restaurante | http://www.rascal.com.br/home.html | https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/ | pagina-cardapio |
 | Aya Japanese Cuisine | https://menu.getinapp.com.br/pt-br/3Y6xBPv2/menus/Re63zx1v/categories/ljkvaZ62 | https://menu.getinapp.com.br/cardapio.pdf | pagina-cardapio |
 | Rubaiyat Faria Lima | https://gruporubaiyat.com/api/uploads/040926-mp-fl-pt-09_26.pdf | https://gruporubaiyat.com/cardapio.pdf | pagina-cardapio |
 | Figueira Rubayat | https://gruporubaiyat.com/pt/casas-menu/afigueira/ | https://gruporubaiyat.com/cardapio.pdf | pagina-cardapio |
-| Shihoma Pasta Fresca | https://menu.getin.app/pt-br/J6JMbj1X | https://menu.getin.app/cardapio.pdf | pagina-cardapio |
+| Sabor Do Norteste | http://www.sabordonordeste.com.br/ | https://www.facebook.com/629453997155621 | rede social |
+| Sala Da Sogra | http://www.saladasogra.com.br/ | https://www.facebook.com/193141514049288 | rede social |
+| Samosa & Company | http://www.samosa.com.br/ | https://www.facebook.com/199599736739682 | rede social |
+| Shihoma Pasta Fresca | https://menu.getin.app/pt-br/J6JMbj1X | https://shihomadeli.saipos.com/ | plataforma-no-site |
+| Restaurante Sinhá Gomide | http://www.sinhagomide.com.br/ | https://www.facebook.com/1317146028406989 | rede social |
 | Spoleto | http://www.spoleto.com.br/busca/lojas/json | https://www.spoleto.com.br:443/tabs/cardapio | pagina-cardapio |
 | Spoleto | http://www.spoleto.com.br/lojas/detalhes/206/%3Floja%3DSpoleto%20Shopping%20Center%203 | https://www.spoleto.com.br:443/tabs/cardapio | pagina-cardapio |
 | Spoleto | http://www.spoleto.com.br/lojas/detalhes/380/%3Floja%3DSpoleto%20Shopping%20Bosque%20Maia | https://www.spoleto.com.br:443/tabs/cardapio | pagina-cardapio |
@@ -187,8 +192,14 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Vegg's Restaurante Vegetariano e Vegano | http://www.spveg.com/blog/veggs/ | http://www.spveg.com/cardapio.pdf | pagina-cardapio |
 | Genesis Alimentacao | http://www.subdelivery.com.br/loja/subway-av-g-edgar-faco/ | http://www.subdelivery.com.br/ | site |
 | Restaurante Tantra | http://www.tantrarestaurante.com.br/v2/php/home.php | https://tantrarestaurante.com.br/cardapio | pagina-cardapio |
+| Tembuí Restaurante | http://www.tembui.com.br/ | https://www.facebook.com/566219860088931 | rede social |
 | Tuy Bar, Cocina | https://www.dguests.com.br/cardapio/tuybarcocinajardins | https://www.dguests.com.br/cardapio.pdf | pagina-cardapio |
+| Vegas Burguer Beer | http://www.vegasburguerbeer.com.br/ | https://www.facebook.com/1716978675251306 | rede social |
+| Vila das Rosas - Pinheiros | http://www.viladasrosas.com.br/ | https://www.facebook.com/271241486381102 | rede social |
+| Villa Caetanos | http://www.villacaetanos.com.br/ | https://www.facebook.com/219335831410111 | rede social |
 | Zena Cucina | https://www.zenacaffe.com.br/cardapios-qr-code/ | https://www.facebook.com/91503159326 | rede social |
+| Coracao Mineiro | https://coracaomineiro.com.br/ | https://www.facebook.com/103959692222529 | rede social |
+| Piccini Cucina | https://restaurantepiccini.com/ | https://www.facebook.com/103648885212626 | rede social |
 | Casa Porteña - ParkShopping São Caetano | https://www.casaportena.com.br/unidades/park-shopping-sao-caetano/ | https://www.facebook.com/107796204100481 | rede social |
 | Paparoto Cucina | https://menu.getin.app/pt-br/46lezekZ/menus/O6ONKn1a | https://menu.getin.app/cardapio.pdf | pagina-cardapio |
 | Camarada Camarão Santo André - Grand Plaza Shopping | https://www.ocamarada.com.br/restaurantes/grand-plaza-shopping-santo-andre | https://www.camaradacamarao.com.br/cardapios/ | pagina-cardapio |
@@ -199,175 +210,186 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | De Segunda | https://desegundarestaurante.com.br/cardapios/cardapio_01.pdf | https://www.facebook.com/100522222136330 | rede social |
 | Conselheiro Listening Bar | https://menu.getin.app/pt-br/w6erGxk4/menus/J6J7AdkX | https://menu.getin.app/cardapio.pdf | pagina-cardapio |
 | Les Deux Magots | https://lesdeuxmagots.com.br/novoscardapios | https://lesdeuxmagots.com.br/cardapios/ | pagina-cardapio |
+| Ráscal GRU | https://www.rascal.com.br/ | https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/ | pagina-cardapio |
+| Ráscal | https://www.rascal.com.br/ | https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/ | pagina-cardapio |
+| Ráscal - Market Place | https://www.rascal.com.br/ | https://www.rascal.com.br/restaurante/cardapio-e-bebidas-rascal-sao-paulo/ | pagina-cardapio |
+| Jota | https://www.jotahamburgers.com.br/ | https://www.jotahamburgers.com.br/menu/ | pagina-cardapio |
+| Casa Bauducco Jundiai Shopping | http://www.bauducco.com.br/casa-bauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Padaria Colinas do Sol | http://www.padariacolinasdosol.com.br/ | http://padariacolinasdosol.com.br/cardapio/Main.php?MagID=6&MagNo=17 | pagina-cardapio |
+| Dona Elisa Rotisserie | http://donaelisa.com.br/ | https://donaelisa.com.br/cardapio | pagina-cardapio |
+| Restaurante Mandarin | http://www.restaurantemandarin.com.br/ | https://www.restaurantemandarin.com.br/cardapio | pagina-cardapio |
+| Boi Gaúcho Grill | http://www.boigaucho.com.br/ | https://www.boigaucho.com.br/cardapio.asp | pagina-cardapio |
+| Tasca do Porto | http://www.tascadoporto.com.br/ | https://www.tascadoporto.com.br/menu | pagina-cardapio |
+| Café Cantina | http://www.cafecantina.com.br/ | https://cafecantina.com.br/cardapio/ | pagina-cardapio |
+| Restaurante Abbraccio | http://www.abbracciorestaurante.com.br/ | https://livemenu.app/menu/5fff743e864a953bace2e71c | plataforma-no-site |
+| L'Entrecote de Paris | http://www.lentrecotedeparis.com.br/ | https://lentrecotedeparis.com.br/cardapio | pagina-cardapio |
+| Real Lanchonete & Pizzaria | http://www.real1937.com.br/ | https://real1937.com.br/wp-content/uploads/2026/04/MENU-SITE.pdf | pagina-cardapio |
+| Dell'Arte Ristorante | http://dellarteristorante.com.br/restaurante.html | https://www.dellarteristorante.com.br/MENU_SL_MOB.pdf | pagina-cardapio |
 | Outback Brasil | https://www.outback.com.br | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| Le Pain Quotidien | https://www.lepainquotidien.com/br/pt/locations/lorena/alameda-lorena,-1914 | https://www.lepainquotidien.com/us/en/menu | pagina-cardapio |
-| General Prime | https://generalprimesteakeburger.com.br/ | https://generalprimesteakeburger.com.br/cardapio | pagina-cardapio |
-| Restaurante das Aguas | http://www.restaurantedasaguas.com.br/ | https://restaurantedasaguas.com.br/cardapio-restaurante-das-aguas.pdf | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Hitô Itaim | http://www.hitosushi.com.br | https://deliverydireto.com.br/hito/hitosushi | plataforma-no-site |
-| Vania Rotisserie | http://www.vaniarotisserie.com.br/ | https://vaniarotisserie.com.br/cardapio-delivery/ | pagina-cardapio |
-| Restaurante Spoleto | http://spoleto.com.br/ | https://spoleto.com.br/tabs/cardapio | pagina-cardapio |
-| Fogo de Chão Morumbi | https://fogodechao.com | https://fogodechao.com/menu/ | pagina-cardapio |
-| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Boali | https://www.boali.com.br/ | https://www.boali.com.br/cardapio-saudavel/ | pagina-cardapio |
-| Subway | https://restaurantes.subway.com/subway-vila-virginia-jundia-sp | https://restaurantes.subway.com/ | site |
+| Estância da Picanha | https://www.estanciadapicanha.com.br/ | https://app.cardapioweb.com/estancia_da_picanha/ | plataforma-no-site |
+| Dona Beleza Bar e Restaurante | http://donabelezabar.com.br/ | https://www.donabelezabar.com.br/cardapio-de-restaurante | pagina-cardapio |
 | Restaurante Outback Steakhouse | http://www.outback.com.br | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| Capolino - Cucina italiana | http://www.capolino.com.br/ | https://www.capolino.com.br/cardapio | pagina-cardapio |
-| Busger - Borges Lagoa | https://www.busger.com.br/ | https://www.busger.com.br/cardapio | pagina-cardapio |
-| REI Do AÇAÍ Piracicaba | http://www.reidoacaipiracicaba.com.br/ | https://www.reidoacaipiracicaba.com.br/cardapio2025.pdf | pagina-cardapio |
-| Restaurante Skinão Caseiro | https://l1nq.com/pedidoscaseirao | https://l1nq.com/ | site |
-| Le Com Cre Buffet Infantil | http://www.lecomcre.com.br/ | http://lecomcre.com.br/wp-content/uploads/2024/06/buffet_le_com_cre_cardapio_1.jpg | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| McDonald's Sorvetes | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Nova Marotto | http://pizzarianovamarotto.com.br/ | https://pizzarianovamarotto.com.br/cardapio/ | pagina-cardapio |
-| Si Senor | https://www.sisenor.com.br/ | https://www.sisenor.com.br/tex-menu | pagina-cardapio |
-| Empório Dal Giardino | http://www.dalgiardino.com.br/ | https://dalgiardino.com.br/cardapio | pagina-cardapio |
-| Pizzaria Augusta's | http://www.augustaspizzaria.com.br/ | https://augustaspizzaria.saipos.com/home | plataforma-no-site |
-| Aline pizzaria | http://www.pizzariachaplin.com.br | https://www.restaurantechaplin.com.br/cardapio-restaurante | pagina-cardapio |
-| Al Badah | http://www.albadah.com.br | https://albadah.com.br/cardapio/ | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Restaurante Rancho Português- Graal Barreirense | http://www.ranchoportugues.com.br/ | https://www.ranchoportugues.com.br/cardapio/ | pagina-cardapio |
-| Greto´s Restaurante | http://app.gplustogo.com.br/gretosfastfood | http://app.gplustogo.com.br/cardapio.pdf | pagina-cardapio |
-| Bob's | https://www.bobs.com.br/ | https://bobs.com.br/cardapio/ | pagina-cardapio |
-| Pastificio Primo Sorocaba | http://www.pastificioprimo.com.br | https://www.pastificioprimo.com.br/cardapio/ | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Restaurante Italiano Spoleto - Norte Shopping | http://spoleto.com.br/ | https://spoleto.com.br/tabs/cardapio | pagina-cardapio |
-| Cafeteria Cheirin Bao Praia Grande. | https://cheirinbao.com.br/ | https://cheirinbao.com.br/cardapio/ | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Paloma e Gordinho - Pedreira | https://gordinhoepaloma.bsfood.com.br/product | https://gordinhoepaloma.bsfood.com.br/cardapio.pdf | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Le Pain Quotidien | http://www.lepainquotidien.com.br?y_source=1_MTU0Njk1NjItNDQwLWxvY2F0aW9uLndlYnNpdGU%3D | https://www.lepainquotidien.com/us/en/menu | pagina-cardapio |
-| Pizzaria Mais Sabor | https://pizzariamaissabor.mandarpedido.com/mobile/home | https://pizzariamaissabor.mandarpedido.com/ | site |
-| Mineiro Franchising | http://mineirodelivery.com.br/franquias | https://mineirodelivery.com.br/cardapio/ | pagina-cardapio |
-| Si Senor | https://www.sisenor.com.br/ | https://www.sisenor.com.br/tex-menu | pagina-cardapio |
-| Frango Atropelado | http://www.frangoatropelado.com.br/ | https://frangoatropelado.com.br/cardapio/ | pagina-cardapio |
-| Dona Chica na Floresta | https://go.tagme.com.br/pratodafloresta | https://tagme.com.br/produtos/menu-digital | pagina-cardapio |
-| Restaurante CSD | http://www.restaurantebaruk.com.br/ | https://www.restaurantebaruk.com.br/cardapio | pagina-cardapio |
-| Frutaria São Paulo | http://www.frutariasaopaulo.com.br | https://frutariasp.com.br/cardapio/ | pagina-cardapio |
-| SushiFan Campinas Shopping | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| McCafé | http://mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Buffet Planeta Kids | http://www.planetakids.com.br/unidades/unidade.php?UC=3 | https://planetakids.com.br/cardapio-buffet-infantil/ | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Cheiro Verde Gourmet Bistrô | http://www.edwigespizzaebistro.com.br/ | https://app.cardapioweb.com/edwiges_delivery_sbo_ltda?s=insta | plataforma-no-site |
-| Padaria Belas Artes | https://www.padariabelasartes.com.br/ | https://padariabelasartes.com.br/cardapios/ | pagina-cardapio |
-| Max Sushi | http://www.maxsushi.com.br/ | http://www.maxsushi.com.br/cardapios | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Sterna Cafe | http://www.sternacafe.com.br/ | http://www.sternacafe.com.br/menu-sterna-cafe-2.pdf | pagina-cardapio |
-| Pizzaria California | http://www.pizzariacalifornia.com.br/ | http://pizzariacalifornia.com.br/menu/ | pagina-cardapio |
-| Emporio e Cantina do Largo | Silveira SP | http://www.cantinadolargo.webnode.com/ | https://cantinadolargo.webnode.page/cardapio/ | pagina-cardapio |
-| Outback Mogi Shopping | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Outback Mauá Plaza Shopping | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| Restaurante Canaã | http://restaurante-canaa.webnode.com/ | https://restaurante-canaa.webnode.page/cardapio/ | pagina-cardapio |
-| Pizza Hut | http://www.pizzahut.com.br/ | http://www.pizzahut.com.br/guest/menu | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Jeronimo Smash Burger | http://jeronimoburger.com.br | https://jeronimoburger.com.br/cardapiodigital | pagina-cardapio |
-| Outback Mogi Shopping | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Restaurante daora | http://restaurantehassan.com.br/ | https://restaurantehassan.com.br/cardapio/ | pagina-cardapio |
-| Jin Jin | http://www.jinjinwok.com.br | https://jinjin.com.br/cardapio | pagina-cardapio |
-| Insano Burger - Melhor Hamburgueria Em Caieiras | https://biolinky.co/insanoburgercaieiras | https://biolinky.co/menu | pagina-cardapio |
-| Luppi Steak House | http://pedecomida.com.br/luppishouse | http://pedecomida.com.br/ | site |
-| Sabadin Padaria Artesanal | http://www.clickaracoiaba.com.br/guia/empresa/647/sabadin_padaria_artesanal.html | http://www.clickaracoiaba.com.br/ | site |
-| Jin Jin Wok | http://www.jinjinwok.com.br | https://jinjin.com.br/cardapio | pagina-cardapio |
-| Devoris Salgados | https://app.gplustogo.com.br/devorissalgados | https://app.gplustogo.com.br/cardapio.pdf | pagina-cardapio |
-| Nonna Mimi | http://nonnamimi.com.br/cantina/ | http://nonnamimi.com.br/ | site |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Subway | https://restaurantes.subway.com/subway-ribeir-o-preto-sp | https://restaurantes.subway.com/ | site |
-| Luz da Lua Burger | https://taplink.cc/luzdalua.burguerbar | https://luz-da-lua-burger-e-bar.goomer.app | plataforma-no-site |
-| Panificadora e Confeitaria Pão Vivo | https://agenciahavah.com.br/roots-casa-do-pao-victoriano/ | https://agenciahavah.com.br/ | site |
-| Coxinha Real Porto Feliz | http://www.coxinhareal.com.br/ | https://coxinhareal.com.br/menu/ | pagina-cardapio |
-| Restaurante Spoleto | http://spoleto.com.br/ | https://spoleto.com.br/tabs/cardapio | pagina-cardapio |
-| Ipo Sushi Granja | https://ippogranja.com.br/ | https://app.cardapioweb.com/ipo_sushi | plataforma-no-site |
-| Bolo da Madre | https://bolodamadre.com.br/ | https://bolodamadre.com.br/menu | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Café Donuts | http://www.cafedonuts.com.br/ | https://cafedonuts.com.br/cardapio | pagina-cardapio |
-| B de Bocaina Restaurante | http://caminhosdacorte.com.br/cidades/bananal/b-de-bocaina-restaurante/ | http://caminhosdacorte.com.br/cardapio.pdf | pagina-cardapio |
-| Bob's Shakes | https://www.bobs.com.br/ | https://bobs.com.br/cardapio/ | pagina-cardapio |
-| Restaurante Toulouse | http://www.hotelcazuza.com.br/restaurante.php | http://www.hotelcazuza.com.br/ | site |
-| Cantina da Nena | http://www.cantinadanena.com.br/ | https://www.cantinadanena.com.br/wp-content/uploads/2026/07/cardapio-valesul.pdf | pagina-cardapio |
-| Vista Café Ibirapuera | http://vistacafe.vistasaopaulo.com.br/ | https://vistacafe.vistasaopaulo.com.br/menu/gastronomia/ | pagina-cardapio |
-| McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Restaurante Tempero Aires | https://meulink.bio.br/temperoaires | https://meulink.bio.br/cardapio | pagina-cardapio |
-| Água Doce Cachaçaria | http://www.aguadoce.com.br/ | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
-| Hamburgueria Seo Damasco | https://www.flashmenu.app/seo-damasco | https://www.flashmenu.app/cardapio.pdf | pagina-cardapio |
-| Springland | https://hamburgueriaspringland.com.br/hamburgueria_springland | https://hamburgueriaspringland.com.br/cardapio.html | pagina-cardapio |
-| Le Pain Quotidien | http://www.lepainquotidien.com.br | https://www.lepainquotidien.com/us/en/menu | pagina-cardapio |
-| Casa das Massas São Pedro | http://www.pizzariasaopedro.com.br | https://pizzariasaopedro.com.br/wp-content/uploads/2024/04/cardapio-pizzas.pdf | pagina-cardapio |
-| Mr. Cheney | http://www.mrcheney.com.br/ | https://www.mrcheneyoficial.com.br/_files/ugd/d324de_e4f1d17aaf904a998c495cd31bec02ff.pdf | pagina-cardapio |
-| Capital Burguer | http://www.capitalburguer.com.br | https://capitalburguer.com.br/cardapio/ | pagina-cardapio |
-| Chun-Li Chinese Food | https://pedir.chunli.com.br/chunli_food?s=cb | https://pedir.chunli.com.br/ | site |
-| Bella Capri Franchising | https://www.bellacapri.com.br/franquia | https://www.bellacapri.com.br/ | site |
-| Taishi Temakeria Nova Odessa | http://www.taishi.com.br | https://pedido.anota.ai/loja/taishi-americana?f=msa | plataforma-no-site |
-| Pizzaria Fa Bene Ltda | http://www.fabenepizzaria.com.br/ | https://fabenepizzaria.com.br/cardapio/ | pagina-cardapio |
-| A Casa da Esfiha- Indaiatuba | https://taplink.cc/a_casa_da_esfiha | https://pedido.anota.ai/loja/a-casa-da-esfiha-indaiatuba-3?f=ms | plataforma-no-site |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Restaurante e Petiscaria Arco Iris | http://www.restaurantearcoiris.com.br/ | http://www.restaurantearcoiris.com.br/cardapio/cardapio.pdf | pagina-cardapio |
-| Alternativa Prêmios | https://rd.app/s/NMxL6j7xCS9 | https://rd.app/ | site |
-| Amor aos Pedaços | http://amoraospedacos.com.br | https://www.amoraospedacos.com.br/wp-content/uploads/2026/11/CARDAPIO-DIGITAL-NATAL_SP.pdf | pagina-cardapio |
-| Lanchao e Cia | http://lanchao.com.br/site/mobile/unidades.php?id=25 | http://lanchao.com.br/ | site |
-| Pizzaria | https://eprajaonline.com/store/castelo-pizzaria | https://eprajaonline.com/cardapio.pdf | pagina-cardapio |
-| Nova Grill churrascaria & Pizzaria São Miguel | http://www.novagrilldelivery.com.br | https://novagrill.com.br/cardapio/ | pagina-cardapio |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Costazul Seafood | http://www.costazulseafood.com.br/ | https://pedido.anota.ai/loja/costazul-seafood-santos | plataforma-no-site |
-| Restaurante Spoleto | http://spoleto.com.br/ | https://spoleto.com.br/tabs/cardapio | pagina-cardapio |
-| Famiglia Mancini Trattoria | http://restaurantesantafe.com.br/ | http://www.redegourmet.com.br/cardapio/santafe-brooklin | pagina-cardapio |
-| Império Mineiro | http://www.imperiomineiro.com.br | https://www.imperiomineiro.com.br/cardapio-comida-mineira-menu-imperio-mineiro-ac1021 | pagina-cardapio |
-| Nakato Sushi Morumbi - Restaurante Japonês Rodízio  Delivery | http://nakato.com.br | https://www.nakato.com.br/cardapioalacart | pagina-cardapio |
-| Oba Gourmet | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| Croasonho | http://www.croasonho.com.br | https://croasonho.com.br/cardapio | pagina-cardapio |
-| Empório Verace Jundiaí | https://veracejundiai.com.br/emporio | https://veracejundiai.com.br/wp-content/uploads/2026/06/MenuDellaCasa_A3_VeraceEmporio_compressed.pdf | pagina-cardapio |
-| Cachaçaria Santo Mé | http://www.cachacariasantome.com.br/ | https://cachacariasantome.com.br/cardapio-virtual-2/ | pagina-cardapio |
-| Bruttus Burger | http://www.bruttusburger.net/ | https://app.cardapioweb.com/bruttus_burger | plataforma-no-site |
-| Pastelaria Jj | https://pastelariapapajapa.mandarpedido.com/facebook | https://pastelariapapajapa.mandarpedido.com/ | site |
+| Casa Bauducco | http://www.bauducco.com.br/casa-bauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| HB SteakHouse | https://hbsteakhouse.com.br/ | https://hbsteakhouse.com.br/cardapio | pagina-cardapio |
+| Mana Poke - Piracicaba | http://www.manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Fredone Restaurante e Lanchonete | http://www.fredone.com.br | https://fredone.com.br/cardapio/ | pagina-cardapio |
+| Panetteria Zn | http://www.panetteriazn.com.br/ | https://www.panetteriazn.com.br/panetteria_cardapio.pdf | pagina-cardapio |
+| Fornaria dos Pães | http://www.fornariadospaes.com.br/ | https://www.fornariadospaes.com.br/img/cardapio-fornaria-dos-paes.pdf | pagina-cardapio |
+| Restaurante Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Restaurante Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Villa Montese Bar e Ristorante | http://www.villamontese.com.br/ | http://www.villamontese.com.br/menu.php | pagina-cardapio |
 | Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
-| Faveral Temakeria Fonte Araraquara | https://cardapio.datacaixa.com.br/faveralfonte | https://cardapio.datacaixa.com.br/cardapio.pdf | pagina-cardapio |
-| Outback Araraquara | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
-| Kiichi | http://www.kiichi.com.br/ | https://kiichi.com.br/cardapios/CARDAPIOS-KIICHI-2026-A-LA-CARTE.pdf | pagina-cardapio |
-| Dídio Pizza | http://didio.com.br/unidades/campinas-castelo | https://didio.com.br/novo-cardapio-pizzas/ | pagina-cardapio |
-| Kairós Chicken | https://youdelivery.com.br/c/kairoschicken/ | https://youdelivery.com.br/ | site |
-| Fran's Café | http://www.franscafe.com.br | https://www.franscafe.com.br/cardapio | pagina-cardapio |
-| Croasonho | http://www.croasonho.com.br | https://croasonho.com.br/cardapio | pagina-cardapio |
-| Água Doce Cachaçaria | http://www.aguadoce.com.br | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
-| Dídio Pizza Campo Belo | http://www.didio.com.br | https://didio.com.br/novo-cardapio-pizzas/ | pagina-cardapio |
-| Pizzaria Vicenzo | https://anella.com.br/ | https://anella.com.br/cardapio/ | pagina-cardapio |
-| Parmeggio | http://www.parmeggio.com.br | https://parmeggio.com.br/cardapio/ | pagina-cardapio |
-| Rei do Mate | https://lojas.reidomate.com.br/rei-do-mate-parque-viracopos-campinas-sp | https://lojas.reidomate.com.br/ | site |
-| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Alameda Café | https://www.alamedacafe.com.br/ | https://www.alamedacafe.com.br/cardapio | pagina-cardapio |
-| Jin Jin Wok | http://www.jinjin.com.br/ | https://jinjin.com.br/cardapio | pagina-cardapio |
-| TR-3 | http://www.clicasorocaba.com.br/vemar | http://www.clicasorocaba.com.br/ | site |
-| Café Donuts | http://www.cafedofeirante.com.br | https://cafedofeirante.com.br/cardapio/ | pagina-cardapio |
-| rickscongelados | http://www.rickscongelados.com.br/ | https://ricksfoodservices.com/cardapio/ | pagina-cardapio |
-| Restaurante Casarao | http://restaurante-canaa.webnode.com/ | https://restaurante-canaa.webnode.page/cardapio/ | pagina-cardapio |
-| Matambre Grill e Cozinha | http://matambregrill.blogspot.com | http://matambregrill.blogspot.com/p/nosso-cardapio.html | pagina-cardapio |
-| Fran's Café | http://www.franscafe.com.br | https://www.franscafe.com.br/cardapio | pagina-cardapio |
-| Cheirin Bão | http://www.cheirinbao.com.br/ | https://cheirinbao.com.br/cardapio/ | pagina-cardapio |
-| É de casa restaurante | https://instabio.cc/Edecasacampinas | https://instabio.cc/cardapio | pagina-cardapio |
-| Spits | http://spoleto.com.br/ | https://spoleto.com.br/tabs/cardapio | pagina-cardapio |
+| Armazém Cambuí | http://www.armazemcambui.com.br/ | https://armazemcambui.com.br/cardapio-eventos/ | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Lebre Café | http://lebrecafe.com/ | https://www.lebrecafe.com/cardapio | pagina-cardapio |
+| Oca Tupiniquim | http://www.ocatupiniquim.com.br/ | https://www.ocatupiniquim.com.br/cardapio/ | pagina-cardapio |
+| Senzzi Restaurante | https://senzzirestaurante.com.br/ | https://senzzirestaurante.com.br/cardapio | pagina-cardapio |
+| Casa Bauducco | http://www.bauducco.com.br/casa-bauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Casa Bauducco | https://www.bauducco.com.br/casa-bauducco/ | https://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Outback Steakhouse | http://www.outback.com.br | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Vinil Burger | http://www.vinilburger.com.br/ | https://www.vinilburger.com.br/cardapio.html | pagina-cardapio |
+| Restaurante Orient Express | http://www.orientexpressonline.com.br/ | https://deliveryapp.neemo.com.br/delivery/3442/menu | plataforma-no-site |
+| Bistro Faria Lima | http://www.bistrofarialima.com.br/ | https://menu.cardapioweb.com/bistro_faria_lima | plataforma-no-site |
+| Casa Bauducco | https://www.bauducco.com.br/casa-bauducco/ | https://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Rumba Bar | http://rumbabar.com.br/ | https://rumbabar.com.br/cardapio/ | pagina-cardapio |
+| Pizzaria Sinhá | http://www.pizzariasinha.com.br/ | https://deliverydireto.com.br/pizzariasinha/ | plataforma-no-site |
+| Restaurante Ravenala | http://www.restauranteravenala.com.br/ | https://restauranteravenala.com.br/menu/ | pagina-cardapio |
+| Fogo de Chão Vila Olímpia | https://fogodechao.com | https://fogodechao.com/menu/ | pagina-cardapio |
+| Nova Grill | https://novagrill.com.br/ | https://novagrill.com.br/cardapio/ | pagina-cardapio |
+| Mana Poke Jardins | https://manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
+| Augusta Gourmet | http://www.altotiete.net/doces/ | http://www.altotiete.net/cardapio.pdf | pagina-cardapio |
+| Disk Pizza Lola | http://www.diskpizzalola.com.br | https://www.diskpizzalola.com.br/cardapio-de-pizzas | pagina-cardapio |
+| Árvore do Pão | http://www.arvoredopao.com.br/ | https://arvore-do-pao.goomer.app | plataforma-no-site |
+| Le Chef Boucher | http://lechefboucher.dudaone.com/ | http://lechefboucher.dudaone.com/menu | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Johnny Rockets | http://johnnyrockets.com.br | https://johnnyrockets.com.br/cardapio/nutricional.pdf | pagina-cardapio |
+| Arnaldo's Bar e Restaurante | https://arnaldosbar.com.br/ | https://arnaldosbar.com.br/cardapio.html | pagina-cardapio |
+| Johnny Rockets | http://www.johnnyrockets.com.br | https://johnnyrockets.com.br/cardapio/nutricional.pdf | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Pizza Hut Tatuapé | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Pecorino Bar & Trattoria | http://www.pecorino.com.br/index.php/shopping-tambore/ | http://www.pecorino.com.br/cardapio | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Outback | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Hikaru Restaurante | http://restaurantehikaru.com.br/ | https://restaurantehikaru.com.br/cardapio/ | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Casa Bauducco | http://www.bauducco.com.br/casa-bauducco | http://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Itapuã | http://baritapua.com.br/ | https://baritapua.com.br/carta-de-vinhos/ | pagina-cardapio |
 | McDonald's | http://mcdonalds.com.br | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Panificadora Braghetto | https://panificadorabraghetto.com.br/ | https://www.goomer.app/panificadora-braghetto/menu | plataforma-no-site |
+| Ponteio Churrascaria | http://www.boinobre.com.br/ | https://boinobre.com.br/cardapio-virtual/ | pagina-cardapio |
+| Abbraccio Restaurante | https://www.abbracciorestaurante.com.br/ | https://livemenu.app/menu/5fff743e864a953bace2e71c | plataforma-no-site |
+| Eulenhof | http://eulenhof.com.br/ | https://www.eulenhof.com.br/cardapio | pagina-cardapio |
+| Restaurante Kirin | http://www.restaurantekirin.com.br/ | https://restaurantekirin.com.br/cardapio/ | pagina-cardapio |
+| Padaria Bella Caiubi | http://padariabellacaiubi.com.br/ | https://padariabellacaiubi.com.br/wp-content/uploads/2026/04/Cardapio-Abril-2026-ajustado.pdf | pagina-cardapio |
 | McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Vila Japi | http://www.vilajapi.com.br/ | https://www.vilajapi.com.br/cardapio | pagina-cardapio |
-| Gulosão Pizza Frita e Restaurante | https://shop.beetech.com.br/sejagulosao | https://shop.beetech.com.br/cardapio | pagina-cardapio |
-| Suzano Buffet Democrata | http://www.democratabuffet.com.br/ | http://www.democratabuffet.com.br/cardapio | pagina-cardapio |
-| Oficina Burguer | https://app.gplustogo.com.br/dogzillalanches | https://app.gplustogo.com.br/cardapio.pdf | pagina-cardapio |
+| Daykon | http://daykon.com.br/ | https://daykon.com.br/cardapiodaykon.pdf | pagina-cardapio |
+| Pinna's Restaurante e Pizzaria | http://www.pinnasrestaurante.com.br/ | https://pedido.anota.ai/loja/restaurante-e-pizzaria-pinnas | plataforma-no-site |
+| Restaurante Nordestão | http://www.restaurantenordestao.com.br/ | https://restaurantenordestao.saipos.com/home | plataforma-no-site |
+| Nova Liba | Restaurante em Botucatu | http://novaliba.com.br/ | http://novaliba.com.br/cardapio.html | pagina-cardapio |
+| Donna Pinha | http://www.donnapinha.com.br/ | https://www.donnapinha.com.br/cardapio.php | pagina-cardapio |
+| Restaurante Arco Íris | http://www.restaurantearcoiris.com.br/ | http://www.restaurantearcoiris.com.br/cardapio/cardapio.pdf | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Bob's | https://www.bobs.com.br/ | https://bobs.com.br/cardapio/ | pagina-cardapio |
+| Bella Roma Pizza Bar | https://bellaromapizza.com.br/pizzabar/ | https://bellaromapizza.com.br/cardapio | pagina-cardapio |
+| Muralha Choperia e Pizzaria | http://www.muralhachoperia.com.br/ | http://www.muralhachoperia.com.br/cardapio.php | pagina-cardapio |
+| La Maison Bakery | http://www.panificadoralamaison.com.br/ | https://www.panificadoralamaison.com.br/cardapio/cafeteria | pagina-cardapio |
+| Panificadora Piracam | http://www.piracam.com.br/ | https://piracam.com.br/cardapio | pagina-cardapio |
+| Abelha Gulosa - The Mall | https://padariaabelhagulosa.com.br/ | https://padariaabelhagulosa.com.br/wp-content/uploads/2023/12/Abelha-Gulosa-The-Mall-Cardapio-Coffee-Break-2023.pdf | pagina-cardapio |
+| Lanchonetinha de Itu | http://www.lanchonetinhadeitu.com.br/ | https://lanchonetinhadeitu.com.br/cardapio | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Pizzaria de Gouveia | https://shortest.link/pizzariadegouveia | https://shortest.link/ | site |
+| Cheirin Bão Centro | https://www.cheirinbao.com.br/ | https://cheirinbao.com.br/cardapio/ | pagina-cardapio |
+| Babbo Giovanni Campolim | http://www.babbogiovanni.com.br/ | https://www.babbogiovanni.com.br/wp-content/uploads/2025/08/CARDAPIO-BABBO-GIOVANNI.pdf | pagina-cardapio |
+| Veg Point | http://spa-matchpoint.com.br/2012/ | http://spa-matchpoint.com.br/ | site |
+| Bar e Petiscaria SE7E CORDAS | http://www.bar7cordas.com.br/ | https://www.bar7cordas.com.br/menu | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Cantina da Nena Aquarius | http://www.cantinadanena.com.br/ | https://www.cantinadanena.com.br/wp-content/uploads/2026/07/cardapio-valesul.pdf | pagina-cardapio |
+| Empório da Pizza | http://www.emporiodapizzacampinas.com.br/ | https://www.emporiodapizzacampinas.com.br/cardapio/ | pagina-cardapio |
+| MN Lamen | http://www.mnlamen.com.br/ | https://www.mnlamen.com.br/cardapio | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Bar e Restaurante O Caipira ( Bar do Pinhá) | http://g.co/maps/d3bv6 | http://g.co/ | site |
+| A Fornada Padaria | https://afornadapadaria.com.br/ | https://afornadapadaria.com.br/s/menu.pdf | pagina-cardapio |
+| Pizzaria Geninho | http://www.pizzariageninho.com.br/ | https://www.pizzariageninho.com.br/cardapio | pagina-cardapio |
+| Família Mineira | http://www.familiamineira.com.br/ | http://www.familiamineira.com.br/cardapio.html | pagina-cardapio |
+| Via Luce | http://www.vialuce.com.br/ | https://www.vialuce.com.br/menu | pagina-cardapio |
+| Café Martinelli Midi | http://www.cafemartinelli.com.br/ | https://www.cafemartinelli.com.br/cardapio | pagina-cardapio |
+| Cassiano Restaurante | http://www.cassianorestaurante.com.br/ | https://livemenu.app/menu/56c777ea0896b3cd13c6091d | plataforma-no-site |
+| Johnny Rockets | http://www.johnnyrockets.com.br | https://johnnyrockets.com.br/cardapio/nutricional.pdf | pagina-cardapio |
+| Panda Ya | http://www.pandaya.com.br/ | https://goomer.app/pandaya | plataforma-no-site |
+| Restaurante Pica Fumo | http://www.restaurantepicafumo.com.br/ | https://restaurantepicafumo.com.br/cardapio/ | pagina-cardapio |
+| Água Doce Cachaçaria Catanduva | http://www.aguadoce.com.br/nossas-casas-agua-doce/catanduva/ | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
+| La Madeleine padaria e café | http://lamadeleine.com.br/ | https://www.lamadeleine.com.br/cardapio | pagina-cardapio |
+| Sobradão Lanchonete e Pizzaria | http://www.sobradao.com.br/ | https://sobradao.com.br/cardapio/ | pagina-cardapio |
+| Pizza Hut Morumbi | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Restaurante Spaço Sabor e Buffet | http://spacosabor.com.br/ | http://spacosabor.com.br/cardapio.html | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Recanto Colonial Restaurante | http://www.recantocolonial.com.br/ | http://www.recantocolonial.com.br/cardapio.asp?id=1 | pagina-cardapio |
+| Bakery Previdencia do Alvarenga | http://www.previdenciaalvarenga.com.br/ | http://previdenciaalvarenga.com.br/menu/ | pagina-cardapio |
+| Empório Coisas De Minas | http://emporiocoisasdeminas.com.br | https://www.emporiocoisasdeminas.com.br/cardapio | pagina-cardapio |
+| Tentação da Praia | http://www.tentacaodapraia.com.br/ | http://www.tentacaodapraia.com.br/cardapio.html | pagina-cardapio |
+| Ne Ville Bakery | http://padarianeville.com.br/ | http://menu.padarianeville.com.br/cardapio-neville.pdf | pagina-cardapio |
+| O Caminho da Pizza | http://www.ocaminhodapizza.com.br/ | https://www.ocaminhodapizza.com.br/cardapio | pagina-cardapio |
+| Nico by Dom Romano | http://nicorestaurante.com.br/ | http://nicorestaurante.com.br/cardapio.html | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Yankees American Bar | http://www.yankees.com.br/ | http://www.yankees.com.br/cardapio.html | pagina-cardapio |
+| Restaurante Tabatem | http://www.restaurantetabatem.com.br/ | https://restaurantetabatem.com.br/wp-content/uploads/2025/11/Cardapio-a6.pdf | pagina-cardapio |
+| Pizza Hut | https://www.pizzahut.com.br/ | https://www.pizzahut.com.br/guest/menu | pagina-cardapio |
+| Harry's Bar e Restaurante | http://www.harrysrestaurante.com.br/ | https://harrysrestaurante.com.br/menu-harrys-fev-26.pdf | pagina-cardapio |
+| Churraskilo Eldorado | https://churraskiloeldorado.com.br/ | https://churraskiloeldorado.com.br/cardapio.html | pagina-cardapio |
+| Casa Bauducco | https://www.bauducco.com.br/casa-bauducco/ | https://www.bauducco.com.br/cardapio.pdf | pagina-cardapio |
+| Bar da Linguica 3 | http://www.bardalinguica3.com.br/ | https://www.bardalinguica3.com.br/cardapio.php | pagina-cardapio |
+| Bella Dora Pizza Gourmet | http://www.belladora.com.br/ | https://www.belladora.com.br/cardapio/ | pagina-cardapio |
+| Pizzaria Suprema | https://supremapizzacine.com.br/ | https://supremapizzacine.com.br/cardapio/ | pagina-cardapio |
+| Minha Avó Fazia Rotisseria | http://www.minhaavofazia.com.br/ | http://www.minhaavofazia.com.br/cardapio | pagina-cardapio |
+| Adega Beraldo di Calle | http://www.beraldodicale.com.br/ | https://www.beraldodicale.com.br/cardapio.php | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Pizzaria Apokalipse Ubatuba | http://www.apokalipse.com.br/ | https://www.apokalipse.com.br/cardapio | pagina-cardapio |
+| Espetinhos Esperança | http://www.espetinhosesperanca.com.br/ | http://www.espetinhosesperanca.com.br/menu/ | pagina-cardapio |
+| Pizzaria Nappi | http://www.estoucomfo.me/pizzarianappi | http://www.estoucomfo.me/cardapio.pdf | pagina-cardapio |
+| A Cia Steakhouse | http://www.aciasteakhouse.com.br/ | http://www.aciasteakhouse.com.br/pdf/cardapio_la_carte.pdf | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Prestes Restaurante e Marmitaria | http://www.prestesrestaurante.com.br/ | https://prestesrestaurante.com.br/wp-content/uploads/2026/11/novembro-prestes-cardapio-marmitex-frente.jpg | pagina-cardapio |
+| La Piadina Cucina Italiana | http://www.lapiadina.com.br | https://www.lapiadina.com.br/cardapios/ | pagina-cardapio |
+| Mineiro's 2 Bar Espetos e Porções | https://mineirosbar.com.br/portugal | https://mineirosbar.com.br/ | site |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Estoril Coffee Shop - Totalité | http://www.cafetabacariaestoril.com.br/ | https://estorilcoffeeshop.com.br/cardapio.pdf?v=2026-min | pagina-cardapio |
+| Toki Sushi | http://www.tokisushi.com.br/ | http://www.tokisushi.com.br/cardapio.html | pagina-cardapio |
+| Original Meat House e Burgers | https://pedeumoriginal.com.br/original?s=fb | https://originalmeathouse.saipos.com/ | plataforma-no-site |
+| Restaurante Choppisco | http://www.restaurantechoppisco.webnode.com/ | https://restaurantechoppisco.webnode.page/novidades/carta-de-cacha%c3%a7as/ | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Terraço Chopp | http://www.terracochopp.com.br | https://terracochopp.com.br/wp-content/uploads/2025/09/CARTA-DE-VINHOS-TERRACO-CHOPP.pdf | pagina-cardapio |
+| Panela Velha Self - Service por Quilo | http://www.restaurantepanelavelha.com.br/ | https://www.restaurantepanelavelha.com.br/cardapio | pagina-cardapio |
+| Padaria Itamambuca | https://padariaitamambuca.com.br/loja-virtual/ | https://padariaitamambuca.com.br/ | site |
+| Outback Steakhouse | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Nashi Comércio | http://www.nashi.com.br/ | https://nashi-restaurante-e-emporio-oriental.goomer.app/ | plataforma-no-site |
+| Nayumi Sushi Boqueirão | http://www.nayumisushi.com.br/ | http://www.nayumisushi.com.br/cardapio.html | pagina-cardapio |
+| Sapore di Mare Restaurante | http://juquehyhotel.com.br/saporedimare.php | http://juquehyhotel.com.br/cardapio.pdf | pagina-cardapio |
+| Pa d'Ouro | http://www.padouro.com.br/ | https://padouro.com.br/padaria-padouro-cardapio.pdf | pagina-cardapio |
+| Hina Fish and Lounge | http://www.hinarestaurante.com.br/ | http://hinarestaurante.com.br/cardapio | pagina-cardapio |
+| Outback Shopping SP Market | https://www.outback.com.br/ | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
+| Ian Restaurante | http://www.ianrestaurante.com.br/ | https://ianrestaurante.com.br/wp-content/uploads/2025/05/Cardapio_IAN-Principal-online-Marco.25.pdf | pagina-cardapio |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Padaria City América | http://www.padariacityamerica.com.br | https://padariacityamerica.com.br/category/cardapio/ | pagina-cardapio |
 | McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
 | McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Bella Capri Pizzaria | http://www.bellacapri.com.br/lojas/catanduva-quinze | http://www.bellacapri.com.br/ | site |
-| Rinaffe Restaurante | https://app.gplustogo.com.br/restauranterinaffe | https://app.gplustogo.com.br/cardapio.pdf | pagina-cardapio |
-| Dona Coelho | http://whats.link/donacoelho | http://whats.link/menu | pagina-cardapio |
-| Padaria Padoka da Ká | https://padokadaka.com.br/ | https://padokadaka.com.br/cardapio/ | pagina-cardapio |
-| Dona Catarina Restaurante | http://donacatarinarestaurante.com.br/ | https://donacatarinarestaurante.com.br/cardapio/ | pagina-cardapio |
-| Ney Lanches | https://menu.infoluck.com.br/ney-lanches-amparo | https://menu.infoluck.com.br/cardapio.pdf | pagina-cardapio |
-| La torre creperia e cafe | http://www.jccafe.com.br/ | https://jccafe.goomer.app | plataforma-no-site |
-| Rei do Frango | http://oreidofrangoapassarinho.com.br/ | https://app.anota.ai/m/Lcvt9R_Gw | plataforma-no-site |
-| Mc Donalds Maginal Pinheiros | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Pizzaria Primavera | https://pizzariaprimavera.creapp.com.br/app/?codigo=7115 | https://pizzariaprimavera.creapp.com.br/cardapio | pagina-cardapio |
-| Cheirin Bão São José dos Campos | http://www.cheirinbao.com.br/ | https://cheirinbao.com.br/cardapio/ | pagina-cardapio |
-| Lanchão Shopping Bandeiras | http://www.lanchao.com.br/lojas | http://www.lanchao.com.br/ | site |
-| Leveat | https://menuprime.com.br/leveat | https://menuprime.com.br/cardapio.pdf | pagina-cardapio |
-| McCafé | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
-| Spoleto Franca | http://www.spoleto.com.br/ | https://www.spoleto.com.br:443/tabs/cardapio | pagina-cardapio |
-| Feira francisca Julia | http://www.jullia.com.br/home.html | https://jullia.com.br/cardapio/ | pagina-cardapio |
+| Restaurante Da Sogra | https://restaurantedasogra.com.br/ | https://restaurantedasogra.com.br/menu/ | pagina-cardapio |
+| Big Bread Bakery | http://www.bigbreadipiranga.com.br/ | http://www.bigbreadipiranga.com.br/cardapiobigbread.pdf | pagina-cardapio |
+| Padaria Santa Branca | http://padariasantabranca.com.br | https://site.anota.ai/PadariaSantaBranca | plataforma-no-site |
+| Temakeria Universitária | https://www.temakeriauniversitaria.com.br/ | https://www.temakeriauniversitaria.com.br/cardapio5.pdf | pagina-cardapio |
+| Don Cappone Pizza | http://www.doncappone.com.br/ | https://doncappone.com.br/cardapio/ | pagina-cardapio |
+| Restaurante Selvagem | https://selvagemibirapuera.com.br/ | https://selvagemibirapuera.com.br/menu-completo-selvagem/ | pagina-cardapio |
+| Mana Poke Centro | https://manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
+| Restaurante Caiçara | http://www.itanhaem.sp.gov.br/showdesabor/restaurante_caicara.html | http://www.itanhaem.sp.gov.br/ | site |
+| McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
+| Senna Pizzaria | http://www.sennapizzaria.com.br/ | http://sennapizzaria.com.br/wp-content/uploads/2026/03/cardapio_medeiros_2025_v1_whatsapp.pdf | pagina-cardapio |
+| Mana Poke | https://manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
+| Água Doce Cachaçaria | http://www.aguadoce.com.br | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
+| Banana Café Campinas | http://www.bananacafebar.com.br/ | https://bananacafebar.com.br/menu/ | pagina-cardapio |
+| Fran's Café | http://www.franscafe.com.br | https://www.franscafe.com.br/cardapio | pagina-cardapio |
+| Ruella | http://www.ruella.com.br | https://ruella.com.br/menu-ruella/ | pagina-cardapio |
+| Sushi Aricanduva | https://www.sushiaricanduva.com.br/ | https://www.sushiaricanduva.com.br/cardapio/ | pagina-cardapio |
