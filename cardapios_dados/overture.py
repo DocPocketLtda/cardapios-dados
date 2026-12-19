@@ -66,13 +66,17 @@ def build_query(source, area, overture_config, limit=None):
     min_conf = filters.get("min_confidence", overture_config["min_confidence"])
     min_conf_web = filters.get("min_confidence_with_website", overture_config["min_confidence_with_website"])
     localities = filters.get("localities")
+    region = filters.get("region", area["uf"])
+    # Since November 2026 Overture normalizes regions to ISO 3166-2 (BR-SP).
+    # Keep accepting legacy releases and records using the bare state code.
+    region_codes = _sql_list([region, f"BR-{region}"])
     where = [
         f"bbox.xmin BETWEEN {bbox['min_lon']} AND {bbox['max_lon']}",
         f"bbox.ymin BETWEEN {bbox['min_lat']} AND {bbox['max_lat']}",
         f"basic_category IN ({_sql_list(overture_config['basic_categories'])})",
         f"coalesce(taxonomy.\"primary\", '') NOT IN ({_sql_list(overture_config['exclude_taxonomy'])})",
         "addresses[1].country = 'BR'",
-        f"addresses[1].region = '{filters.get('region', area['uf'])}'",
+        f"addresses[1].region IN ({region_codes})",
         f"(confidence >= {min_conf} OR (confidence >= {min_conf_web} AND len(websites) > 0))",
         "names.\"primary\" IS NOT NULL",
     ]
