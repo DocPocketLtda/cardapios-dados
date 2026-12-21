@@ -1,44 +1,42 @@
-# Relatório do build (19/12/2026 17:25 UTC)
+# Relatório do build (21/12/2026 16:18 UTC)
 
 ## Regiões
 
 | Região | Linhas antes | Linhas agora | Restaurantes | Entraram | Saíram | Tamanho |
 |---|---:|---:|---:|---:|---:|---:|
-| `sp/grande-sp` | 2460 | 2448 | 2444 | 6 | 18 | 853 KB |
-| `sp/capital` | 6775 | 7151 | 7132 | 1148 | 777 | 2213 KB |
-| `sp/metropolitana` | 2637 | 2767 | 2756 | 497 | 372 | 832 KB |
-| `sp/campinas` | 1480 | 1621 | 1608 | 316 | 185 | 476 KB |
-| `sp/litoral` | 875 | 909 | 905 | 167 | 135 | 266 KB |
-| `sp/jundiai` | 685 | 712 | 706 | 138 | 116 | 212 KB |
-| `sp/sorocaba` | 676 | 724 | 715 | 150 | 103 | 211 KB |
-| `sp/vale-do-paraiba` | 856 | 918 | 907 | 171 | 115 | 282 KB |
-| `sp/piracicaba` | 725 | 736 | 731 | 119 | 109 | 215 KB |
-| `sp/ribeirao-preto` | 745 | 825 | 819 | 160 | 80 | 245 KB |
-| `sp/araraquara` | 418 | 451 | 448 | 76 | 43 | 134 KB |
-| `sp/bauru` | 417 | 448 | 440 | 77 | 51 | 129 KB |
-| `sp/marilia` | 294 | 314 | 311 | 53 | 33 | 90 KB |
-| `sp/presidente-prudente` | 150 | 156 | 154 | 29 | 25 | 48 KB |
-| `sp/aracatuba` | 241 | 259 | 258 | 37 | 20 | 77 KB |
-| `sp/sao-jose-do-rio-preto` | 464 | 458 | 451 | 61 | 71 | 140 KB |
-| `sp/vale-do-ribeira` | 137 | 143 | 140 | 22 | 19 | 42 KB |
+| `sp/grande-sp` | 2448 | 2448 | 2444 | 0 | 0 | 853 KB |
+| `sp/capital` | 7151 | 7181 | 7162 | 34 | 4 | 2222 KB |
+| `sp/metropolitana` | 2767 | 2783 | 2772 | 19 | 3 | 838 KB |
+| `sp/campinas` | 1621 | 1636 | 1623 | 18 | 3 | 481 KB |
+| `sp/litoral` | 909 | 916 | 912 | 7 | 0 | 268 KB |
+| `sp/jundiai` | 712 | 722 | 716 | 10 | 0 | 215 KB |
+| `sp/sorocaba` | 724 | 729 | 720 | 7 | 2 | 212 KB |
+| `sp/vale-do-paraiba` | 918 | 923 | 912 | 7 | 2 | 284 KB |
+| `sp/piracicaba` | 736 | 739 | 734 | 6 | 3 | 216 KB |
+| `sp/ribeirao-preto` | 825 | 828 | 822 | 3 | 0 | 246 KB |
+| `sp/araraquara` | 451 | 451 | 448 | 0 | 0 | 134 KB |
+| `sp/bauru` | 448 | 446 | 439 | 1 | 2 | 128 KB |
+| `sp/marilia` | 314 | 315 | 312 | 3 | 2 | 90 KB |
+| `sp/presidente-prudente` | 156 | 158 | 156 | 2 | 0 | 48 KB |
+| `sp/aracatuba` | 259 | 262 | 261 | 3 | 0 | 77 KB |
+| `sp/sao-jose-do-rio-preto` | 458 | 459 | 453 | 3 | 1 | 141 KB |
+| `sp/vale-do-ribeira` | 143 | 145 | 142 | 2 | 0 | 42 KB |
 
 ## Links
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:falhando | 1354 |
-| overture:incerto | 5405 |
-| overture:ok | 14888 |
-| overture:omitidas | 58359 |
+| overture:incerto | 6044 |
+| overture:ok | 15030 |
+| overture:omitidas | 58258 |
 | overture:pendente | 47037 |
-| overture:quebrado | 5667 |
-| overture:reparadas | 3793 |
+| overture:quebrado | 6240 |
+| overture:reparadas | 3926 |
 | overture:sem link | 152 |
-| planilha:falhando | 1 |
-| planilha:incerto | 126 |
-| planilha:ok | 2257 |
+| planilha:incerto | 125 |
+| planilha:ok | 2260 |
 | planilha:omitidas | 30 |
-| planilha:pendente | 64 |
+| planilha:pendente | 63 |
 | planilha:quebrado | 30 |
 | planilha:reparadas | 117 |
 
@@ -89,7 +87,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | 5782 | Cervejaria Rivas Brewing Co | https://rivasbrewing.com.br/ |
 | 6830 | Yug Sushi | https://eatyug.com.br/wp-content/uploads/2026/06/yug-menu-online.pdf |
 
-## Links trocados automaticamente (3910)
+## Links trocados automaticamente (4043)
 
 | Nome | Antes | Depois | Como |
 |---|---|---|---|
@@ -128,7 +126,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | By Koji | https://bykojirestaurante.com.br/wp-content/uploads/2023/03/cardapio_koji_morumbi.pdf | https://bykojirestaurante.com.br/menu | pagina-cardapio |
 | Natural Das Anas | http://www.cachoeiratropical.com.br/site2/ | http://www.cachoeiratropical.com.br/ | site |
 | Casa Porteña Patio Higienópolis Shopping Mall | http://www.casaportena.com.br/ | https://www.facebook.com/107796204100481 | rede social |
-| Casarao De Minas | http://www.casaraodeminas.com.br/ | https://www.facebook.com/275328879597609 | rede social |
+| Casarao De Minas | http://www.casaraodeminas.com.br/ | https://casaraodeminas.com.br/nosso-cardapio/ | pagina-cardapio |
 | Casa Rios Restaurante | https://www.casariosrestaurante.com.br/menu | https://www.casariosrestaurante.com.br/cardapio/ | pagina-cardapio |
 | Axé | http://www.centernorte.com.br/alimentacao/axe | http://www.centernorte.com.br/cardapio.pdf | pagina-cardapio |
 | China In Box | http://www.chinainbox.com.br/cep/ | http://www.chinainbox.com.br/cardapio.pdf | pagina-cardapio |
@@ -223,6 +221,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Café Cantina | http://www.cafecantina.com.br/ | https://cafecantina.com.br/cardapio/ | pagina-cardapio |
 | Restaurante Abbraccio | http://www.abbracciorestaurante.com.br/ | https://livemenu.app/menu/5fff743e864a953bace2e71c | plataforma-no-site |
 | L'Entrecote de Paris | http://www.lentrecotedeparis.com.br/ | https://lentrecotedeparis.com.br/cardapio | pagina-cardapio |
+| Agua Doce Cachacaria | http://www.aguadoce.com.br/nossas-casas-agua-doce/tatui/ | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
 | Real Lanchonete & Pizzaria | http://www.real1937.com.br/ | https://real1937.com.br/wp-content/uploads/2026/04/MENU-SITE.pdf | pagina-cardapio |
 | Dell'Arte Ristorante | http://dellarteristorante.com.br/restaurante.html | https://www.dellarteristorante.com.br/MENU_SL_MOB.pdf | pagina-cardapio |
 | Outback Brasil | https://www.outback.com.br | https://www.outback.com.br/nossosprodutos/menu-principal | pagina-cardapio |
@@ -317,6 +316,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Pizzaria Geninho | http://www.pizzariageninho.com.br/ | https://www.pizzariageninho.com.br/cardapio | pagina-cardapio |
 | Família Mineira | http://www.familiamineira.com.br/ | http://www.familiamineira.com.br/cardapio.html | pagina-cardapio |
 | Via Luce | http://www.vialuce.com.br/ | https://www.vialuce.com.br/menu | pagina-cardapio |
+| Feijão com Tranqueira | http://www.feijaocomtranqueira.com.br/index.html | http://www.feijaocomtranqueira.com.br/ | site |
 | Café Martinelli Midi | http://www.cafemartinelli.com.br/ | https://www.cafemartinelli.com.br/cardapio | pagina-cardapio |
 | Cassiano Restaurante | http://www.cassianorestaurante.com.br/ | https://livemenu.app/menu/56c777ea0896b3cd13c6091d | plataforma-no-site |
 | Johnny Rockets | http://www.johnnyrockets.com.br | https://johnnyrockets.com.br/cardapio/nutricional.pdf | pagina-cardapio |
@@ -331,6 +331,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Recanto Colonial Restaurante | http://www.recantocolonial.com.br/ | http://www.recantocolonial.com.br/cardapio.asp?id=1 | pagina-cardapio |
 | Bakery Previdencia do Alvarenga | http://www.previdenciaalvarenga.com.br/ | http://previdenciaalvarenga.com.br/menu/ | pagina-cardapio |
 | Empório Coisas De Minas | http://emporiocoisasdeminas.com.br | https://www.emporiocoisasdeminas.com.br/cardapio | pagina-cardapio |
+| Cachaçaria Água Doce Conde | http://www.aguadoce.com.br/nossas-casas-agua-doce/alphaville/ | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
 | Tentação da Praia | http://www.tentacaodapraia.com.br/ | http://www.tentacaodapraia.com.br/cardapio.html | pagina-cardapio |
 | Ne Ville Bakery | http://padarianeville.com.br/ | http://menu.padarianeville.com.br/cardapio-neville.pdf | pagina-cardapio |
 | O Caminho da Pizza | http://www.ocaminhodapizza.com.br/ | https://www.ocaminhodapizza.com.br/cardapio | pagina-cardapio |
@@ -346,6 +347,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Bella Dora Pizza Gourmet | http://www.belladora.com.br/ | https://www.belladora.com.br/cardapio/ | pagina-cardapio |
 | Pizzaria Suprema | https://supremapizzacine.com.br/ | https://supremapizzacine.com.br/cardapio/ | pagina-cardapio |
 | Minha Avó Fazia Rotisseria | http://www.minhaavofazia.com.br/ | http://www.minhaavofazia.com.br/cardapio | pagina-cardapio |
+| Sukiya | http://www.sukiya-brasil.com.br | https://www.sukiya-brasil.com.br/menu/ | pagina-cardapio |
 | Adega Beraldo di Calle | http://www.beraldodicale.com.br/ | https://www.beraldodicale.com.br/cardapio.php | pagina-cardapio |
 | McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
 | Pizzaria Apokalipse Ubatuba | http://www.apokalipse.com.br/ | https://www.apokalipse.com.br/cardapio | pagina-cardapio |
@@ -389,7 +391,3 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Senna Pizzaria | http://www.sennapizzaria.com.br/ | http://sennapizzaria.com.br/wp-content/uploads/2026/03/cardapio_medeiros_2025_v1_whatsapp.pdf | pagina-cardapio |
 | Mana Poke | https://manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
 | Água Doce Cachaçaria | http://www.aguadoce.com.br | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
-| Banana Café Campinas | http://www.bananacafebar.com.br/ | https://bananacafebar.com.br/menu/ | pagina-cardapio |
-| Fran's Café | http://www.franscafe.com.br | https://www.franscafe.com.br/cardapio | pagina-cardapio |
-| Ruella | http://www.ruella.com.br | https://ruella.com.br/menu-ruella/ | pagina-cardapio |
-| Sushi Aricanduva | https://www.sushiaricanduva.com.br/ | https://www.sushiaricanduva.com.br/cardapio/ | pagina-cardapio |
