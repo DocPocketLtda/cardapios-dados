@@ -1,107 +1,107 @@
 {
-  "generated_at": "2026-12-21T16:18:37Z",
+  "generated_at": "2026-12-28T17:31:38Z",
   "regions": {
     "sp/grande-sp": {
       "rows": 2448,
       "restaurants": 2444,
-      "sha256": "8bcd10d13b4202f3276a9f62ba38a97239ed5a8af6914526c77c4a98caa07c7e",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "sha256": "8dcbb4fb243c2f490cd0d38a168395a0f95bdb1b57ecacc62e1f75c8c99c7743",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/capital": {
-      "rows": 7181,
-      "restaurants": 7162,
-      "sha256": "114973fd64d0a1168e82801623c4110aec88a9997dd753a00126ca365c4a018f",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 7173,
+      "restaurants": 7154,
+      "sha256": "09c3fa151d00b00d73d66913f88f809861e533298d773425c16685d9eca290e2",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/metropolitana": {
-      "rows": 2783,
-      "restaurants": 2772,
-      "sha256": "fd973b3849df95814d443be5adab5ab7e29542d5940013147512c2cea055a036",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 2786,
+      "restaurants": 2775,
+      "sha256": "2b13210021410504feb16d0718aeee9ddb9608601c7b28190e28d9370f01aeae",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/campinas": {
-      "rows": 1636,
-      "restaurants": 1623,
-      "sha256": "a4de102c920d3c00c11c8bbf6ea1d1ce863206b80a110bafa3716026b70878d3",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 1628,
+      "restaurants": 1615,
+      "sha256": "85a6df7a5afb9b1e1e1d811423e175044fcfe02c90c6468161d64017c64b58a9",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/litoral": {
-      "rows": 916,
-      "restaurants": 912,
-      "sha256": "9380acb9307c145118fa45d8ebe3ba282061d18e784e787c877a08ad32db3870",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 918,
+      "restaurants": 914,
+      "sha256": "a5bc79c70a053ce9cb2d9b057d58985b306be3ade2a344ca96516f327dbaa3cb",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/jundiai": {
-      "rows": 722,
-      "restaurants": 716,
-      "sha256": "e63762e4c1f093ebd80c349026860c94c310ad77484e48953893375f573aca10",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 715,
+      "restaurants": 710,
+      "sha256": "13e60be5409df9b133b1b85740d87c296ac3df2d3f19833cf31cd4fa1fe9d280",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/sorocaba": {
-      "rows": 729,
-      "restaurants": 720,
-      "sha256": "1e19ce15bbfe593a3abcc2346198ef25453712fab3ab7632a55505fc2840c0c5",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 728,
+      "restaurants": 719,
+      "sha256": "14b784c69fd7b4273d7e655a40ff646175ba45cc6ce148d05e9a00c6cb06ad90",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/vale-do-paraiba": {
-      "rows": 923,
-      "restaurants": 912,
-      "sha256": "607454f7466e5cf579c092d2e40a2ce0a9af0cfd8652c24661688d86f8650d82",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 919,
+      "restaurants": 908,
+      "sha256": "3f9abf03a434ed56f36e19b9939f4a78d34ff5e7c9697f56c544a3842dfc79e8",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/piracicaba": {
-      "rows": 739,
-      "restaurants": 734,
-      "sha256": "f38a0013abd8a9f43193ebdec69ae0bae12532f3c99dd3b182b54ed70b492ab8",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 737,
+      "restaurants": 732,
+      "sha256": "d000438eaa2a35ebf69ace802364c080f8ebc2aefccb2233e2503eb6412626d2",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/ribeirao-preto": {
-      "rows": 828,
-      "restaurants": 822,
-      "sha256": "ab4368ab218f653b1aa6885fd1b2b6248f8c8344877cb31333b5d8687542d3b0",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 830,
+      "restaurants": 824,
+      "sha256": "ec03a55a1ed56a90e050208b8bebf34dac54f4c081bd99e16e91b4ec91778055",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/araraquara": {
-      "rows": 451,
-      "restaurants": 448,
-      "sha256": "a8eae60fa2a803bad32639a3a5db001a038781246b305bd5f586ed0dcc821899",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 449,
+      "restaurants": 446,
+      "sha256": "13a9eb0884ffa2ba5f92793e0150ea9e9cb6ba5fddb4f01596169b51aa686564",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/bauru": {
-      "rows": 446,
-      "restaurants": 439,
-      "sha256": "d323a5d501665ae328de9115acc89bb9b75be584c467994ed1ab22e30445c84c",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 445,
+      "restaurants": 438,
+      "sha256": "0fa7976a117996d57d6291b214ee16e1286a7b4c8b1b81f9d9d3330d03314e53",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/marilia": {
       "rows": 315,
       "restaurants": 312,
-      "sha256": "1be8f4c04f25d9408d5b9f1154134fdf0e8f86d78a448597f021a8a27f74b164",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "sha256": "755b6fae4581deb4ec0ef6735cee21f5f0653dc7891f066b87c16cad6bd1fba2",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/presidente-prudente": {
       "rows": 158,
       "restaurants": 156,
-      "sha256": "5d3c22b434c00a5a33a29a218456279a9f2f35e543c489dae18065e8dba13451",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "sha256": "95f5b61ac738f8b4e37d385acd1a62b83e42f6eedbff29f97c02ea639f733a39",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/aracatuba": {
-      "rows": 262,
-      "restaurants": 261,
-      "sha256": "327f86248821358e9ea093a8ddbef07d642a2d13969819a3a37b8fc1d3b7dac9",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 264,
+      "restaurants": 263,
+      "sha256": "53b0adbf936e04f19754cda78062c5d9d92293bac1518dd1da7515493e1b23bd",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/sao-jose-do-rio-preto": {
-      "rows": 459,
-      "restaurants": 453,
-      "sha256": "df6a159a88859c3aaf42c0ef9d809c4b31929927100bce59de887734f215896b",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 460,
+      "restaurants": 454,
+      "sha256": "35d608aa8b058a9892e15a67f5ab4884e98a1834e829c2dd33e560706137a7c0",
+      "updated_at": "2026-12-28T17:31:36Z"
     },
     "sp/vale-do-ribeira": {
-      "rows": 145,
-      "restaurants": 142,
-      "sha256": "79f1f0f2d093229f9f7a7102a499757403bd64fca97bfffa0b963ac171325cd7",
-      "updated_at": "2026-12-21T16:18:33Z"
+      "rows": 146,
+      "restaurants": 143,
+      "sha256": "b5ae958e6a8845777febd0f84d40e08838607ab79d08e146da29684ac4c1547e",
+      "updated_at": "2026-12-28T17:31:36Z"
     }
   }
 }

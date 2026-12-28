@@ -251,7 +251,7 @@ key,original_url,replacement,method,reason,found_at
 "Belgaleto|Avenida Iguatemi, 777, Campinas - SP, 13092-500",https://l1nk.dev/ifoodbelgaletocampinas,https://l1nk.dev/,site,quebrado,2026-12-19T17:25:30Z
 "Bella & Paulista Pizzaria|Av. Nossa Sra. dos Remédios, 256, Osasco - SP, 06298-010",http://www.pizzariabellaepaulista.com.br/,https://pizzariabellaepaulista.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Bella Baeta Padaria|Rua Itu, 90, São Bernardo do Campo - SP, 09751-040",http://www.dbipro.com.br/bella-baeta,http://www.dbipro.com.br/,site,quebrado,2026-12-19T17:25:30Z
-"Bella Capri Franchising|Avenida Fernando Costa, 2426, Mirassol - SP, 15130-025",https://www.bellacapri.com.br/franquia,https://www.bellacapri.com.br/,site,quebrado,2026-10-26T14:40:15Z
+"Bella Capri Franchising|Avenida Fernando Costa, 2426, Mirassol - SP, 15130-025",https://www.bellacapri.com.br/franquia,https://www.bellacapri.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-28T17:31:31Z
 "Bella Capri Pizzaria|Av. Treze de Maio, 932, Ribeirão Preto - SP, 14090-260",http://www.bellacapri.com.br/lojas/ribeirao-preto-13-de-maio,http://www.bellacapri.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Bella Capri Pizzaria|R. João José Lucânia Fernandes, 281, São José do Rio Preto - SP, 15057-200",http://www.bellacapri.com.br/lojas/bella-capri-belvedere,http://www.bellacapri.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Bella Capri Pizzaria|R. Quinze de Novembro, 820, Catanduva - SP, 15806-060",http://www.bellacapri.com.br/lojas/catanduva-quinze,http://www.bellacapri.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
@@ -524,6 +524,7 @@ key,original_url,replacement,method,reason,found_at
 "Burguesia Unidade Aricanduva|Rua Antônio La Giudice, 337, São Paulo - SP, 03454-000",https://burguesiasp.com/,https://burguesiahamburguer.saipos.com/home,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Buteco do Fortão|Av. Pio XII, 54, Paulínia - SP, 13140-000",https://butecodofortao.com.br/,https://butecodofortao.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "By Koji|Praça Roberto Gomes Pedrosa Estádio do Morumbi, São Paulo, Estado de São Paulo 05653-070 Brasil",https://bykojirestaurante.com.br/wp-content/uploads/2023/03/cardapio_koji_morumbi.pdf,https://bykojirestaurante.com.br/menu,pagina-cardapio,quebrado,2026-10-19T01:23:15Z
+"By TakÊ Sushi|Avenida do Cursino, 1367, São Paulo - SP, 04133-100",https://bytake.com.br/,https://bytake.com.br/cardapio,pagina-cardapio,melhorar,2026-12-28T17:31:31Z
 "CIA do Sushi|R. Serra de Bragança, 464 - Tatuape, São Paulo - SP, 03318-000",http://itoko.com.br,https://itoko.com.br/carta,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "CTDN|Av. Queiroz Filho, 1560, São Paulo - SP, 05319-000",https://ctdn.reala.com.br,https://ctdn.reala.com.br/ctdn-cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Cachaçaria Santo Mé|Rua São Vicente, 731, São José do Rio Pardo - SP, 13720-000",http://www.cachacariasantome.com.br/,https://cachacariasantome.com.br/cardapio-virtual-2/,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
@@ -695,7 +696,7 @@ key,original_url,replacement,method,reason,found_at
 "Casa da Sobremesa | Jundiaí Shopping|Av. 9 de Julho, 3333, Jundiaí - SP, 13208-056",http://www.casadasobremesa.com.br/site/nossas_lojas.php,https://casadasobremesa.com.br/wp-content/uploads/2026/09/casa-da-sobremesa-catalogo-completo-produtos-cds-2026-catalogo-completo-produtos-cds-2026.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Casa da Sobremesa|Av. José de Sousa Campos, 1151, Campinas - SP, 13025-320",http://www.casadasobremesa.com.br/,https://casadasobremesa.com.br/wp-content/uploads/2026/09/casa-da-sobremesa-catalogo-completo-produtos-cds-2026-catalogo-completo-produtos-cds-2026.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Casa da Sobremesa|Avenida Iguatemi, 232, Campinas - SP, 13092-500",http://www.casadasobremesa.com.br/,https://casadasobremesa.com.br/wp-content/uploads/2026/09/casa-da-sobremesa-catalogo-completo-produtos-cds-2026-catalogo-completo-produtos-cds-2026.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
-"Casa da Sobremesa|Rua Barão de Jaguara, 1012, Campinas - SP, 13015-001",http://casadasobremesa.com.br/site/index.php,http://casadasobremesa.com.br/cardapio,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
+"Casa da Sobremesa|Rua Barão de Jaguara, 1012, Campinas - SP, 13015-001",http://casadasobremesa.com.br/site/index.php,https://casadasobremesa.com.br/cardapio/2026-cardapio-natal.pdf,pagina-cardapio,quebrado,2026-12-28T17:31:31Z
 "Casa da Sobremesa|Rua Jacy Teixeira de Camargo, 940, Campinas - SP, 13050-008",http://www.casadasobremesa.com.br,https://casadasobremesa.com.br/cardapio/2026-cardapio-natal.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Casa das Massas São Pedro|Rua Javari, 403, São Paulo - SP, 03112-100",http://www.pizzariasaopedro.com.br,https://pizzariasaopedro.com.br/wp-content/uploads/2024/04/cardapio-pizzas.pdf,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
 "Casa das Ostras|Rua da Cantareira, 306, São Paulo - SP, 01024-000",http://www.mariusbar.com.br/,http://www.mariusbar.com.br/cardapio.php,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -816,6 +817,7 @@ key,original_url,replacement,method,reason,found_at
 "Churrascaria e Pizzaria Veneza|Av. Washington Luís, 407, Santos - SP, 11055-001",http://www.churrascariaveneza.com.br/,https://churrascariaveneza.com.br/cardapiodigital/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Churrascaria e Restaurante Espetão Grill|R. João Colino, 282, Osasco - SP, 06013-020",https://www.maniadechurrasco.com.br/,https://maniadechurrasco.com.br/prime/nosso-cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Churrasco Gaúcho|R. Olívia Guedes Penteado, 746, São Paulo - SP, 04766-000",http://www.churrascogaucho.com/,http://www.churrascogaucho.com/restaurante-churrasco-cardapio-saladas-sobremesas.php,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Churrasco's|R. Roque Petrella, 265, São Paulo - SP, 04581-050",http://www.churrascos.com.br,http://www.churrascos.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Churraskilo Eldorado|R. Caravelas, 15, São José dos Campos - SP, 12238-170",https://churraskiloeldorado.com.br/,https://churraskiloeldorado.com.br/cardapio.html,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Chusei Sushi|R. Antonio Gouveia, 140, Campinas - SP, 13082-703",https://chuseisushi.com.br/chusei_sushi?s=fb,https://chuseisushi.com.br/,site,quebrado,2026-12-19T17:25:30Z
 "Chutoro|Av. Francisco de Paula Oliveira Nazareth, 147, Campinas - SP, 13031-541",http://www.chutoro.com.br/,https://chutoro.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -842,6 +844,7 @@ key,original_url,replacement,method,reason,found_at
 "Confeitaria Padaria Rainha do Jabaquara|Avenida Miguel Estéfano, 161, São Paulo - SP, 04301-010",http://panrico.com/por,http://panrico.com/,site,quebrado,2026-12-19T17:25:30Z
 "Confraria da Costela|R. Ônix, 61, Indaiatuba - SP, 13334-085",http://www.confrariadacostela.com.br/,https://www.confrariadacostela.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Confraria do Sabor|Avenida Doutor Vítor Godinho, 191, Campos do Jordão - SP, 12460-000",http://confrariadosabor.com.br/,http://confrariadosabor.com.br/wp-content/uploads/2022/08/Carta-de-Vinhos-Confraria-do-Sabor.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Confraria dos Tigres|Avenida Doutor José Artur Nova, 1799, São Paulo - SP, 08090-000",http://bit.do/confrariadostigres,http://bit.do/,site,quebrado,2026-12-28T17:31:31Z
 "Conselheiro Listening Bar|Rua Conselheiro Ramalho, 800 - Bela Vista, São Paulo - SP",https://menu.getin.app/pt-br/w6erGxk4/menus/J6J7AdkX,https://menu.getin.app/cardapio.pdf,pagina-cardapio,quebrado,2026-10-19T03:32:50Z
 "Container Do Espetinho|Av. John Boyd Dunlop, 3900, Campinas - SP, 13060-803",http://croasonho.com.br,https://croasonho.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Container das Massas|R. Benedito dos Santos Sampaio, 418, Ilhabela - SP, 11630-000",https://kicardapio.com.br/container-das-massas-e-emporio,https://kicardapio.com.br/,site,quebrado,2026-12-19T17:25:30Z
@@ -968,6 +971,7 @@ key,original_url,replacement,method,reason,found_at
 "Doceria Julipe|Rua Leonilda 555, Santo André - SP, 09230-280",http://www.julipe.com.br,https://www.julipe.com.br/cardapio/cardapio.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Doceria Maos de Fada|Rua Manoel José da Fonseca, 388, Sorocaba - SP, 18035-070",http://www.doceriamaosdefada.com.br/,https://www.doceriamaosdefada.com.br/cardapiomaosdefada/Cardapio-Maos-de-Fada.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Doceria Menina do Bolo|R. Francisco Barroso, 83, São Paulo - SP, 03975-140",http://www.meninadobolo.com.br/,https://goomer.app/meninadobolo,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
+"Doceria Moreno|R. Peruíbe, 312, Itanhaém - SP, 11740-000",http://www.guia-se.com.br/anuncios/itanhaem/62267-doceria-moreno,http://www.guia-se.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Doceria Ottília|Rua Santa Rita, 1031, Itu - SP, 13300-065",http://www.doceriaottilia.blogspot.com.br/,http://doceriaottilia.blogspot.com/p/cardapio.html,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Docetier Confeitaria|Rua Presidente Vargas, 1985, Pradópolis - SP, 14850-000",http://www.docetier.com.br/,https://docetierconfeitaria.saipos.com/home,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Dog King - Marília|Av. Ipiranga, 521, Marília - SP, 17509-210",http://dogking.com.br/%E2%80%98dog-frango%E2%80%99-prensado-mais-famoso-do-brasil-chega-em-marilia---/n,https://dogking.com.br/produtos,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
@@ -1137,6 +1141,7 @@ key,original_url,replacement,method,reason,found_at
 "Faxa Grill|Av. Gov. Mario Covas Júnior, 01, Mauá - SP, 09390-040",http://www.mauaplaza.com.br/lojas/68/faxa-grill/,http://www.mauaplaza.com.br/,site,quebrado,2026-12-19T17:25:30Z
 "Fazenda Aracatu|Rodovia SP-171, Km 56, s/n Zona Rural, Cunha - SP, 12530-000",https://www.portaldecunha.com.br/fazendaaracatu,https://www.portaldecunha.com.br/,site,quebrado,2026-12-21T16:18:27Z
 "Fazenda Tangerina|R. Antônio de Barros, 2659, São Paulo - SP, 03401-001",https://reservation-widget.tagme.com.br/smartlink/66cc8bf43f9d6b5078c5a96c,https://reservation-widget.tagme.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
+"Fazenda Tucunduva - Cabreúva/SP|Rodovia Dom Gabriel Paulino Bueno Couto km 92,5, Cabreúva - SP, 13315-000",https://www.fazendatucunduvaitu.com.br/,https://fazendatucunduva.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-28T17:31:31Z
 "Fazenda da Comadre|Rod. dos Tamoios, km 43, Paraibuna - SP, 12260-000",http://www.fazendadacomadre.com.br,https://fazendadacomadre.com.br/cardapio/cardapio.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Feijao de Corda|Rua João Paulino Duarte, 2, Carapicuíba - SP, 06333-160",http://www.feijaodecordarestaurante.com.br,https://feijaodecordavilasonia.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Feijoada Brasileira|Rua Cayowaá, 1775, São Paulo - SP, 01258-011",http://www.feijoadabrasileira.com.br/,https://www.feijoadabrasileira.com.br/cardapio-online-2,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -1163,6 +1168,7 @@ key,original_url,replacement,method,reason,found_at
 "Flamy Santos|R. Fernão Dias, 20, Santos - SP, 11055-220",http://www.flamy.com.br/,https://www.flamy.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Flamy|Avenida Benedito Storani, 111, Vinhedo - SP, 13280-000",http://www.flamy.com.br/,https://www.flamy.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Flash Pizzaria|R. Quatorze, 1153, Rio Claro - SP, 13504-164",https://app.gplustogo.com.br/pizzariaflash,https://app.gplustogo.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
+"Flat Garden Special|R. Dr. Melo Alves, 55, São Paulo - SP, 01417-010",http://www.astron.com.br,http://www.astron.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Flor Restaurante|R. Fioravante Menegaldo, 129, Valinhos - SP, 13271-115",http://www.florestaurante.com.br/,http://www.florestaurante.com.br/cardapio.html,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Florestal Padaria e Confeitaria|R. Maria Amália Lopes Azevedo, 611, São Paulo - SP, 02350-001",http://www.padariaflorestal.com.br,https://pedido.anota.ai/loja/padaria-florestal?f=msa,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Flying Sushi Higienópolis|R. Goiás, 108, São Paulo - SP, 01244-030",http://www.flyingsushi.com.br,https://flyingsushi.com.br/cardapio-2/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -1172,7 +1178,7 @@ key,original_url,replacement,method,reason,found_at
 "Flying Sushi|Rua Botucatu, 693, São Paulo - SP, 04023-062",https://flyingsushi.com.br/unidades/vila-mariana/,https://flyingsushi.com.br/cardapio-2/,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Flying Sushi|Rua Goiás, 108, São Paulo - SP",http://flyingsushi.com.br,https://flyingsushi.com.br/cardapio-2/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Flying Sushi|Rua Pires da Mota, 437, São Paulo - SP, 01529-001",http://www.flyingsushi.com.br,https://flyingsushi.com.br/cardapio-2/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
-"Fogazza A Original|R. Cachoeira, 113, Guarulhos - SP, 07080-000",http://www.fogazza.net.br/,https://pedido.anota.ai/loja/lacasadafogazza?f=msa,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
+"Fogazza A Original|R. Cachoeira, 113, Guarulhos - SP, 07080-000",http://www.fogazza.net.br/,https://fogazza.saipos.com/home,plataforma-no-site,melhorar,2026-12-28T17:31:31Z
 "Fogo de Chao|Av. Roque Petroni Junior n.º 1.089, Sao Paulo - SP, 04707-900",https://fogodechao.com,https://fogodechao.com/menu/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Fogo de Chão Morumbi|Morumbi Shopping - Av. Roque Petroni Júnior, 1089 - Piso Térreo, São Paulo - SP, 04707-000",https://fogodechao.com,https://fogodechao.com/menu/,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
 "Fogo de Chão Vila Olímpia|Av. dos Bandeirantes, 538, São Paulo - SP, 04553-000",https://fogodechao.com,https://fogodechao.com/menu/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -1272,7 +1278,7 @@ key,original_url,replacement,method,reason,found_at
 "Frutaria Ipiranga|R. Cipriano Barata, 1891, São Paulo - SP, 04205-001",http://www.frutariaipiranga.com.br/,https://frutariaipiranga.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Frutaria Piracicaba|Tv. Espanha, 124, Piracicaba - SP, 13416-480",https://www.frutariapiracicaba.com.br/cardápio,https://www.frutariapiracicaba.com.br/,site,quebrado,2026-12-19T17:25:30Z
 "Frutaria Pitaya|Rua Monte Serrat, 1439, São Paulo - SP, 03312-001",http://www.frutariapitaya.com.br/,http://www.frutariapitaya.com.br/cardapio-pitaya.php,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
-"Frutaria Sp|Avenida Iguatemi, 777 - Vila Brandina Shopping Iguatemi Campinas, Campinas - SP, 13092-902",http://www.frutariasaopaulo.com.br/,https://frutariasp.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Frutaria Sp|Avenida Iguatemi, 777 - Vila Brandina Shopping Iguatemi Campinas, Campinas - SP, 13092-902",http://www.frutariasaopaulo.com.br/,https://frutariasp.com.br/wp-content/uploads/2026/12/Cardapio_FrutariaSP.pdf,pagina-cardapio,melhorar,2026-12-28T17:31:31Z
 "Frutaria São Paulo|Rua Bandeira Paulista, 327, São Paulo - SP, 04532-010",http://www.frutariasaopaulo.com.br,https://frutariasp.com.br/wp-content/uploads/2026/12/Cardapio_FrutariaSP.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Frutaria São Paulo|Rua Oscar Freire, 187, São Paulo - SP, 01426-001",http://www.frutariasaopaulo.com.br,https://frutariasp.com.br/wp-content/uploads/2026/12/Cardapio_FrutariaSP.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Frutaria São Paulo|Rua Sampaio Góis, 198, São Paulo - SP, 04511-070",http://www.frutariasaopaulo.com.br,https://frutariasp.com.br/wp-content/uploads/2026/12/Cardapio_FrutariaSP.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -2623,7 +2629,7 @@ key,original_url,replacement,method,reason,found_at
 "PKC Fusion | Ribeirão Preto|Av. Cel. Fernando Ferreira Leite, 1540, Ribeirão Preto - SP, 14026-900",http://www.pecorino.com.br/index.php/shopping-santa-ursula/,http://www.pecorino.com.br/cardapio,pagina-cardapio,quebrado,2026-12-21T16:18:27Z
 "POPs Restaurante e Hamburgueria|R. Casemiro de Abreu, 281, São José dos Campos - SP, 12243-600",http://youdelivery.com.br/c/pops,http://youdelivery.com.br/,site,quebrado,2026-12-21T16:18:27Z
 "Pa d'Ouro|Avenida General Ataliba Leonel, 3267, São Paulo - SP, 02242-001",http://www.padouro.com.br/,https://padouro.com.br/padaria-padouro-cardapio.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
-"Pablo BA|R. Prof. Vahia de Abreu, 68, São Paulo - SP, 04549-000",http://www.pabloba.com/,https://deliverydireto.com.br/pabloba/vila-olimpia/pages/area-de-entrega,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
+"Pablo BA|R. Prof. Vahia de Abreu, 68, São Paulo - SP, 04549-000",http://www.pabloba.com/,https://deliverydireto.com.br/pabloba/vila-olimpia/pages/contato,plataforma-no-site,melhorar,2026-12-28T17:31:31Z
 "Pacer Academia Café|Avenida do Café, 2429 Vila Amélia, Ribeirão Preto - SP, 14050-230",https://paceracademia.com.br/cafe/,https://paceracademia.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Pad'Oro Pizzas Ubatuba|Rua Padre Manoel da Nóbrega, 498, Ubatuba - SP, 11695-164",http://padoropizza.com.br/,https://app.cardapioweb.com/padoro?s=google,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Padaria & Pizzaria Via Di Fiori|Rua das Hortências, 1026, Campinas - SP, 13087-440",https://www.viadifiori.com.br/,https://viadifiori.com.br/wp-content/uploads/2026/05/MenuGeral-ViaDiFiori.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -2794,6 +2800,7 @@ key,original_url,replacement,method,reason,found_at
 "Pastifício Primo|Rua Caraíbas, 762, São Paulo - SP, 05020-030",http://www.pastificioprimo.com.br/,https://www.pastificioprimo.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Pastifício Primo|Rua Fradique Coutinho, 285, São Paulo - SP, 05416-010",http://www.pastificioprimo.com.br/,https://www.pastificioprimo.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Pastifício Raviollini Mooca|Rua Orville Derby, 37, São Paulo - SP, 03112-030",https://pastificioraviollini.com.br/,https://pastificioraviollini.com.br/cardapio.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Pastéis Cantinho Nobre - Mooca|Praça Ciro Pontes, 72, São Paulo, Estado de São Paulo 03166-030 Brasil",http://www.cantinhonobremooca.com.br/,http://www.nobrepasteis.com.br/cardapio,pagina-cardapio,quebrado,2026-12-28T17:31:31Z
 "Pastéis de Vento & Cia|R. Maceió, 87, São Paulo - SP, 01302-010",http://pasteisdevento.com.br,https://pasteisdeventojacarei.saipos.com/home,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Patisserie Douce France|Alameda Jaú, 554, São Paulo - SP, 01420-000",http://www.patisseriedoucefrance.com.br,https://deliverydireto.com.br/patisseriedoucefrance/patisseriedoucefrance?hj=menu,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Patisserie Douce France|R. Maj. Diogo, 868, São Paulo - SP, 01324-000",http://www.patisseriedoucefrance.com.br/,https://deliverydireto.com.br/patisseriedoucefrance/patisseriedoucefrance?hj=menu,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
@@ -3030,6 +3037,7 @@ key,original_url,replacement,method,reason,found_at
 "Pizzaria Bona Nova|Rua Dulce, 566, São Paulo - SP, 03427-040",http://www.pizzariabonanova.com.br/,https://www.pizzariabonanova.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Pizzaria Brothers|Av. Vila Ema, 3848, São Paulo - SP, 03282-001",http://www.pizzariabrothers.com/,https://www.pizzariabrothers.com/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Pizzaria Campione|ATENDIMENTO WATTSAPP - R. Francisco Preto, 304 (11) 99197-7687, R. Francisco Preto, 304, São Paulo - SP, 05623-010",http://www.ristorantecampione.com.br/,https://ristorantecampione.com.br/cardapio_campione_2022.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Pizzaria Capitão Pepperoni|R. João Camilo de Camargo, 729, Hortolândia - SP, 13184-290",http://www.capitaopepperoni.com.br/,https://app.cardapioweb.com/pizzaria_capitao_pepperoni_hortolandia,plataforma-no-site,melhorar,2026-12-28T17:31:31Z
 "Pizzaria Casa Nova|R. José Clemêncio, 294, Olímpia - SP, 15402-037",http://www.guiaolimpia.com/casanovapizzaria,http://www.guiaolimpia.com/,site,quebrado,2026-12-19T17:25:30Z
 "Pizzaria Casarão|Largo Conselheiro Moreira de Barros, 15, São Paulo - SP, 02018-017",http://www.novaciganasantana.com.br/,https://pedido.anota.ai/loja/nova-cigana-pizzaria-e-esfiharia?f=msa,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Pizzaria Castelo de Franca|Avenida Paulo Roberto Cavalheiro Coelho, 931, Franca - SP, 14403-200",https://go.lecard.delivery/pizzariacastelo,https://go.lecard.delivery/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
@@ -3078,6 +3086,7 @@ key,original_url,replacement,method,reason,found_at
 "Pizzaria Kadola|R. Panamá, 137, Marília - SP, 17520-100",http://www.pizzariakadola.com/cardapio,https://www.whatsmenu.com.br/pizzariakadola,plataforma-no-site,quebrado,2026-12-19T17:25:30Z
 "Pizzaria Kalahiran|Rua Garcia de Orta, 9a, São Paulo - SP, 05880-290",https://pizzariakalahiran.com.br/,https://pizzariakalahiran.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Pizzaria Kalamata Delivery|R. Cap. Felipe, 149, Ubatuba - SP, 11680-000",http://kalamataubatuba.com.br/,https://kalamataubatuba.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Pizzaria Kenno|Rua Fiorelli Peccicacco, 1011, São Paulo - SP, 05201-050",http://www.guia-se.com.br/anuncios/sp_perus/2906-pizzaria-kenno-perus,http://www.guia-se.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Pizzaria La Bonna Sumaré - Delivery de Pizzas e Lanches|R. Caldas Novas, 476, Sumaré - SP, 13178-170",http://www.pizzarialabonna.com.br/,https://app.cardapioweb.com/pizzarialabonnacarloslourenco,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Pizzaria La Bonna|Av. das Andorinhas, 4 - Lj 3, Campinas - SP, 13101-400",https://pizzarialabonna.com.br/,https://app.cardapioweb.com/pizzarialabonnacarloslourenco,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Pizzaria La Bonna|Rua Francisco Duarte de Rezende, 603, Campinas - SP, 13101-150",https://pizzarialabonna.com.br/links,https://app.cardapioweb.com/pizzarialabonnacarloslourenco,plataforma-no-site,quebrado,2026-12-19T17:25:30Z
@@ -3172,6 +3181,7 @@ key,original_url,replacement,method,reason,found_at
 "Planeta Chopp|Avenida Francisco Jales, Jales - SP, 15700-000",http://www.area17.com.br/empresadetalhes-planeta+chopp+e+porcoes+jales-9781,http://www.area17.com.br/,site,quebrado,2026-12-19T17:25:30Z
 "Poeta Grill Pizza|Rua Jacy Teixeira Camargo, 940 BO-309, Campinas - SP, 13050-008",http://www.poetagrill.com.br,https://poetagrill.com.br/wp-content/uploads/2026/10/CARDAPIO-POETA-COMPLETO.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Poeta Grill|Avenida Adão Focesi, 1062, Campinas - SP, 13005-000",http://www.poetagrill.com.br/,https://poetagrill.com.br/wp-content/uploads/2026/10/CARDAPIO-POETA-COMPLETO.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Point do Açaí | Açai na Tigela - Sucos - Milkshake|Rua Pe. Bento Pacheco 1196, Indaiatuba - SP, 13330-020",http://www.guia-se.com.br/anuncios/indaiatuba/560-point-do-acai-acai-na-tigela-sucos-milkshake,http://www.guia-se.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Poke Shack Shopping Cidade SÃO Paulo|Av. Paulista, no 1.230 - Quiosque: Q305, São Paulo - SP, 01310-901",https://www.outback.com.br/,https://www.outback.com.br/nossosprodutos/menu-principal,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Polo das Pizzas|R. República de Israel, 60, São José dos Campos - SP, 12216-620",https://polodaspizzas.com.br/polo_das_pizzas?s=fb,https://polodaspizzas.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Ponteio Churrascaria|Av. Francisco Ferreira Lopes, 460, Mogi das Cruzes - SP, 08735-200",http://www.boinobre.com.br/,https://boinobre.com.br/cardapio-virtual/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -3251,6 +3261,7 @@ key,original_url,replacement,method,reason,found_at
 "Quiosque da Helena|R. Estrela do Mar, Guarujá, SP - SP, 11421-240",http://www.quiosquedahelena.com,https://quiosquedahelena.com/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Quiosque do Farol|Av. Gov. Mário Covas Júnior, 2485, Itanhaém - SP, 11740-000",https://quiosquedofarol.com.br/,https://quiosquedofarol.com.br/cardapio.html,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "REI Do AÇAÍ Piracicaba|Rua do Porto, 1357, Piracicaba - SP, 13400-830",http://www.reidoacaipiracicaba.com.br/,https://www.reidoacaipiracicaba.com.br/cardapio2025.pdf,pagina-cardapio,melhorar,2026-10-18T15:54:32Z
+"Rabboni Pizzas|Rua Alfredo Gemente, 30, Sorocaba - SP, 18055-862",http://bit.do/rabbonipizzas,http://bit.do/,site,quebrado,2026-12-28T17:31:31Z
 "Rafael Fonseca Pizza|Rua Professora Francisca de Queiroz, 166, Sorocaba - SP, 18040-325",http://www.pizzarita.com.br/,https://pedido.anota.ai/loja/pizzaria-da-rita-eden?referer=gbp_anota,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Raffa pizzaria|Av. da Aldeia, 552, Barueri - SP, 06440-000",https://app.zapermenu.com.br/raffa-pizzas,https://app.zapermenu.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Rainha do Mutinga|Av. das Esmeraldas, 570, Osasco - SP, 06286-010",http://rainhadomutinga.com.br/,http://menu.rainhadomutinga.com.br/cardapio-mutinga.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -3343,6 +3354,7 @@ key,original_url,replacement,method,reason,found_at
 "Restaurante Feijão de Corda|Av. Gen. Asdrúbal da Cunha, 11, São Paulo - SP, 05565-000",http://feijaodecordaarpoador.com.br/,https://feijaodecordaarpoador.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante Feijão de Corda|Avenida Inajar de Souza, São Paulo - SP, 02716-000",http://feijaodecordarestaurante.com.br,https://feijaodecordavilasonia.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante Florença|R. Conselheiro Ribas, n° 538, Santos - SP, 11040-050",https://florencarestaurante.com.br/,https://florencarestaurante.com.br/menu/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Restaurante Fogão A Lenha da Marcilene|Av. Branca de Neve 390, Taubaté - SP, 12071-670",https://clasp.com.br/restaurante-fogao-a-lenha-da-marcilene-jardim-gurilandia-taubate-sp/a/ODc0NjEx,https://clasp.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Restaurante Fogão de Lenha da Nena|R. Vig. Albernaz, 301, São Paulo - SP, 04134-021",http://www.fogaodelenhadanena.com.br/,https://www.fogaodelenhadanena.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante Furusato|R. Ênio de Abreu Camargo, 101, Atibaia - SP, 12940-080",http://viajeaqui.abril.com.br/g4r/busca/restaurantes/pop_rest.php?cod_rest=103899,http://viajeaqui.abril.com.br/,site,quebrado,2026-12-19T17:25:30Z
 "Restaurante GMP Bifão|Rua Maria Soldeira Lourencon, 131, Itupeva - SP, 13295-000",https://www.restaurantebifao.com.br/,https://www.restaurantebifao.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -3439,6 +3451,7 @@ key,original_url,replacement,method,reason,found_at
 "Restaurante Spoleto|R. Sete de Setembro, 555, Suzano - SP, 08673-020",http://spoleto.com.br/,https://spoleto.com.br/tabs/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante Spoleto|Shopping Center Penha - R. Dr. João Ribeiro, 304 - Loja 2806, São Paulo - SP, 03634-000",http://spoleto.com.br/,https://spoleto.com.br/tabs/cardapio,pagina-cardapio,melhorar,2026-10-18T14:04:47Z
 "Restaurante Sr Bacalhau|Rua 14 de Julho, 511, Serra Negra - SP, 13930-000",http://www.srbacalhau.com.br,https://www.srbacalhau.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Restaurante Suindara|Rua Jundiaí, 741, Salto - SP, 13323-090",http://www.guia-se.com.br/anuncios/salto/77776-restaurante-suindara,http://www.guia-se.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "Restaurante Suzulan|1049, R. Baruel, 1045, Suzano - SP, 08675-000",http://www.suzulan.com.br/,https://www.suzulan.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante Sweemy|R. Cel. Quirino, 1977, Campinas - SP, 13025-003",http://www.sweemy.com.br/,http://www.sweemy.com.br/images/menu-image1.jpg,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Restaurante São Paulo Antigo|R. Álvaro Luís do Vale, 66, Santana de Parnaíba - SP, 06501-035",http://www.saopauloantigo.com.br,https://saopauloantigo.com.br/wp-content/uploads/2026/09/cardapio_v7-20260918200256.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -3577,6 +3590,7 @@ key,original_url,replacement,method,reason,found_at
 "Santa Pizza|Rua Harmonia, 117, São Paulo - SP, 05435-000",http://www.santapizza.com.br,https://instadelivery.com.br/santapizzaitajai,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Santiago Padaria Artesanal - Fermentação Natural|Rua Maria Antônia 211, São Paulo - SP, 01238-010",https://santiagopadariaartesanal.com.br,https://santiagopadariaartesanal.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Santiago Padaria Artesanal|Rua Tavares Bastos, 750, São Paulo - SP, 05012-020",http://santiagopaes.com.br/,https://santiagopadariaartesanal.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Santo Legado Café|Av. Pres. Kennedy, 33, Sorocaba - SP, 18040-550",http://santolegadocafe.com.br/,https://santolegadocafe.com.br/app/cardapio/,pagina-cardapio,melhorar,2026-12-28T17:31:31Z
 "Santo Piatto Ristorante|Rua Irmã Margarida, 64, Taubaté - SP, 12020-150",https://santopiatto.com.br/,https://santopiatto.saipos.com/home,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Santuário do Café|Mercadão de SP - R. da Cantareira, 306 - Portão 6 Box H2, São Paulo - SP, 01024-000",https://mocoto.com.br,https://mocoto.com.br/wp-content/uploads/2020/05/Menu-Pra-Viagem.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Santōsushi|Av. João Carlos da Silva Borges, 1040, São Paulo - SP, 04726-002",http://www.santosushi.com.br,https://www.santosushi.com.br/cardapio_novo.php,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
@@ -3607,6 +3621,7 @@ key,original_url,replacement,method,reason,found_at
 "Singello Brigadeiro|1255 Rua João Ramalho, São Paulo - SP, 05008-002",http://www.singellobrigadeiro.com.br,https://singellobrigadeiro.com.br/cardapio-singello/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Sissi CafÉ Secreto • Brunch & CafÉ Especial|R. Cel. Diogo, 573, São Paulo - SP, 01545-000",https://www.sissicafe.com.br/,https://www.sissicafe.com.br/cardapio,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Sixteen Grill|Av. Orlando Ranieri, 7-55, Bauru - SP, 17047-001",https://menuprime.com.br/sixteen,https://menuprime.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
+"Skinão Express Carnes e Cervejas|R. Profa. Zilda Arruda, 29, Santa Rita do Passa Quatro - SP, 13670-000",http://bit.do/whatsapp-skinao-lanches,http://bit.do/,site,quebrado,2026-12-28T17:31:31Z
 "Skull Burger Kafofo|R. Paschoal Bardaro, 1706, Ribeirão Preto - SP, 14021-655",https://www.dguests.com.br/cardapio/skullkafofo,https://www.dguests.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
 "Sky Pizza - A Melhor Pizza do Campo Belo - Calzones, Pizzas Doce e Tradicionais - Delivery|Rua Otávio Tarquínio de Sousa 527, São Paulo - SP, 04613-001",http://www.skypizza.com.br/,https://pedido.anota.ai/loja/sky-pizza,plataforma-no-site,melhorar,2026-12-19T17:25:30Z
 "Snack House|R. Antônio Novaes, 230, Serra Negra - SP, 13930-000",https://menu.infoluck.com.br/snack-house,https://menu.infoluck.com.br/cardapio.pdf,pagina-cardapio,quebrado,2026-12-19T17:25:30Z
@@ -3979,6 +3994,7 @@ key,original_url,replacement,method,reason,found_at
 "Yakushima Sushi|Rua Serra de Japi, 1234, São Paulo - SP, 03309-001",https://junjapanesefood.com.br,https://junjapanesefood.com.br/cardapios/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Yankees American Bar|Av. Presidente Kennedy, 1070, Indaiatuba - SP, 13334-170",http://www.yankees.com.br/,http://www.yankees.com.br/cardapio.html,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "Yazu Sushi|Av. Zezinho Magalhães, 964, Jaú - SP, 17203-380",http://www.yazusushi.com.br/,http://www.yazusushi.com.br/img/cardapio-campinas.pdf,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
+"Yoi! Rolls & Temaki|Av Do Taboão, São Bernardo do Campo - SP",http://loucosportemaki.com.br,http://loucosportemaki.com.br/,site,quebrado,2026-12-28T17:31:31Z
 "York Original Frango Crocante - São Vito|João Bernestein 741, Americana - SP, 13473-200",http://www.yorkfrango.com.br/,https://yorkfrango.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "York Original Frango Crocante Hortolândia|Luís Camilo de Camargo 1080, Hortolândia - SP, 13184-535",http://yorkfrango.com.br/,https://yorkfrango.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z
 "York Original Frango Crocante Paulínia|Rua Dr. Silvino de Godoy 56, Paulínia - SP, 13140-252",http://www.yorkfrango.com.br/,https://yorkfrango.com.br/cardapio/,pagina-cardapio,melhorar,2026-12-19T17:25:30Z

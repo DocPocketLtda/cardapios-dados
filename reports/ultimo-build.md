@@ -1,44 +1,44 @@
-# Relatório do build (21/12/2026 16:18 UTC)
+# Relatório do build (28/12/2026 17:31 UTC)
 
 ## Regiões
 
 | Região | Linhas antes | Linhas agora | Restaurantes | Entraram | Saíram | Tamanho |
 |---|---:|---:|---:|---:|---:|---:|
 | `sp/grande-sp` | 2448 | 2448 | 2444 | 0 | 0 | 853 KB |
-| `sp/capital` | 7151 | 7181 | 7162 | 34 | 4 | 2222 KB |
-| `sp/metropolitana` | 2767 | 2783 | 2772 | 19 | 3 | 838 KB |
-| `sp/campinas` | 1621 | 1636 | 1623 | 18 | 3 | 481 KB |
-| `sp/litoral` | 909 | 916 | 912 | 7 | 0 | 268 KB |
-| `sp/jundiai` | 712 | 722 | 716 | 10 | 0 | 215 KB |
-| `sp/sorocaba` | 724 | 729 | 720 | 7 | 2 | 212 KB |
-| `sp/vale-do-paraiba` | 918 | 923 | 912 | 7 | 2 | 284 KB |
-| `sp/piracicaba` | 736 | 739 | 734 | 6 | 3 | 216 KB |
-| `sp/ribeirao-preto` | 825 | 828 | 822 | 3 | 0 | 246 KB |
-| `sp/araraquara` | 451 | 451 | 448 | 0 | 0 | 134 KB |
-| `sp/bauru` | 448 | 446 | 439 | 1 | 2 | 128 KB |
-| `sp/marilia` | 314 | 315 | 312 | 3 | 2 | 90 KB |
-| `sp/presidente-prudente` | 156 | 158 | 156 | 2 | 0 | 48 KB |
-| `sp/aracatuba` | 259 | 262 | 261 | 3 | 0 | 77 KB |
-| `sp/sao-jose-do-rio-preto` | 458 | 459 | 453 | 3 | 1 | 141 KB |
-| `sp/vale-do-ribeira` | 143 | 145 | 142 | 2 | 0 | 42 KB |
+| `sp/capital` | 7181 | 7173 | 7154 | 15 | 23 | 2220 KB |
+| `sp/metropolitana` | 2783 | 2786 | 2775 | 15 | 12 | 838 KB |
+| `sp/campinas` | 1636 | 1628 | 1615 | 6 | 14 | 478 KB |
+| `sp/litoral` | 916 | 918 | 914 | 7 | 5 | 269 KB |
+| `sp/jundiai` | 722 | 715 | 710 | 2 | 8 | 213 KB |
+| `sp/sorocaba` | 729 | 728 | 719 | 4 | 5 | 212 KB |
+| `sp/vale-do-paraiba` | 923 | 919 | 908 | 3 | 7 | 283 KB |
+| `sp/piracicaba` | 739 | 737 | 732 | 2 | 4 | 215 KB |
+| `sp/ribeirao-preto` | 828 | 830 | 824 | 5 | 3 | 247 KB |
+| `sp/araraquara` | 451 | 449 | 446 | 2 | 4 | 133 KB |
+| `sp/bauru` | 446 | 445 | 438 | 2 | 3 | 128 KB |
+| `sp/marilia` | 315 | 315 | 312 | 0 | 0 | 90 KB |
+| `sp/presidente-prudente` | 158 | 158 | 156 | 1 | 1 | 48 KB |
+| `sp/aracatuba` | 262 | 264 | 263 | 2 | 0 | 78 KB |
+| `sp/sao-jose-do-rio-preto` | 459 | 460 | 454 | 1 | 0 | 141 KB |
+| `sp/vale-do-ribeira` | 145 | 146 | 143 | 1 | 0 | 42 KB |
 
 ## Links
 
 | Origem:status | Linhas |
 |---|---:|
-| overture:incerto | 6044 |
-| overture:ok | 15030 |
-| overture:omitidas | 58258 |
+| overture:incerto | 6534 |
+| overture:ok | 15008 |
+| overture:omitidas | 58280 |
 | overture:pendente | 47037 |
-| overture:quebrado | 6240 |
-| overture:reparadas | 3926 |
+| overture:quebrado | 5772 |
+| overture:reparadas | 3936 |
 | overture:sem link | 152 |
-| planilha:incerto | 125 |
-| planilha:ok | 2260 |
+| planilha:incerto | 124 |
+| planilha:ok | 2261 |
 | planilha:omitidas | 30 |
 | planilha:pendente | 63 |
 | planilha:quebrado | 30 |
-| planilha:reparadas | 117 |
+| planilha:reparadas | 118 |
 
 ## Merge
 
@@ -87,7 +87,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | 5782 | Cervejaria Rivas Brewing Co | https://rivasbrewing.com.br/ |
 | 6830 | Yug Sushi | https://eatyug.com.br/wp-content/uploads/2026/06/yug-menu-online.pdf |
 
-## Links trocados automaticamente (4043)
+## Links trocados automaticamente (4054)
 
 | Nome | Antes | Depois | Como |
 |---|---|---|---|
@@ -125,6 +125,7 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | Boteco São Bento | https://www.dguests.com.br/cardapio/saobentovilamadalena | https://www.dguests.com.br/cardapio.pdf | pagina-cardapio |
 | By Koji | https://bykojirestaurante.com.br/wp-content/uploads/2023/03/cardapio_koji_morumbi.pdf | https://bykojirestaurante.com.br/menu | pagina-cardapio |
 | Natural Das Anas | http://www.cachoeiratropical.com.br/site2/ | http://www.cachoeiratropical.com.br/ | site |
+| Pastéis Cantinho Nobre - Mooca | http://www.cantinhonobremooca.com.br/ | http://www.nobrepasteis.com.br/cardapio | pagina-cardapio |
 | Casa Porteña Patio Higienópolis Shopping Mall | http://www.casaportena.com.br/ | https://www.facebook.com/107796204100481 | rede social |
 | Casarao De Minas | http://www.casaraodeminas.com.br/ | https://casaraodeminas.com.br/nosso-cardapio/ | pagina-cardapio |
 | Casa Rios Restaurante | https://www.casariosrestaurante.com.br/menu | https://www.casariosrestaurante.com.br/cardapio/ | pagina-cardapio |
@@ -390,4 +391,3 @@ Corrija o `menu_link` na planilha ou marque `travar_link=TRUE` se o link estiver
 | McDonald's | http://www.mcdonalds.com.br/ | https://www.mcdonalds.com.br/cardapio | pagina-cardapio |
 | Senna Pizzaria | http://www.sennapizzaria.com.br/ | http://sennapizzaria.com.br/wp-content/uploads/2026/03/cardapio_medeiros_2025_v1_whatsapp.pdf | pagina-cardapio |
 | Mana Poke | https://manapoke.com.br/ | https://manapoke.com.br/wp-content/uploads/2026/05/Cardapio-Mana-Poke-2026.pdf | pagina-cardapio |
-| Água Doce Cachaçaria | http://www.aguadoce.com.br | https://www.aguadoce.com.br/cardapio.html | pagina-cardapio |
